@@ -1,5 +1,44 @@
 [
  {
+  "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+  "published": "2026-12-27T03:00:00+00:00",
+  "added": "2026-12-27T05:26:40.418140+00:00",
+  "title": "履歴書の1%にAI向け隠し文字、米研究",
+  "points": [
+   "履歴書の約1%にAIをだます隠し文字を発見",
+   "約20万件を調べ、2030件から不正文を検出",
+   "白文字や極小フォントでAIにだけ読ませる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究",
+   "セキュリティ"
+  ],
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな - 日本経済新聞",
+  "published": "2026-12-26T23:37:14+00:00",
+  "added": "2026-12-27T05:26:40.418140+00:00",
+  "title": "人知超えるAI、迫る「知能爆発」",
+  "points": [
+   "AIが人知を超える兆しを日経が解説",
+   "リーマン予想などをAIで証明との発表が続く",
+   "AIが自ら高度なAIを開発する実現も論点に"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
   "source": "ITmedia AI+",
   "group": "国内",
