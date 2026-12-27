@@ -5,7 +5,7 @@
 - `sources.json` ソース一覧。1行足せば増える。`"filter": true` はAI関連の語を含む記事だけ拾う。`"type": "html"` はRSSのないサイト用。`"site"` はアイコンを取るページ(省略時はRSSと同じドメイン)
 - `collect.py` 収集と要約。`--check` で全ソースの読み取り確認
 - `build.py` `data/` から `_site/` を作る
-- `.github/workflows/hourly.yml` 毎時17分に実行
+- `.github/workflows/hourly.yml` 毎時50分に収集、push されたら公開
 
 ## 動き方
 
