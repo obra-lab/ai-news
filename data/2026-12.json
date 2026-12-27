@@ -41,6 +41,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://kindou.info/27814.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "読者殿にも共有します。Muse経由でChatGPTに「きんどうのリニューアルプラン」を聞いてみたら興味深すぎた",
+  "published": "2026-12-27T14:24:23+00:00",
+  "added": "2026-12-27T17:09:55.750802+00:00",
+  "title": "きんどう、AIに参照される媒体へ刷新計画",
+  "points": [
+   "AIの回答を参考にサイト刷新の方針を決めた",
+   "JSON配信を先に整え、MCPは反応を見て判断",
+   "古い価格の誤回答を防ぐため価格は渡さない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
   "source": "GIGAZINE",
   "group": "国内",
