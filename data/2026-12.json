@@ -20,6 +20,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://developers.cyberagent.co.jp/blog/archives/67628/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月 | CyberAgent Developers Blog | サイバーエージェント デベロッパーズブログ",
+  "published": "2026-12-27T15:58:36+00:00",
+  "added": "2026-12-27T19:09:50.523204+00:00",
+  "title": "新卒が担った分散DB選定の負荷試験",
+  "points": [
+   "新卒が分散DB選定の負荷試験を4ヶ月担当",
+   "同じ負荷に耐える最小構成の月額で比較した",
+   "データの分散と暖機をそろえてから測定した"
+  ],
+  "is_ai": false,
+  "tags": [
+   "開発",
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://sakana.ai/defense-are-interview-2026/",
   "source": "Sakana AI",
   "group": "公式",
