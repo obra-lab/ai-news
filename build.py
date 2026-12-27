@@ -54,9 +54,8 @@ article ul{margin:8px 0 0;padding-left:1.1em;font-size:14px;line-height:1.55}art
 h3+.meta{margin-top:12px}
 .meta img{width:16px;height:16px;margin-right:6px;vertical-align:-3px;object-fit:contain}
 .pager{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:36px}
-.pager a,.pager b{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:88px;min-height:52px;padding:4px 12px;border:1px solid #9aa4ae;border-radius:8px;color:var(--ink);font-weight:700;line-height:1.3;text-decoration:none}
+.pager a,.pager b{display:flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border:1px solid #9aa4ae;border-radius:8px;color:var(--ink);font-weight:700;text-decoration:none}
 .pager a:hover{border-color:var(--link);color:var(--link)}.pager b{background:var(--ink);border-color:var(--ink);color:#fff}
-.pager small{font-weight:400;font-size:12px}
 footer{margin-top:40px;padding-block:20px 40px;border-top:1px solid var(--line);font-size:14px;color:var(--sub)}
 [hidden]{display:none!important}
 """
@@ -116,16 +115,14 @@ def weeks(days):
 def pager(pages, now, root):
     if len(pages) < 2:
         return ""
-    short = lambda d: f"{int(d[5:7])}/{int(d[8:])}"
     out, last = [], -1
-    for n, ds in enumerate(pages):
+    for n in range(len(pages)):
         if n not in (0, len(pages) - 1) and abs(n - now) > 2:
             continue
         if n - last > 1:
             out.append("<span>…</span>")
         last = n
-        label = f"{n + 1}<small>{short(ds[-1])}〜{short(ds[0])}</small>"
-        out.append(f'<b aria-current="page">{label}</b>' if n == now else f'<a href="{root}{page_path(n)}">{label}</a>')
+        out.append(f'<b aria-current="page">{n + 1}</b>' if n == now else f'<a href="{root}{page_path(n)}">{n + 1}</a>')
     return f'<nav class="pager" aria-label="ページ">{"".join(out)}</nav>'
 
 
