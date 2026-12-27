@@ -11,7 +11,7 @@ from collect import TAGS, icon_name
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "_site"
-NAME = os.getenv("SITE_NAME") or "最新AIニュースまとめ"
+NAME = os.getenv("SITE_NAME") or "最新AIニュース"
 URL = (os.getenv("SITE_URL") or "http://localhost:8840").rstrip("/")
 JST = timezone(timedelta(hours=9))
 DAYS_PER_PAGE = 7
@@ -24,7 +24,7 @@ body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 "Noto Sans JP","Hir
 h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans JP","Hiragino Sans","Yu Gothic UI",sans-serif;font-weight:700;letter-spacing:-.02em}
 header,main,footer{padding-inline:max(16px,calc((100vw - 1200px)/2))}
 header{text-align:center;padding-block:22px 18px;border-bottom:1px solid var(--line)}
-h1{margin:0;font-weight:900;font-size:min(36px,6.6vw);line-height:1.2}
+h1{margin:0;font-weight:900;font-size:min(36px,8.2vw);line-height:1.2}
 h1 a{color:inherit;text-decoration:none}
 header p{margin:4px 0 0;font-size:14px;color:var(--sub)}
 header p a,footer a{color:var(--link)}
