@@ -52,9 +52,9 @@ h3 a,li span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:
 li span{overflow-wrap:anywhere}
 h3 a{color:var(--ink);text-decoration:none}h3 a::after{content:'';position:absolute;inset:0;border-radius:10px}article:hover h3 a{color:var(--link)}
 article ul{margin:8px 0 0;padding-left:1.1em;font-size:14px;line-height:1.55}article li+li{margin-top:4px}
-.meta{margin:auto 0 0;padding-top:8px;border-top:1px solid var(--line);font-size:13px;color:var(--sub)}.meta b{color:var(--ink)}
+.meta{display:flex;align-items:center;margin:auto 0 0;padding-top:8px;border-top:1px solid var(--line);font-size:13px;color:var(--sub)}.meta b{color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.meta time{margin-left:auto;padding-left:8px;white-space:nowrap}
 h3+.meta{margin-top:12px}
-.meta img{width:16px;height:16px;margin-right:6px;vertical-align:-3px;object-fit:contain}
+.meta img{width:16px;height:16px;margin-right:6px;flex:none;object-fit:contain}
 .pager{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:36px}
 .pager a,.pager b{display:flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border:1px solid #9aa4ae;border-radius:8px;color:var(--ink);font-weight:700;text-decoration:none}
 .pager a:hover{border-color:var(--link);color:var(--link)}.pager b{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -73,6 +73,9 @@ for(const b of document.querySelectorAll('#tags button'))b.setAttribute('aria-pr
 n.textContent=tag?'「'+tag+'」に該当する記事はありません。':'該当する記事はありません。'};
 const pick=t=>{tag=t;history.replaceState(null,'',t?'#'+encodeURIComponent(t):location.pathname+location.search);f()};
 document.addEventListener('click',e=>{const b=e.target.closest('button[data-tag]');if(b)pick(b.dataset.tag===tag?'':b.dataset.tag)});
+const jst=t=>new Date(+t+324e5).toISOString().slice(0,10),ago=()=>{const now=Date.now();
+for(const e of document.querySelectorAll('time[datetime]')){e.dataset.abs??=e.textContent;const t=Date.parse(e.dateTime),m=Math.max(1,Math.floor((now-t)/6e4));
+e.textContent=jst(t)===jst(now)?(m<60?m+'分前':Math.floor(m/60)+'時間前'):e.dataset.abs}};ago();setInterval(ago,6e4);
 q.addEventListener('input',f);f();
 q.form.addEventListener('submit',e=>e.preventDefault());
 for(const a of document.querySelectorAll('.pager a'))a.addEventListener('click',()=>{a.hash=location.hash});
@@ -102,7 +105,9 @@ def big_digits(s):
 
 def card(it, root):
     # 日付しか出さないソースは 0:00 UTC になるので時刻を表示しない
-    clock = "" if it["published"][11:19] == "00:00:00" else f" {local(it):%H:%M}"
+    # 当日の記事は、開いた時刻に合わせて JS が「～時間前」に書き換える
+    dated = it["published"][11:19] == "00:00:00"
+    clock = f'<time>{local(it):%Y/%m/%d}</time>' if dated else f'<time datetime="{local(it).isoformat()}">{local(it):%Y/%m/%d %H:%M}</time>'
     points = "".join(f"<li><span>{h(p)}</span></li>" for p in it.get("points", []))
     return (f'<article data-tags="{h("|".join(it.get("tags", [])))}">'
             f'<h3><a href="{h(it["url"])}" rel="noopener" target="_blank" title="{h(it.get("title") or it["original_title"])}">{h(it.get("title") or it["original_title"])}</a></h3>'
