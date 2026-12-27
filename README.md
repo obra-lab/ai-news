@@ -6,9 +6,11 @@
 
 ## 動き方
 
-1. 毎時50分ごろ、GitHub Actions が各ソースの新着の見出しとリンクを集める
-2. 毎時00分すぎ、Claude Code のクラウド定期実行が [SUMMARIZE.md](SUMMARIZE.md) の手順で記事を読み、要約とタグを付けて push する
-3. push されると、GitHub Actions がサイトを作り直して GitHub Pages に公開する
+1. 毎時、GitHub Actions が各ソースの新着の見出しとリンクを集める
+2. 続けて Claude Code を呼び、記事ごとに3行の要約とタグを付ける(Claude には道具を渡さず、文章を返すだけにしている)
+3. 結果を `data/` に保存し、サイトを作り直して GitHub Pages に公開する
+
+要約には、Actions の Secret `CLAUDE_CODE_OAUTH_TOKEN`(`claude setup-token` で発行)が必要です。なければ見出しとリンクだけを載せ、設定された回から要約します。
 
 要約はAIで生成しています。誤りがあり得るため、正確な内容はリンク先の記事で確認してください。記事の本文はこのリポジトリに保存しません(要約前の記事だけ、配信元フィードの抜粋を300字まで保存します)。
 
@@ -17,8 +19,7 @@
 | ファイル | 役割 |
 |---|---|
 | `sources.json` | ソース一覧 |
-| `collect.py` | 新着の収集と、要約の取り込み |
-| `SUMMARIZE.md` | 要約とタグ付けの手順と基準 |
+| `collect.py` | 新着の収集と要約 |
 | `build.py` | `data/` から静的サイトを `_site/` に作る |
 | `data/` | 記事の見出し・リンク・要約・タグ(月ごと) |
 | `icons/` | 各ソースのアイコン |

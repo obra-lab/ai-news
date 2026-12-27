@@ -2,12 +2,11 @@
 
   python collect.py          新着を集めて要約し data/ に保存する
   python collect.py --check  各ソースが読めるかだけ確認する(保存しない)
-  python collect.py --pending  未要約の記事の本文を _work/pending.json に書き出す(SUMMARIZE.md の手順用)
-  python collect.py --apply    _work/summaries.json の要約を data/ に取り込む
 
 要約に使うAIは環境変数で決まる:
   ANTHROPIC_API_KEY があれば Claude (モデルは MODEL)
-  なければ要約なし(見出しとリンクだけ)で保存する。要約は SUMMARIZE.md の手順で後から付ける
+  なければ CLAUDE_CODE_OAUTH_TOKEN (claude setup-token で発行) で Claude Code を呼ぶ。費用は契約中のプランの枠
+  どちらもなければ要約なし(見出しとリンクだけ)で保存し、次に設定がある回で要約する
 """
 import calendar
 import gzip
@@ -16,7 +15,9 @@ import html
 import json
 import os
 import re
+import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -37,14 +38,13 @@ from pydantic import BaseModel
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
-WORK = ROOT / "_work"
 ICONS = ROOT / "icons"
 UA = "ai-news-digest/1.0 (RSS reader)"
 MAX_AGE_DAYS = int(os.getenv("MAX_AGE_DAYS") or 3)
 MAX_PER_RUN = int(os.getenv("MAX_PER_RUN") or 40)  # 1回に要約する上限(費用の歯止め)
 MAX_TRIES = 3
 BODY_CHARS = 12000
-MODEL = os.getenv("MODEL") or "claude-opus-5-6"
+MODEL = os.getenv("MODEL") or "claude-sonnet-5-6"
 # 並び順がサイトのタグの並び順になる。変えるときは PROMPT と SUMMARIZE.md の説明も直す
 Tag = Literal["最新LLM", "ツール", "製品・機能", "開発", "記事", "研究", "ビジネス", "社会・規制", "セキュリティ", "ゲーム", "小ネタ"]
 TAGS = get_args(Tag)
@@ -251,6 +251,28 @@ def article_text(item):
     return max(text, item.get("excerpt", ""), key=len)[:BODY_CHARS]
 
 
+class BackendDown(RuntimeError):
+    """認証切れや利用上限など、記事のせいではない失敗。"""
+
+
+def claude_code(text):
+    """Claude Code を道具なし・設定なしで1回呼ぶ。記事は外部の文章なので、何も実行できない状態で渡す。"""
+    cmd = [os.getenv("CLAUDE_BIN") or "claude", "-p", "--model", MODEL, "--effort", "low", "--tools", "", "--strict-mcp-config",
+           "--setting-sources", "", "--no-session-persistence", "--output-format", "json", "--system-prompt",
+           PROMPT + '\n\nJSONだけを出力し、前後に何も書かない。形: {"title": "...", "points": ["...", "...", "..."], "tags": ["..."], "is_ai": true}']
+    with tempfile.TemporaryDirectory() as d:
+        r = subprocess.run(cmd, input=text, capture_output=True, text=True, encoding="utf-8", cwd=d, timeout=180)
+    try:
+        out = json.loads(r.stdout)
+    except ValueError:
+        raise BackendDown(f"終了コード {r.returncode}") from None
+    if out.get("is_error"):
+        raise BackendDown(str(out.get("result"))[:150])
+    x, u = out["result"], out.get("usage", {})
+    tin = sum(u.get(k, 0) for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens"))
+    return Summary.model_validate_json(x[x.index("{"):x.rindex("}") + 1]), tin, u.get("output_tokens", 0)
+
+
 def pick_backend():
     if os.getenv("ANTHROPIC_API_KEY"):
         import anthropic
@@ -268,6 +290,9 @@ def pick_backend():
             return r.parsed_output, r.usage.input_tokens, r.usage.output_tokens
         return MODEL, call, 6  # 同時に要約する数
 
+    if os.getenv("CLAUDE_CODE_OAUTH_TOKEN") or os.getenv("CLAUDE_BIN"):
+        return MODEL, claude_code, 4
+
     return None, None, 1
 
 
@@ -277,6 +302,8 @@ def summarize(item, call):
     points = [p.strip().rstrip("。") for p in s.points if p.strip()][:3]
     if len(points) < 3 or not s.title.strip() or not s.tags:
         raise ValueError("3行の要約かタグがそろっていない")
+    if max(map(width, points)) > 30:
+        raise ValueError("要約が長すぎてカードに入らない")
     return {"title": s.title.strip(), "points": points, "is_ai": s.is_ai,
             "tags": list(dict.fromkeys(s.tags))[:2]}, i, o
 
@@ -311,41 +338,7 @@ def waiting(items):
                   key=lambda x: x["published"], reverse=True)
 
 
-def pending():
-    todo = waiting(load_items(sorted(DATA.glob("*.json"))[-2:]))[:MAX_PER_RUN]
-    with ThreadPoolExecutor(8) as ex:
-        texts = list(ex.map(article_text, todo))
-    WORK.mkdir(exist_ok=True)
-    out = [{"url": i["url"], "source": i["source"], "title": i["original_title"], "text": t} for i, t in zip(todo, texts)]
-    (WORK / "pending.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
-    log(f"未要約 {len(out)}件 -> _work/pending.json")
-
-
-def apply():
-    items = load_items(sorted(DATA.glob("*.json"))[-2:])
-    ok = 0
-    for d in json.loads((WORK / "summaries.json").read_text("utf-8")):
-        try:
-            it = items[d["url"]]
-            s = Summary.model_validate(d)
-            points = [p.strip().rstrip("。") for p in s.points if p.strip()]
-            if len(points) != 3 or not s.title.strip() or not s.tags or max(map(width, points)) > 30:
-                raise ValueError("3項目でない、長すぎる、またはタグがない")
-            it.update(title=s.title.strip(), points=points, is_ai=s.is_ai, tags=list(dict.fromkeys(s.tags))[:2], model=str(d.get("model") or "Claude")[:40])
-            it.pop("excerpt", None)
-            it.pop("tries", None)
-            ok += 1
-        except (KeyError, ValueError) as e:
-            log(f"取り込めない {d.get('url')}: {type(e).__name__} {str(e)[:200]}")
-    save(items)
-    log(f"取り込み {ok}件")
-
-
 def main():
-    if "--pending" in sys.argv:
-        return pending()
-    if "--apply" in sys.argv:
-        return apply()
     sources = json.loads((ROOT / "sources.json").read_text("utf-8"))
     now = datetime.now(timezone.utc)
     since_days = lambda src: (now - timedelta(days=src.get("days", MAX_AGE_DAYS))).isoformat()
@@ -399,6 +392,8 @@ def main():
                 tin, tout, ok = tin + i, tout + o, ok + 1
                 it.pop("excerpt", None)
                 it.pop("tries", None)
+            except BackendDown as e:  # 記事は悪くないので回数に数えず、次の回でやり直す
+                log(f"::warning::Claude を呼べない: {e}")
             except Exception as e:
                 it["tries"] = it.get("tries", 0) + 1
                 log(f"::warning::要約失敗 {it['url']} {type(e).__name__}: {str(e)[:200]}")
