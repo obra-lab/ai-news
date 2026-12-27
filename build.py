@@ -150,7 +150,7 @@ def page(title, days, by_day, root, picked="", nav=""):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text x='50' y='.9em' font-size='90' text-anchor='middle'>📰</text></svg>">
 <link rel="alternate" type="application/atom+xml" title="{h(NAME)}" href="{root}feed.xml"><style>{CSS}</style></head><body>
-<header><h1><a href="{root}index.html">{h(NAME)}🤖📰</a></h1><p>厳選ソースのAIニュースを3行で要約。毎時更新（最終更新 {datetime.now(JST):%m/%d %H:%M}）</p>
+<header><h1><a href="{root}index.html">{h(NAME)}🤖📰</a></h1><p>厳選ソースのAIニュースを3行で要約<span style="display:inline-block">（※最終更新 {datetime.now(JST):%m/%d %H:%M}）</span></p>
 {chips}<form><label for="day">日付から探す <input id="day" type="date" min="{every[0]}" max="{every[-1]}" value="{picked}"></label>
 <input id="q" type="search" placeholder="キーワードで絞り込む" aria-label="キーワード"></form>
 <p id="msg" role="status"></p>{back}</header>
