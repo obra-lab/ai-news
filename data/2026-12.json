@@ -140,6 +140,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://wirelesswire.jp/2026/12/95261/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "自分でAIネイティブなメールサーバーを書いてGMailからの脱却を図ったら、とんでもなく楽しい世界になった",
+  "published": "2026-12-27T00:49:28+00:00",
+  "added": "2026-12-27T11:10:05.367431+00:00",
+  "title": "AI向けメールサーバーを自作しGmail脱却",
+  "points": [
+   "清水亮氏がAI前提のメールサーバーを自作",
+   "AIセッションごとにアドレスを持ち会話できる",
+   "背景はGmailの外部AIアクセス制限方針"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
   "source": "はてブ IT",
   "group": "国内",
