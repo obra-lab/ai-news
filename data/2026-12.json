@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+  "source": "TechCrunch",
+  "group": "海外",
+  "original_title": "Asia-Pacific ends 2026 on high cyber alert",
+  "published": "2026-12-27T17:00:00+00:00",
+  "added": "2026-12-27T18:10:00.476404+00:00",
+  "title": "アジア太平洋で年末にサイバー攻撃が多発",
+  "points": [
+   "中国の決済企業50社超がAI支援の攻撃を受けた",
+   "社内システムの銀行接続で不正送金したとみられる",
+   "韓国でも約86万人の情報がAI関与の疑いで流出か"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://sakana.ai/defense-are-interview-2026/",
   "source": "Sakana AI",
   "group": "公式",
