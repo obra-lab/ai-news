@@ -13,7 +13,7 @@ OUT = ROOT / "_site"
 NAME = os.getenv("SITE_NAME") or "最新AIニュースまとめ"
 URL = (os.getenv("SITE_URL") or "http://localhost:8840").rstrip("/")
 JST = timezone(timedelta(hours=9))
-DAYS_ON_TOP = 3
+DAYS_PER_PAGE = 7
 WEEK = "月火水木金土日"
 
 CSS = """
@@ -53,6 +53,10 @@ article ul{margin:8px 0 0;padding-left:1.1em;font-size:14px;line-height:1.55}art
 .meta{margin:auto 0 0;padding-top:8px;border-top:1px solid var(--line);font-size:13px;color:var(--sub)}.meta b{color:var(--ink)}
 h3+.meta{margin-top:12px}
 .meta img{width:16px;height:16px;margin-right:6px;vertical-align:-3px;object-fit:contain}
+.pager{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:36px}
+.pager a,.pager b{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:88px;min-height:52px;padding:4px 12px;border:1px solid #9aa4ae;border-radius:8px;color:var(--ink);font-weight:700;line-height:1.3;text-decoration:none}
+.pager a:hover{border-color:var(--link);color:var(--link)}.pager b{background:var(--ink);border-color:var(--ink);color:#fff}
+.pager small{font-weight:400;font-size:12px}
 footer{margin-top:40px;padding-block:20px 40px;border-top:1px solid var(--line);font-size:14px;color:var(--sub)}
 [hidden]{display:none!important}
 """
@@ -70,6 +74,7 @@ const pick=t=>{tag=t;history.replaceState(null,'',t?'#'+encodeURIComponent(t):lo
 document.addEventListener('click',e=>{const b=e.target.closest('button[data-tag]');if(b)pick(b.dataset.tag===tag?'':b.dataset.tag)});
 q.addEventListener('input',f);f();
 q.form.addEventListener('submit',e=>e.preventDefault());
+for(const a of document.querySelectorAll('.pager a'))a.addEventListener('click',()=>{a.hash=location.hash});
 day.addEventListener('click',()=>{try{day.showPicker()}catch{}});
 day.addEventListener('change',()=>{const v=day.value;msg.textContent='';if(!v)return;
 if(DAYS.includes(v))location.href=ROOT+'d/'+v+'.html'+location.hash;else msg.textContent=v.replaceAll('-','/')+' の記事はありません。'})}
@@ -100,7 +105,35 @@ def card(it, root):
             f'<p class="meta">{icon(it["source"], root)}<b>{h(it["source"])}</b>{clock}</p></article>')
 
 
-def page(title, days, by_day, root, picked=""):
+def weeks(days):
+    """新しい日から7日ずつに区切る(記事のない日も1日と数える)。"""
+    newest, out = datetime.fromisoformat(days[0]), {}
+    for d in days:
+        out.setdefault((newest - datetime.fromisoformat(d)).days // DAYS_PER_PAGE, []).append(d)
+    return list(out.values())
+
+
+def pager(pages, now, root):
+    if len(pages) < 2:
+        return ""
+    short = lambda d: f"{int(d[5:7])}/{int(d[8:])}"
+    out, last = [], -1
+    for n, ds in enumerate(pages):
+        if n not in (0, len(pages) - 1) and abs(n - now) > 2:
+            continue
+        if n - last > 1:
+            out.append("<span>…</span>")
+        last = n
+        label = f"{n + 1}<small>{short(ds[-1])}〜{short(ds[0])}</small>"
+        out.append(f'<b aria-current="page">{label}</b>' if n == now else f'<a href="{root}{page_path(n)}">{label}</a>')
+    return f'<nav class="pager" aria-label="ページ">{"".join(out)}</nav>'
+
+
+def page_path(n):
+    return f"p/{n + 1}.html" if n else "index.html"
+
+
+def page(title, days, by_day, root, picked="", nav=""):
     shown = [i for d in days for i in by_day[d]]
     every = sorted(by_day)
     used = {t for i in shown for t in i.get("tags", [])}
@@ -118,7 +151,7 @@ def page(title, days, by_day, root, picked=""):
 {chips}<form><label for="day">日付から探す <input id="day" type="date" min="{every[0]}" max="{every[-1]}" value="{picked}"></label>
 <input id="q" type="search" placeholder="キーワードで絞り込む" aria-label="キーワード"></form>
 <p id="msg" role="status"></p>{back}</header>
-<main>{body}<p id="none" hidden>該当する記事はありません。</p></main>
+<main>{body}<p id="none" hidden>該当する記事はありません。</p>{nav}</main>
 <footer>※要約はAIで生成しています。誤りがあり得るため、正確な内容はリンク先の記事で確認してください。 <a href="{root}feed.xml">Atomフィード</a></footer><script>const ROOT={json.dumps(root)},DAYS={json.dumps(every)};{JS}</script></body></html>"""
 
 
@@ -138,11 +171,15 @@ def main():
     for i in items:
         by_day.setdefault(f"{local(i):%Y-%m-%d}", []).append(i)
     days = sorted(by_day, reverse=True)
-    (OUT / "d").mkdir(parents=True, exist_ok=True)
+    for sub in ("d", "p"):
+        (OUT / sub).mkdir(parents=True, exist_ok=True)
     if (ROOT / "icons").exists():
         shutil.copytree(ROOT / "icons", OUT / "icons", dirs_exist_ok=True)
     write = lambda p, s: (OUT / p).write_text(s, "utf-8")
-    write("index.html", page(NAME, days[:DAYS_ON_TOP], by_day, ""))
+    pages = weeks(days)
+    for n, ds in enumerate(pages):
+        root = "../" if n else ""
+        write(page_path(n), page(f"{NAME} - {n + 1}ページ目" if n else NAME, ds, by_day, root, nav=pager(pages, n, root)))
     for d in days:
         write(f"d/{d}.html", page(f"{day_label(d)}のAIニュース - {NAME}", [d], by_day, "../", d))
     write("feed.xml", feed([i for i in items if i.get("points")][:50]))
