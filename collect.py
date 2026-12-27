@@ -33,7 +33,7 @@ truststore.inject_into_ssl()  # OSの証明書を使う(ウイルス対策ソフ
 
 import feedparser
 import trafilatura
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
@@ -74,6 +74,7 @@ class Summary(BaseModel):
     points: list[str]
     tags: list[Tag]
     is_ai: bool
+    score: int = Field(3, ge=1, le=5)  # 注目度。post.py が投稿する記事を選ぶのに使う
 
 
 def log(*a):
@@ -336,7 +337,7 @@ def apply():
             points = [p.strip().rstrip("。") for p in s.points if p.strip()]
             if len(points) != 3 or not s.title.strip() or not s.tags or max(map(width, points)) > 30:
                 raise ValueError("3項目でない、長すぎる、またはタグがない")
-            it.update(title=s.title.strip(), points=points, is_ai=s.is_ai, tags=list(dict.fromkeys(s.tags))[:2], model=str(d.get("model") or "Claude")[:40])
+            it.update(title=s.title.strip(), points=points, is_ai=s.is_ai, tags=list(dict.fromkeys(s.tags))[:2], score=s.score, model=str(d.get("model") or "Claude")[:40])
             it.pop("excerpt", None)
             it.pop("tries", None)
             ok += 1
