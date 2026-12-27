@@ -1,6 +1,7 @@
 """data/*.json から静的サイトを _site/ に作る。"""
 import json
 import os
+import re
 import shutil
 from datetime import datetime, timedelta, timezone
 from html import escape as h
@@ -39,7 +40,8 @@ input{font:inherit;font-size:16px;font-weight:400;height:44px;padding:0 12px;bor
 #q{flex:0 1 360px}
 #msg{color:#b3261e}#msg:empty{display:none}
 :focus-visible{outline:3px solid var(--link);outline-offset:2px}
-h2{margin:28px 0 14px;font-weight:900;font-size:22px}
+/* 数字は漢字より低く見えるので少し大きくしてそろえる */
+h2{margin:28px 0 14px;font-family:inherit;font-weight:700;font-size:22px}h2 b{font-size:1.15em}
 h2 small{font-weight:400;font-size:15px;color:var(--sub);margin-left:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
 article{position:relative;display:flex;flex-direction:column;height:266px;padding:14px 16px 12px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 3px #14191f14}
@@ -94,6 +96,10 @@ def day_label(day):
     return f"{d.year}年{d.month}月{d.day}日({WEEK[d.weekday()]})"
 
 
+def big_digits(s):
+    return re.sub(r"\d+", r"<b>\g<0></b>", s)
+
+
 def card(it, root):
     # 日付しか出さないソースは 0:00 UTC になるので時刻を表示しない
     clock = "" if it["published"][11:19] == "00:00:00" else f" {local(it):%H:%M}"
@@ -137,7 +143,7 @@ def page(title, days, by_day, root, picked="", nav=""):
     chips = "".join(f'<button type="button" data-tag="{h(t)}" aria-pressed="false">{h(t)}</button>' for t in TAGS if t in used)
     chips = f'<nav id="tags" aria-label="タグで絞り込む"><button type="button" data-tag="" aria-pressed="true">すべて</button>{chips}</nav>' if chips else ""
     back = f'<p><a href="{root}index.html">最新の記事に戻る</a></p>' if picked else ""
-    body = "".join(f"<section><h2>{day_label(d)}<small>{len(by_day[d])}件</small></h2><div class='grid'>{''.join(card(i, root) for i in by_day[d])}</div></section>" for d in days)
+    body = "".join(f"<section><h2>{big_digits(day_label(d))}<small>{len(by_day[d])}件</small></h2><div class='grid'>{''.join(card(i, root) for i in by_day[d])}</div></section>" for d in days)
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{h(title)}</title><meta name="description" content="厳選ソースのAIニュースを3行で要約。毎時更新。">
