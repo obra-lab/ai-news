@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
+  "published": "2026-12-27T22:00:00+00:00",
+  "added": "2026-12-27T22:09:54.176801+00:00",
+  "title": "AnthropicがAI規制で競争封じとの指摘",
+  "points": [
+   "技術者がAnthropicの規制推進は競争排除と主張",
+   "DeepSeekはSonnet 5.5の56.5分の1の費用も",
+   "対抗策としてオープンモデルの利用拡大を提唱"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制",
+   "ビジネス"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
   "source": "TechCrunch",
   "group": "海外",
