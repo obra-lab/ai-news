@@ -1,0 +1,32 @@
+name: post
+on:
+  schedule:
+    - cron: "20 * * * *" # 毎時20分。00分台の記事の更新が終わったあと
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: post
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: python post.py --pick
+      - name: Save record
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A posted.json || true
+          git diff --cached --quiet || (git commit -qm "Record post" && git pull -q --rebase && git push -q)
+      - run: python post.py --send
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
+          BUFFER_SERVICE: ${{ secrets.BUFFER_SERVICE }}
