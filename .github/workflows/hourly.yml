@@ -1,7 +1,8 @@
 name: hourly
 on:
-  schedule:
-    - cron: "50 * * * *" # 毎時50分。00分に動くClaudeの要約の前に見出しを集めておく
+  # 一時停止中。再開するときは次の2行の # を外す
+  # schedule:
+  #   - cron: "50 * * * *" # 毎時50分。00分に動くClaudeの要約の前に見出しを集めておく
   workflow_dispatch:
   push:
     branches: [main]

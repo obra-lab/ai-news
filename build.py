@@ -119,7 +119,7 @@ def page(title, days, by_day, root, picked=""):
 <input id="q" type="search" placeholder="キーワードで絞り込む" aria-label="キーワード"></form>
 <p id="msg" role="status"></p>{back}</header>
 <main>{body}<p id="none" hidden>該当する記事はありません。</p></main>
-<footer>要約はAIで生成しています。誤りがあり得るため、正確な内容はリンク先の記事で確認してください。 <a href="{root}feed.xml">Atomフィード</a></footer><script>const ROOT={json.dumps(root)},DAYS={json.dumps(every)};{JS}</script></body></html>"""
+<footer>※要約はAIで生成しています。誤りがあり得るため、正確な内容はリンク先の記事で確認してください。 <a href="{root}feed.xml">Atomフィード</a></footer><script>const ROOT={json.dumps(root)},DAYS={json.dumps(every)};{JS}</script></body></html>"""
 
 
 def feed(items):
