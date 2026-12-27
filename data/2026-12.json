@@ -20,6 +20,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う",
+  "published": "2026-12-27T08:46:58+00:00",
+  "added": "2026-12-27T12:09:51.161177+00:00",
+  "title": "辻元清美氏が「AIから自立」を宣言",
+  "points": [
+   "辻元氏が年末を機にAI断ちすると宣言した",
+   "人に話しにくい悩みを夜中まで相談していた",
+   "相談した履歴は31日にすべて消去するという"
+  ],
+  "is_ai": true,
+  "tags": [
+   "小ネタ"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.cnn.co.jp/tech/35257074.html",
   "source": "はてブ IT",
   "group": "国内",
