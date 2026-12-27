@@ -108,8 +108,6 @@ def page(title, days, by_day, root, picked=""):
     chips = f'<nav id="tags" aria-label="タグで絞り込む"><button type="button" data-tag="" aria-pressed="true">すべて</button>{chips}</nav>' if chips else ""
     back = f'<p><a href="{root}index.html">最新の記事に戻る</a></p>' if picked else ""
     body = "".join(f"<section><h2>{day_label(d)}<small>{len(by_day[d])}件</small></h2><div class='grid'>{''.join(card(i, root) for i in by_day[d])}</div></section>" for d in days)
-    models = "、".join(sorted({i["model"] for i in shown if i.get("model")}))
-    note = f"要約はAI({h(models)})が自動で作っています。誤りがありえるので、正確な内容はリンク先の記事で確認してください。" if models else ""
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{h(title)}</title><meta name="description" content="厳選ソースのAIニュースを3行で要約。毎時更新。">
@@ -121,7 +119,7 @@ def page(title, days, by_day, root, picked=""):
 <input id="q" type="search" placeholder="キーワードで絞り込む" aria-label="キーワード"></form>
 <p id="msg" role="status"></p>{back}</header>
 <main>{body}<p id="none" hidden>該当する記事はありません。</p></main>
-<footer>{note} <a href="{root}feed.xml">Atomフィード</a></footer><script>const ROOT={json.dumps(root)},DAYS={json.dumps(every)};{JS}</script></body></html>"""
+<footer>要約はAIで生成しています。誤りがあり得るため、正確な内容はリンク先の記事で確認してください。 <a href="{root}feed.xml">Atomフィード</a></footer><script>const ROOT={json.dumps(root)},DAYS={json.dumps(every)};{JS}</script></body></html>"""
 
 
 def feed(items):
