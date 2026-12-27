@@ -1458,6 +1458,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://netaful.jp/diy/0220355.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "自作Muse Charm（M5StickS3）でマルと話せるようになった｜Museの外部ボディ「ソトマル」セットアップ実録 - ネタフル",
+  "published": "2026-12-24T10:34:46+00:00",
+  "added": "2026-12-27T08:10:00.075218+00:00",
+  "title": "M5StickS3でMuse用の外部端末を自作",
+  "points": [
+   "M5StickS3にMuse用ソフトを入れ声で会話できた",
+   "SDKトークンを本体へ送らないと接続に失敗する",
+   "日本語の文字化けはCJKフォント版の導入で解消"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
   "source": "MIT Tech Review",
   "group": "海外",
