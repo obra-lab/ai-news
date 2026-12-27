@@ -1,5 +1,24 @@
 [
  {
+  "url": "https://gigazine.net/news/20261227-sculta/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
+  "published": "2026-12-27T06:00:00+00:00",
+  "added": "2026-12-27T06:08:57.838081+00:00",
+  "title": "AIエージェント向け3Dエンジン「Sculta」",
+  "points": [
+   "ヘッドレスBlenderを代替するRust製エンジン",
+   "ネイティブ版は約1.7MB、WASM版は約0.8MB",
+   "MCPやCLI経由でAIエージェントから利用できる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール"
+  ],
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
   "source": "ITmedia AI+",
   "group": "国内",
