@@ -42,11 +42,14 @@ input{font:inherit;font-size:16px;font-weight:400;height:44px;padding:0 12px;bor
 h2{margin:28px 0 14px;font-weight:900;font-size:22px}
 h2 small{font-weight:400;font-size:15px;color:var(--sub);margin-left:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
-article{position:relative;display:flex;flex-direction:column;padding:14px 16px 12px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 3px #14191f14}
+article{position:relative;display:flex;flex-direction:column;height:266px;padding:14px 16px 12px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 3px #14191f14}
 article:hover{border-color:var(--link)}
-h3{margin:0;font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+/* カードの大きさをそろえる: 見出し2行、要約は3項目×2行ぶんの枠を必ず取り、あふれたら…にする */
+h3{margin:0;height:2.8em;font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+h3 a,li span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+li span{overflow-wrap:anywhere}
 h3 a{color:var(--ink);text-decoration:none}h3 a::after{content:'';position:absolute;inset:0;border-radius:10px}article:hover h3 a{color:var(--link)}
-article ul{margin:8px 0 12px;padding-left:1.1em;font-size:14px;line-height:1.55}article li+li{margin-top:2px}
+article ul{margin:8px 0 0;padding-left:1.1em;font-size:14px;line-height:1.55}article li+li{margin-top:4px}
 .meta{margin:auto 0 0;padding-top:8px;border-top:1px solid var(--line);font-size:13px;color:var(--sub)}.meta b{color:var(--ink)}
 h3+.meta{margin-top:12px}
 .meta img{width:16px;height:16px;margin-right:6px;vertical-align:-3px;object-fit:contain}
@@ -90,9 +93,9 @@ def day_label(day):
 def card(it, root):
     # 日付しか出さないソースは 0:00 UTC になるので時刻を表示しない
     clock = "" if it["published"][11:19] == "00:00:00" else f" {local(it):%H:%M}"
-    points = "".join(f"<li>{h(p)}</li>" for p in it.get("points", []))
+    points = "".join(f"<li><span>{h(p)}</span></li>" for p in it.get("points", []))
     return (f'<article data-tags="{h("|".join(it.get("tags", [])))}">'
-            f'<h3><a href="{h(it["url"])}" rel="noopener" target="_blank">{h(it.get("title") or it["original_title"])}</a></h3>'
+            f'<h3><a href="{h(it["url"])}" rel="noopener" target="_blank" title="{h(it.get("title") or it["original_title"])}">{h(it.get("title") or it["original_title"])}</a></h3>'
             f'{"<ul>" + points + "</ul>" if points else ""}'
             f'<p class="meta">{icon(it["source"], root)}<b>{h(it["source"])}</b>{clock}</p></article>')
 

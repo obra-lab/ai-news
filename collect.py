@@ -58,10 +58,10 @@ AI_WORDS = re.compile(
 
 PROMPT = f"""あなたはAIニュースサイトの編集者です。渡された記事を、日本の開発者が10秒で要点をつかめるように日本語で要約します。
 
-- title: 記事の見出しを自然な日本語にしたもの。45字以内。固有名詞は原文の表記のまま。元が日本語で45字以内ならそのまま使う
-- points: ちょうど3項目。各25〜45字の1文、常体。句点は付けない。1つ目に「何が起きたか」、残りに重要な数字・仕組み・影響を書く
+- title: 記事の見出しを自然な日本語にしたもの。28字以内。固有名詞は原文の表記のまま。元が日本語で28字以内ならそのまま使う
+- points: ちょうど3項目。各18〜28字の1文、常体(カードの枠に入る長さ。英数字は2文字で1字と数える)。句点は付けない。1つ目に「何が起きたか」、残りに重要な数字・仕組み・影響を書く
   1項目に1つのことだけ書き、見出しの繰り返しや前置き、肩書きは省く
-  長さの例: 「32GBのGPUを中心に組み、総額は約3,223ドルまで上昇した」
+  長さの例: 「32GBのGPUを中心に組み、総額は約3,223ドル」
 - tags: 次から1〜2個。いちばん合うものを先に書き、2個目ははっきり当てはまるときだけ付ける
   最新LLM=新しいLLMの発表・更新そのものが主題のときだけ(モデルを使った話や比較には付けない) / ツール=AIを使った道具そのものの紹介・更新(Claude Code、MCPサーバー、SDK、ライブラリなど) / 製品・機能=一般向けサービスや機器の新機能 / 開発=作り方・設定・設計など実装の話 / 記事=解説・考察・体験談 / 研究=論文や研究成果 / ビジネス=企業・投資・提携 / 社会・規制=法律・事件・教育など / セキュリティ=攻撃・脆弱性・安全対策 / ゲーム=ゲーム関連 / 小ネタ=気軽に読める面白い話
 - is_ai: 記事の主題がAI・機械学習なら true。軽く触れているだけ、広告、セール情報なら false
@@ -292,6 +292,11 @@ def save(items):
         tmp.replace(f)
 
 
+def width(s):
+    """見た目の長さ。英数字は半分と数える。"""
+    return sum(0.5 if ord(c) < 128 else 1 for c in s)
+
+
 def waiting(items):
     return sorted((i for i in items.values() if "points" not in i and i.get("tries", 0) < MAX_TRIES),
                   key=lambda x: x["published"], reverse=True)
@@ -315,7 +320,7 @@ def apply():
             it = items[d["url"]]
             s = Summary.model_validate(d)
             points = [p.strip().rstrip("。") for p in s.points if p.strip()]
-            if len(points) != 3 or not s.title.strip() or not s.tags or max(map(len, points)) > 90:
+            if len(points) != 3 or not s.title.strip() or not s.tags or max(map(width, points)) > 30:
                 raise ValueError("3項目でない、長すぎる、またはタグがない")
             it.update(title=s.title.strip(), points=points, is_ai=s.is_ai, tags=list(dict.fromkeys(s.tags))[:2], model=str(d.get("model") or "Claude")[:40])
             it.pop("excerpt", None)
