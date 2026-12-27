@@ -1,5 +1,190 @@
 [
  {
+  "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "source": "TechCrunch",
+  "group": "海外",
+  "original_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "published": "2026-12-27T22:15:00+00:00",
+  "added": "2026-12-27T23:09:53.345587+00:00",
+  "title": "トランプ氏、半導体輸出法案は台湾攻撃招くと警告",
+  "points": [
+   "トランプ氏側が共和党に輸出規制の危険を警告",
+   "第3次世界大戦になり得ると伝えたと報道",
+   "法案は両院が全会一致で可決し拒否なければ成立"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？",
+  "published": "2026-12-27T22:00:00+00:00",
+  "added": "2026-12-27T23:09:53.345587+00:00",
+  "title": "AMD元幹部の新興AI企業が語る主権AI",
+  "points": [
+   "AMD元幹部が率いるai&が主権AI基盤を展開",
+   "3000億円超を確保し国内10拠点以上を計画",
+   "モデルは自作せず公開モデルで推論を重視"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+  "published": "2026-12-27T22:00:00+00:00",
+  "added": "2026-12-27T23:09:53.345587+00:00",
+  "title": "AI主要3社の2026年の新モデルを振り返る",
+  "points": [
+   "OpenAIなど3社が今年40回モデルを発表",
+   "最新モデルはまず限定公開する手法が定着",
+   "27年はAIがAI開発を加速する動きが焦点"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "最新LLM"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004435/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "電通、2万2600人の問い合わせ先をTeamsに集約 「窓口一本化」だけではない運用とは",
+  "published": "2026-12-27T22:00:00+00:00",
+  "added": "2026-12-27T23:09:53.345587+00:00",
+  "title": "電通、社内問い合わせ窓口をTeamsに集約",
+  "points": [
+   "電通が約2万2600人の相談窓口を一本化",
+   "AIが回答し解決できなければ担当者に引き継ぐ",
+   "所属会社を判別して会社ごとに回答を出し分け"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ",
+  "published": "2026-12-27T22:00:00+00:00",
+  "added": "2026-12-27T23:09:53.345587+00:00",
+  "title": "キリンビール、商談中にAIで購買分析",
+  "points": [
+   "キリンが営業自らAIで購買分析できる環境を整備",
+   "数十億件の購買データをBigQueryに集約",
+   "データ処理の従量課金は約4分の1に減少"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+  "published": "2026-12-27T22:00:00+00:00",
+  "added": "2026-12-27T23:09:53.345587+00:00",
+  "title": "ふるさと納税「あとふる」がMCP対応",
+  "points": [
+   "電算がAIから使える「あとふるMCP」を提供",
+   "レシートの利用可否や追加支払額を確認できる",
+   "会員登録なしで試算でき、入力内容は保存しない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール",
+   "製品・機能"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "管理工数75％減 九州電力、Microsoft 365の“管理疲れ”にどう対処？",
+  "published": "2026-12-27T22:00:00+00:00",
+  "added": "2026-12-27T23:09:53.345587+00:00",
+  "title": "九州電力、Microsoft 365の管理工数75％減",
+  "points": [
+   "九州電力がMicrosoft 365の運用を自動化",
+   "管理者の払い出し作業は月80時間から20時間に",
+   "AIが参照するデータの権限管理にも対応"
+  ],
+  "is_ai": false,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+  "published": "2026-12-27T22:00:00+00:00",
+  "added": "2026-12-27T23:09:53.345587+00:00",
+  "title": "Claude Enterpriseの設定が1月5日に変更",
+  "points": [
+   "Claude Enterpriseで新モデル設定が自動変更",
+   "受け入れない場合は事前にオプトアウトが必要",
+   "ChatGPTは通知なしの会議文字起こしを開始"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能",
+   "最新LLM"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004357/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "その技術、実は問題だらけ？ 情シス、エンジニアを騒がせた2026年のIT論争",
+  "published": "2026-12-27T22:00:00+00:00",
+  "added": "2026-12-27T23:09:53.345587+00:00",
+  "title": "2026年のIT論争を人気記事10本で回顧",
+  "points": [
+   "ITmediaが今年注目された記事10本を紹介",
+   "コーディングAIの競争や乗り換えが話題に",
+   "C言語やパスキーなど定番技術への疑問も登場"
+  ],
+  "is_ai": false,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -498,6 +683,26 @@
    "研究",
    "社会・規制"
   ],
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://note.com/gaijineers/n/n8812444dfd43",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AI時代、若手エンジニアの未来は思っている以上に明るい｜gaijineers",
+  "published": "2026-12-26T16:44:59+00:00",
+  "added": "2026-12-27T23:09:53.345587+00:00",
+  "title": "AI時代、若手エンジニアの未来は明るい",
+  "points": [
+   "採用に関わる筆者が若手の将来を楽観視",
+   "AIで経験の差が縮まり試作で提案できる",
+   "AIが書いた設計を深掘りして学ぶことを推奨"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
