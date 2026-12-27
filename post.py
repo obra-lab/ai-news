@@ -23,6 +23,7 @@ API = "https://api.buffer.com"
 REPO, GH_USER = "obra-lab/ai-news", "obra-dot"
 POSTED, NEXT = ROOT / "posted.json", ROOT / "_work" / "post.json"
 JST = timezone(timedelta(hours=9))
+HOURS = range(9, 22)  # 投稿する時間帯(日本時間)。9:00〜21:59
 LIMITS = {"twitter": 280, "bluesky": 300, "threads": 500, "mastodon": 500}
 
 
@@ -50,12 +51,13 @@ def compose(it, service):
 
 
 def choose(items, posted, now):
-    """今日の記事のうち未投稿の1件。直近1時間あまりに追加された記事を優先し、その中では score の高い順。"""
-    today = now.astimezone(JST).date()
+    """今日の記事(前日の投稿終了後の分も含む)のうち未投稿の1件。直近1時間あまりに追加された記事を優先し、その中では score の高い順。"""
+    midnight = now.astimezone(JST).replace(hour=0, minute=0, second=0, microsecond=0)
+    start = midnight - timedelta(hours=24 - HOURS.stop)
     def ok(i):
         pub, added = when(i["published"]), when(i["added"])
         # 海外の記事は日本時間で前日付になりやすいので、今日追加された2日以内の記事も含める
-        is_today = pub.astimezone(JST).date() == today or (added.astimezone(JST).date() == today and now - pub < timedelta(days=2))
+        is_today = pub >= start or (added >= start and now - pub < timedelta(days=2))
         return is_today and i.get("points") and i.get("is_ai", True) and i["url"] not in posted
     def rank(i):
         return now - when(i["added"]) < timedelta(minutes=75), i.get("score", 3), i["group"] == "公式", i["published"]
@@ -67,6 +69,8 @@ def load_posted():
 
 
 def pick(now):
+    if now.astimezone(JST).hour not in HOURS:
+        return print("投稿する時間帯ではない")
     posted = load_posted()
     if posted and now - max(map(when, posted.values())) < timedelta(minutes=40):
         return print("前回の投稿から40分たっていないので見送り")
