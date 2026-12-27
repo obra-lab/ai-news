@@ -175,9 +175,14 @@ def read_once(src):
             if not t or not url:
                 continue
             body = e.content[0].value if e.get("content") else e.get("summary", "")
+            if src.get("skip") and re.search(src["skip"], strip_tags(body)):
+                continue
+            title = strip_tags(e.get("title")) or url
+            if src.get("anchor"):  # 1ページに全版が並ぶ更新履歴。#以降で版を区別し、版番号だけの見出しに名前を足す
+                url, title = url + "#" + urlsplit(e.link).fragment, f"{src['name']} {title}"
             out.append({
                 "url": url, "source": src["name"], "group": src["group"],
-                "original_title": strip_tags(e.get("title")) or url,
+                "original_title": title,
                 "published": datetime.fromtimestamp(calendar.timegm(t), timezone.utc).isoformat(),
                 "excerpt": strip_tags(body),
             })
@@ -241,9 +246,9 @@ def article_text(item):
         if allowed(item["url"]):
             page = get(item["url"])
             mark = urlsplit(item["url"]).fragment
-            if mark:  # 1ページに全履歴が並ぶ更新履歴は、その日の分(次の h2 まで)だけを使う
+            if mark:  # 1ページに全履歴が並ぶ更新履歴は、その日の分(次の見出しまで)だけを使う
                 part = page.decode("utf-8", "replace").partition(f'id="{mark}"')[2]
-                text = strip_tags(part.partition(">")[2].split("<h2", 1)[0])
+                text = strip_tags(part.partition(">")[2].split("<h2", 1)[0].split("update-container", 1)[0])
             else:
                 text = trafilatura.extract(page) or ""
     except Exception as ex:

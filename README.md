@@ -31,6 +31,7 @@
 - `filter`: `true` にすると、AI関連の語を含む記事だけを拾う
 - `type`: RSSのないサイトは `"html"`(一覧ページから日付と見出しを読む)
 - `type`: `"papers"` は Hugging Face Daily Papers 用。`days` 日前までさかのぼり、`min_votes` 票以上の論文を拾う
+- `anchor`: 1ページに全版が並ぶ更新履歴用。`skip`: 本文がこの正規表現に合う記事を載せない
 - `site`: アイコンを取るページ。省略するとRSSと同じドメイン
 
 `python collect.py --check` で、全ソースが読めるかを確認できます。

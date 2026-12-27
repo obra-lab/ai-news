@@ -6,7 +6,7 @@
   {"name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "group": "公式", "site": "https://huggingface.co/"},
   {"name": "Microsoft Research", "url": "https://www.microsoft.com/en-us/research/feed/", "group": "公式", "site": "https://www.microsoft.com/en-us/research/"},
   {"name": "NVIDIA", "url": "https://blogs.nvidia.com/feed/", "group": "公式"},
-  {"name": "Claude Code", "url": "https://github.com/anthropics/claude-code/releases.atom", "group": "公式", "site": "https://claude.com/"},
+  {"name": "Claude Code", "url": "https://code.claude.com/docs/en/changelog/rss.xml", "group": "公式", "anchor": true, "skip": "^Bug fixes and reliability improvements$", "site": "https://claude.com/"},
   {"name": "Anthropic", "url": "https://www.anthropic.com/news", "group": "公式", "type": "html"},
   {"name": "Sakana AI", "url": "https://sakana.ai/feed.xml", "group": "公式"},
   {"name": "Meta", "url": "https://about.fb.com/news/tag/ai/feed/", "group": "公式"},
