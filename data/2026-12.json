@@ -1,5 +1,46 @@
 [
  {
+  "url": "https://sakana.ai/defense-are-interview-2026/",
+  "source": "Sakana AI",
+  "group": "公式",
+  "original_title": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
+  "published": "2026-12-27T15:00:00+00:00",
+  "added": "2026-12-27T14:09:56.443195+00:00",
+  "title": "Sakana AIの防衛分野エンジニアに聞く",
+  "points": [
+   "Sakana AIが防衛部門の技術者の談話を公開",
+   "映像や音声の報告を抽出し地図に統合する",
+   "現地で使ってもらい、翌日に直す開発を回す"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
+  "published": "2026-12-27T13:10:00+00:00",
+  "added": "2026-12-27T14:09:56.443195+00:00",
+  "title": "アポロ8号の写真に核実験の閃光、AIで発見",
+  "points": [
+   "1968年の宇宙写真から核実験の閃光を発見",
+   "Claude Opus 5.6で画像目録を検索した",
+   "日時と方向が中国の水爆実験と一致した"
+  ],
+  "is_ai": true,
+  "tags": [
+   "小ネタ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261227-cli-printing-press/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -529,6 +570,26 @@
    "記事"
   ],
   "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Laptop-sized open models match frontier 11 months later",
+  "published": "2026-12-26T04:16:33+00:00",
+  "added": "2026-12-27T14:09:56.443195+00:00",
+  "title": "ノートPC向け小型モデル、11か月差で追随",
+  "points": [
+   "小型の公開モデルは平均11.2か月で最前線に並ぶ",
+   "48GBのMacは27年半ばにFable 5級の見込み",
+   "事実の記憶では約28か月遅れと差が大きい"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
