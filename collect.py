@@ -10,6 +10,7 @@
   なければ要約なし(見出しとリンクだけ)で保存する。要約は SUMMARIZE.md の手順で後から付ける
 """
 import calendar
+import gzip
 import hashlib
 import html
 import json
@@ -82,7 +83,9 @@ def log(*a):
 def get(url, limit=5_000_000):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=25) as r:
-        return r.read(limit)
+        b = r.read(limit)
+    # 頼んでいなくても gzip のまま返すサイトがある(DeepMind)
+    return gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b
 
 
 def clean_url(url):
@@ -118,6 +121,20 @@ def read_html_list(src):
     return out
 
 
+def read_pattern_list(src):
+    """RSSのないサイト用。sources.json の pattern (url / title / date / あれば text) で一覧ページを読む。"""
+    page = get(src["url"]).decode("utf-8", "replace")
+    out = {}
+    for m in re.finditer(src["pattern"], page, re.S):
+        g, d = m.groupdict(), m["date"]
+        t = datetime.strptime(d, "%Y-%m-%d") if d[0].isdigit() else datetime.strptime(d[:3] + d[d.index(" "):], "%b %d, %Y")
+        url = urljoin(src["url"], html.unescape(g["url"]))
+        if urlsplit(url).scheme in ("http", "https"):
+            out.setdefault(url, {"url": url, "source": src["name"], "group": src["group"], "original_title": strip_tags(g["title"]),
+                                 "published": t.replace(tzinfo=timezone.utc).isoformat(), "excerpt": strip_tags(g.get("text"))})
+    return list(out.values())
+
+
 def read_feed(src):
     result = read_once(src)
     if result[2]:  # 一時的な失敗があるので1回だけ読み直す
@@ -130,7 +147,7 @@ def read_once(src):
     """1ソースを読み、(ソース, 記事リスト, エラー) を返す。1つ落ちても全体は止めない。"""
     try:
         if src.get("type") == "html":
-            out = read_html_list(src)
+            out = read_pattern_list(src) if src.get("pattern") else read_html_list(src)
             return src, out, None if out else "一覧を読めない(ページの作りが変わった可能性)"
         feed = feedparser.parse(get(src["url"]))
         if not feed.entries:
@@ -206,7 +223,13 @@ def article_text(item):
     text = ""
     try:
         if allowed(item["url"]):
-            text = trafilatura.extract(get(item["url"])) or ""
+            page = get(item["url"])
+            mark = urlsplit(item["url"]).fragment
+            if mark:  # 1ページに全履歴が並ぶ更新履歴は、その日の分(次の h2 まで)だけを使う
+                part = page.decode("utf-8", "replace").partition(f'id="{mark}"')[2]
+                text = strip_tags(part.partition(">")[2].split("<h2", 1)[0])
+            else:
+                text = trafilatura.extract(page) or ""
     except Exception as ex:
         log("  本文なし", item["url"], type(ex).__name__)
     return max(text, item.get("excerpt", ""), key=len)[:BODY_CHARS]

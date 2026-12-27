@@ -971,6 +971,25 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
+  "source": "DeepSeek",
+  "group": "公式",
+  "original_title": "Search API now supports image search",
+  "published": "2026-12-25T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "DeepSeekのSearch APIが画像検索に対応",
+  "points": [
+   "Search APIで画像検索が可能になった",
+   "テキストや参照画像で類似画像を検索できる",
+   "料金はテキスト検索と同じ"
+  ],
+  "tags": [
+   "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
   "source": "ITmedia AI+",
   "group": "国内",
@@ -2106,6 +2125,25 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+  "source": "Cohere",
+  "group": "公式",
+  "original_title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+  "published": "2026-12-23T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "CohereとAleph Alphaの統合が完了",
+  "points": [
+   "規制当局の承認を経て企業統合が完了",
+   "統合後はCohereブランドで世界展開",
+   "企業や政府向けのソブリンAIを強化"
+  ],
+  "tags": [
+   "ビジネス"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://automaton-media.com/articles/newsjp/20261223-486541/",
   "source": "はてブ IT",
   "group": "国内",
@@ -2438,6 +2476,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "source": "Mistral AI",
+  "group": "公式",
+  "original_title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "published": "2026-12-22T12:00:42+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Mistral、科学研究チームDiscovery発足",
+  "points": [
+   "科学的発見を目指す研究チームを新設",
+   "科学者12人規模で来年大幅に増員予定",
+   "オープンなモデルと研究ツールを開発"
+  ],
+  "tags": [
+   "研究",
+   "ビジネス"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://openai.com/index/openai-safety-cases-update",
   "source": "OpenAI",
   "group": "公式",
@@ -2592,6 +2650,25 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+  "source": "Kimi",
+  "group": "公式",
+  "original_title": "Kimi K3.2 Flash",
+  "published": "2026-12-22T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Kimi K3.2 Flashを発表",
+  "points": [
+   "高速・低価格の小型モデルが登場",
+   "100万トークン文脈で画像と動画に対応",
+   "API価格は入力0.30ドル、出力1.20ドル"
+  ],
+  "tags": [
+   "最新LLM"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
   "source": "OpenAI",
   "group": "公式",
@@ -2645,6 +2722,25 @@
   "tags": [
    "記事",
    "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://cohere.com/blog/from-ai-agents-to-human-agency",
+  "source": "Cohere",
+  "group": "公式",
+  "original_title": "From AI agents to human agency: four trends to watch in 2027",
+  "published": "2026-12-22T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "AIエージェントと人の主体性、2027年の4潮流",
+  "points": [
+   "Cohereが2027年に注目すべき4傾向を解説",
+   "AIが生む新しい仕事の見極めが論点",
+   "自動化は件数より作業の種類が重要な可能性"
+  ],
+  "tags": [
+   "記事"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -2821,6 +2917,25 @@
   "tags": [
    "製品・機能",
    "ビジネス"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "source": "Meta",
+  "group": "公式",
+  "original_title": "Muse Network: Connect Your Muses and Get More Done Together",
+  "published": "2026-12-21T20:20:58+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Muse Network、Muse同士を連携可能に",
+  "points": [
+   "信頼する相手のMuseと接続できる機能を発表",
+   "予定調整や情報伝達をエージェント同士で分担",
+   "Spacesを共有して共同作業も可能"
+  ],
+  "tags": [
+   "製品・機能"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -3880,6 +3995,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+  "source": "Meta",
+  "group": "公式",
+  "original_title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+  "published": "2026-12-18T20:00:47+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Metaの2026年総括：MuseとAIグラス",
+  "points": [
+   "MetaがAI関連の1年の成果を振り返り",
+   "個人向けAIエージェントMuseを投入",
+   "動画・画像生成の新モデルも公開"
+  ],
+  "tags": [
+   "製品・機能",
+   "ビジネス"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
   "source": "Google Research",
   "group": "公式",
@@ -4773,6 +4908,25 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://mistral.ai/news/mistral-5/",
+  "source": "Mistral AI",
+  "group": "公式",
+  "original_title": "Mistral 5. Nano and Flash",
+  "published": "2026-12-17T12:00:06+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Mistral 5のNanoとFlashを発表",
+  "points": [
+   "オープンな2モデルのプレビュー版を公開",
+   "Nanoは950億で単一Hopper GPUで動作",
+   "FlashはAA指数40.4で4220億の規模"
+  ],
+  "tags": [
+   "最新LLM"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
   "source": "Ars Technica",
   "group": "海外",
@@ -5058,6 +5212,63 @@
   ],
   "tags": [
    "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://cohere.com/blog/video-interview-amd-cohere",
+  "source": "Cohere",
+  "group": "公式",
+  "original_title": "Video interview: Why AMD partners with Cohere",
+  "published": "2026-12-17T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "動画インタビュー：AMDがCohereと組む理由",
+  "points": [
+   "AMD幹部がCohereとの提携の意義を語る",
+   "AMDが企業検索基盤Compassの計算を支える",
+   "機密データを保護しつつ社内情報を活用"
+  ],
+  "tags": [
+   "ビジネス"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://cohere.com/blog/introducing-north-code",
+  "source": "Cohere",
+  "group": "公式",
+  "original_title": "Introducing North Code: The sovereign AI coding platform, built for enterprise control",
+  "published": "2026-12-17T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Cohere、企業向けAIコーディング基盤North Code",
+  "points": [
+   "統制重視の企業向けに本日提供開始",
+   "PRの任意セキュリティ審査と一元管理を搭載",
+   "オンプレミス対応は2027年の予定"
+  ],
+  "tags": [
+   "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique",
+  "source": "Cohere",
+  "group": "公式",
+  "original_title": "How AI amplifies what makes us unique",
+  "published": "2026-12-17T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "AIは人の独自性をどう増幅するか",
+  "points": [
+   "Cohereの催しで人間の創造性を議論",
+   "奇術師は人の好奇心や思考の独自性を強調",
+   "チェス名人はAIによる競技の変化を語る"
+  ],
+  "tags": [
+   "記事"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -5356,6 +5567,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "source": "Google DeepMind",
+  "group": "公式",
+  "original_title": "Advancing frontier cyber defense with Gemini Titanium",
+  "published": "2026-12-16T16:00:35+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Google、防御特化のGemini Titanium発表",
+  "points": [
+   "サイバー防御向けの最先端モデルを発表",
+   "提供先は追加審査を経た承認パートナー限定",
+   "Chromiumで未知の脆弱性140件を発見"
+  ],
+  "tags": [
+   "最新LLM",
+   "セキュリティ"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
   "source": "Google AI",
   "group": "公式",
@@ -5531,6 +5762,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+  "source": "Meta",
+  "group": "公式",
+  "original_title": "Tell Your Story With New Muse Image and Video Features",
+  "published": "2026-12-16T10:00:38+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Muse、新モデルで画像・動画の制作機能を刷新",
+  "points": [
+   "MetaがMuseの新しい制作機能を発表",
+   "Muse Video 2は音声付きで最長30秒",
+   "時点を指定して動画の編集を指示できる"
+  ],
+  "tags": [
+   "製品・機能",
+   "最新LLM"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
   "source": "TechCrunch",
   "group": "海外",
@@ -5683,6 +5934,64 @@
   ],
   "tags": [
    "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://cohere.com/blog/parse-5-1",
+  "source": "Cohere",
+  "group": "公式",
+  "original_title": "Parse 5.1 — faster, smarter enterprise parsing in 80 languages.",
+  "published": "2026-12-16T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Cohere、文書解析モデルParse 5.1を公開",
+  "points": [
+   "80言語対応の文書解析モデルを更新",
+   "料金は1000ページあたり1ドル",
+   "12ベンチ平均78.5で専用解析器の首位"
+  ],
+  "tags": [
+   "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://cohere.com/blog/air-gapped-ai",
+  "source": "Cohere",
+  "group": "公式",
+  "original_title": "Air-gapped AI: How it works, security benefits, and limitations",
+  "published": "2026-12-16T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "エアギャップAIの仕組みと利点・限界",
+  "points": [
+   "Cohereが外部と隔離するAI運用を解説",
+   "アプリやデータ含む全体の隔離が必要",
+   "更新は媒体で手動搬入する必要がある"
+  ],
+  "tags": [
+   "セキュリティ",
+   "記事"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://cohere.com/blog/ai-workflow-exceptions",
+  "source": "Cohere",
+  "group": "公式",
+  "original_title": "Improving AI productivity: How exceptions reveal opportunities to save more time",
+  "published": "2026-12-16T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "AIの時短効果は例外対応から見える",
+  "points": [
+   "Cohereが生産性の測り方を解説",
+   "自動化率80%でも作業削減40%の仮想例",
+   "例外率に加え総対応時間の測定が重要"
+  ],
+  "tags": [
+   "記事"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -5974,6 +6283,25 @@
   "tags": [
    "ツール",
    "製品・機能"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+  "source": "Google DeepMind",
+  "group": "公式",
+  "original_title": "How Gemini 4 is helping scientists accelerate their research",
+  "published": "2026-12-15T17:53:30+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Gemini 4が科学者の研究を加速",
+  "points": [
+   "Gemini活用の科学研究事例を公開",
+   "無料アクセス試験に1万人超が参加",
+   "3D受動量子メモリが可能と数学的に証明"
+  ],
+  "tags": [
+   "研究"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -7071,6 +7399,25 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/",
+  "source": "Microsoft AI",
+  "group": "公式",
+  "original_title": "MAI Transcribe in Dragon Copilot: Powering 10 million clinical conversations a month",
+  "published": "2026-12-14T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Dragon CopilotにMAI Transcribe導入",
+  "points": [
+   "医療向けに調整した音声認識を全面展開",
+   "59言語で月1000万件超の診察に利用",
+   "3つの公開医療ベンチで誤り率が最低"
+  ],
+  "tags": [
+   "製品・機能"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://blog.tinect.jp/?p=91668",
   "source": "はてブ IT",
   "group": "国内",
@@ -7101,6 +7448,25 @@
    "OpenAIの最上位モデルの作例がXで話題",
    "音声と動画を直接理解できるようになった",
    "最大24時間、自律で作業と修正を繰り返す"
+  ],
+  "tags": [
+   "最新LLM"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/updates/#date-2026-12-14",
+  "source": "DeepSeek",
+  "group": "公式",
+  "original_title": "DeepSeek-V4.1-Flash-1214 Update",
+  "published": "2026-12-14T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "DeepSeek-V4.1-Flash-1214を公開",
+  "points": [
+   "Web・アプリ・APIで新版が利用可能に",
+   "並列ツール呼び出しで完了時間を短縮",
+   "PC操作能力が向上、API料金は不変"
   ],
   "tags": [
    "最新LLM"
@@ -8802,6 +9168,25 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://qwen.ai/blog?id=qwen-svg",
+  "source": "Qwen",
+  "group": "公式",
+  "original_title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+  "published": "2026-12-09T16:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Qwen-SVG:純粋なコード表現で視覚・言語・音声を統合生成",
+  "points": [
+   "コード表現による統合生成Qwen-SVG",
+   "言語・視覚・音声の意味の整合が課題",
+   "視覚や音声の潜在表現は解釈が難しい"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
   "source": "OpenAI",
   "group": "公式",
@@ -9934,6 +10319,25 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
+  "source": "Microsoft AI",
+  "group": "公式",
+  "original_title": "Governments must now define the safe frontier of AI development",
+  "published": "2026-12-08T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "政府はAI開発の安全な境界を定めるべき",
+  "points": [
+   "Microsoft AIが統治の提言を公表",
+   "perplexity上限などで開発速度を管理",
+   "安全策が不十分なら自律開発を一時停止"
+  ],
+  "tags": [
+   "社会・規制"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://huggingface.co/blog/ssh-post-quantum",
   "source": "Hugging Face",
   "group": "公式",
@@ -10396,6 +10800,44 @@
   "tags": [
    "開発",
    "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://cohere.com/blog/transcribe-2",
+  "source": "Cohere",
+  "group": "公式",
+  "original_title": "Introducing Transcribe 2 — the new frontier for open-weight speech recognition",
+  "published": "2026-12-07T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Cohere、音声認識Transcribe 2を公開",
+  "points": [
+   "オープンウェイトの2モデルを公開",
+   "Apache 2.0で端末上でも実行できる",
+   "英語の公開7データでWERは4.39%"
+  ],
+  "tags": [
+   "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
+  "source": "Cohere",
+  "group": "公式",
+  "original_title": "How Cohere’s AI helps Lemy support frontline workers",
+  "published": "2026-12-07T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "CohereのAIが支援現場の職員を後押し",
+  "points": [
+   "支援先を探すAIツールLemyを紹介",
+   "ソーシャルワーカーら現場職員向け",
+   "Cohereのモデルを利用して開発"
+  ],
+  "tags": [
+   "記事"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -11158,6 +11600,45 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://cohere.com/blog/the-cohere-effect",
+  "source": "Cohere",
+  "group": "公式",
+  "original_title": "The Cohere effect: researchers shape AI's understanding of humanity",
+  "published": "2026-12-04T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Cohere効果:研究者が形づくるAIの人間理解",
+  "points": [
+   "Cohereの研究者支援の取り組みを紹介",
+   "研究向けにモデルを公開し助成も実施",
+   "参加者から社員になり強化学習を研究"
+  ],
+  "tags": [
+   "記事"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://cohere.com/blog/sovereign-ai-in-germany",
+  "source": "Cohere",
+  "group": "公式",
+  "original_title": "Sovereign AI in Germany",
+  "published": "2026-12-04T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "ドイツにおけるソブリンAI",
+  "points": [
+   "CohereがドイツでのソブリンAIを解説",
+   "データ・基盤・技術選択・統治の管理が軸",
+   "調査では経営層の3人に1人が説明に苦労"
+  ],
+  "tags": [
+   "記事",
+   "ビジネス"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
   "source": "NVIDIA",
   "group": "公式",
@@ -11531,6 +12012,25 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+  "source": "Meta",
+  "group": "公式",
+  "original_title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+  "published": "2026-12-03T14:00:27+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Muse専用の初デバイスMuse Charm登場",
+  "points": [
+   "AIエージェントMuse専用端末を発売",
+   "価格は299ドルで初回分は数量限定",
+   "指紋ボタンを押し音声や映像で依頼する"
+  ],
+  "tags": [
+   "製品・機能"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
   "source": "MIT Tech Review",
   "group": "海外",
@@ -11584,6 +12084,26 @@
   "tags": [
    "セキュリティ",
    "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+  "source": "Mistral AI",
+  "group": "公式",
+  "original_title": "Introducing Mistral Crash Dynamics.",
+  "published": "2026-12-03T12:00:09+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Mistral Crash Dynamicsを発表",
+  "points": [
+   "車の衝突変形を予測する物理基盤モデル",
+   "正面衝突の挙動を数秒でミリ単位の精度で予測",
+   "2027年1月に重みを公開予定"
+  ],
+  "tags": [
+   "研究",
+   "製品・機能"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -11721,6 +12241,26 @@
   ],
   "tags": [
    "記事"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+  "source": "Microsoft AI",
+  "group": "公式",
+  "original_title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+  "published": "2026-12-03T00:00:00+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "音声認識の新モデルMAI Transcribe 2.5",
+  "points": [
+   "Microsoftが新音声認識モデルを公開",
+   "音声1時間0.10ドルで65言語に対応",
+   "複雑な会議で話者識別の誤りを66%削減"
+  ],
+  "tags": [
+   "最新LLM",
+   "ツール"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -11878,6 +12418,25 @@
   ],
   "tags": [
    "最新LLM",
+   "製品・機能"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+  "source": "Meta",
+  "group": "公式",
+  "original_title": "Build Your Facebook Dating Profile With Instagram",
+  "published": "2026-12-02T18:00:51+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Facebook DatingがInstagram連携を強化",
+  "points": [
+   "Instagramでデート用プロフィール作成可能に",
+   "AI相談役は米加で毎日100万人超が利用",
+   "長期記憶やクイズを追加し音声会話も予定"
+  ],
+  "tags": [
    "製品・機能"
   ],
   "is_ai": true,
@@ -12060,6 +12619,46 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+  "source": "Mistral AI",
+  "group": "公式",
+  "original_title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+  "published": "2026-12-02T10:46:44+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "LLM透かしKeyringsと検出器TextOrca",
+  "points": [
+   "出力分布を歪めないLLM透かし手法を提案",
+   "偽陽性率0.1%で検出率は91〜95%",
+   "投機的デコードでも品質に有意差なし"
+  ],
+  "tags": [
+   "研究",
+   "セキュリティ"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://mistral.ai/news/content-authenticity/",
+  "source": "Mistral AI",
+  "group": "公式",
+  "original_title": "Content authenticity and detection tools for generative AI transparency",
+  "published": "2026-12-02T10:43:32+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Mistral、AI生成物の表示・検出機能を公開",
+  "points": [
+   "生成物へのマーキングと検出機能を提供開始",
+   "電子透かしとC2PA準拠メタデータを併用",
+   "Vibeは常時有効でAPIでは切り替え可能"
+  ],
+  "tags": [
+   "製品・機能",
+   "社会・規制"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
   "source": "OpenAI",
   "group": "公式",
@@ -12090,6 +12689,25 @@
    "NVIDIAが新オープンモデル4種を発表",
    "Nemotron 4 Superは2027年初頭に登場予定",
    "CodonFM 5Bはがん研究向けで提供中"
+  ],
+  "tags": [
+   "最新LLM"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://mistral.ai/news/glm-5-4/",
+  "source": "Mistral AI",
+  "group": "公式",
+  "original_title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+  "published": "2026-12-02T05:19:19+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "GLM-5.4がMistral Cloudで即日提供",
+  "points": [
+   "Z.aiの新モデルGLM-5.4が利用可能に",
+   "最大100万トークンと画像入力に対応",
+   "料金は入力1.4ドル、出力4.4ドル/100万"
   ],
   "tags": [
    "最新LLM"
@@ -12544,6 +13162,26 @@
   ],
   "tags": [
    "製品・機能"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+  "source": "Mistral AI",
+  "group": "公式",
+  "original_title": "Voxtral Transcribe 3: Under the hood.",
+  "published": "2026-12-01T12:00:23+00:00",
+  "added": "2026-12-27T03:30:00+00:00",
+  "title": "Voxtral Transcribe 3の技術解説",
+  "points": [
+   "Mistralが音声認識モデルの構成や評価を解説",
+   "EU公用語22を含む53言語に対応",
+   "Mini版は60分まで対応し毎分0.003ドル"
+  ],
+  "tags": [
+   "研究",
+   "最新LLM"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
