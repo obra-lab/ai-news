@@ -1,0 +1,138 @@
+[
+ {
+  "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "デジ庁のAI「源内」がまさかの擬人化 「メロい」「漫画出している場合じゃない」など賛否 「ネギま！」作者の政務官が描き下ろし",
+  "published": "2026-11-30T23:00:00+00:00",
+  "added": "2026-12-27T03:00:00+00:00",
+  "title": "デジ庁のAI「源内」が漫画で擬人化",
+  "points": [
+   "デジタル庁が政府職員向けAIの擬人化漫画を公開",
+   "漫画家出身の赤松健政務官が自ら描き下ろした",
+   "好評の声の一方、情報漏えいを念頭に批判も"
+  ],
+  "tags": [
+   "小ネタ",
+   "社会・規制"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+  "source": "Ars Technica",
+  "group": "海外",
+  "original_title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+  "published": "2026-11-30T22:19:21+00:00",
+  "added": "2026-12-27T03:00:00+00:00",
+  "title": "Steam Next Festの2月開催が中止に",
+  "points": [
+   "Valveが2027年2月のNext Festを中止",
+   "ゲーム急増で通常3〜5日の審査が数週間に",
+   "2026年10月の発売数は3765本に急増"
+  ],
+  "tags": [
+   "ゲーム"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "source": "Hugging Face",
+  "group": "公式",
+  "original_title": "State of Open Source on Hugging Face: Fall 2026",
+  "published": "2026-11-30T22:15:02+00:00",
+  "added": "2026-12-27T03:00:00+00:00",
+  "title": "Hugging Faceのオープンソース動向 2026秋",
+  "points": [
+   "オープンモデルの普及が記録的な速さで進行",
+   "性能は商用最先端に数か月差でコストは約1割",
+   "人気上位の多くはQwenなど中国勢が占める"
+  ],
+  "tags": [
+   "記事"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+  "source": "Google Research",
+  "group": "公式",
+  "original_title": "Bringing climate risk into focus with GenFocal",
+  "published": "2026-11-30T19:25:53+00:00",
+  "added": "2026-12-27T03:00:00+00:00",
+  "title": "GenFocalで気候リスクを地域単位で把握",
+  "points": [
+   "Googleが気候予測を詳細化するGenFocalを発表",
+   "約25km格子で2時間ごとの地域気象を生成",
+   "ハリケーンや熱波を低い計算コストで評価"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+  "source": "Hacker News",
+  "group": "海外",
+  "original_title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+  "published": "2026-11-30T18:11:45+00:00",
+  "added": "2026-12-27T03:00:00+00:00",
+  "title": "DoorDash、LLM検索コストを98%削減",
+  "points": [
+   "DoorDashがLLM検索のコストを大幅に削減",
+   "削減幅は98%に上る",
+   "精度は損なわなかったとしている"
+  ],
+  "tags": [
+   "開発"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+  "source": "Microsoft Research",
+  "group": "公式",
+  "original_title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+  "published": "2026-11-30T17:00:54+00:00",
+  "added": "2026-12-27T03:00:00+00:00",
+  "title": "忘れたのか隠れただけか、AIの忘却を負荷テスト",
+  "points": [
+   "AIに忘れさせた情報は聞き方次第で漏れる",
+   "有力手法でも敵対的な質問の7〜8割で漏洩",
+   "権威を装う指示などが特に有効だった"
+  ],
+  "tags": [
+   "研究",
+   "セキュリティ"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "source": "Hugging Face",
+  "group": "公式",
+  "original_title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "published": "2026-11-30T15:10:01+00:00",
+  "added": "2026-12-27T03:00:00+00:00",
+  "title": "文書変換用の小型モデルGranite Docling V2",
+  "points": [
+   "IBMが文書変換モデル2種を公開",
+   "500M版はH100で毎秒18.49ページを処理",
+   "表や数式の構造を保ちApache 2.0で提供"
+  ],
+  "tags": [
+   "最新LLM",
+   "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ }
+]
