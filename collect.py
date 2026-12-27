@@ -45,7 +45,7 @@ MAX_PER_RUN = int(os.getenv("MAX_PER_RUN") or 40)  # 1回に要約する上限(�
 MAX_TRIES = 3
 BODY_CHARS = 12000
 MODEL = os.getenv("MODEL") or "claude-sonnet-5-6"
-# 並び順がサイトのタグの並び順になる。変えるときは PROMPT と SUMMARIZE.md の説明も直す
+# 並び順がサイトのタグの並び順になる。変えるときは PROMPT の説明も直す
 Tag = Literal["最新LLM", "ツール", "製品・機能", "開発", "記事", "研究", "ビジネス", "社会・規制", "セキュリティ", "ゲーム", "小ネタ"]
 TAGS = get_args(Tag)
 
