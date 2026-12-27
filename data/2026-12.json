@@ -21,6 +21,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "source": "Google DeepMind",
+  "group": "公式",
+  "original_title": "Dedicated cryptanalysis safeguards for Gemini",
+  "published": "2026-12-27T14:50:31+00:00",
+  "added": "2026-12-27T15:09:57.883036+00:00",
+  "title": "Geminiに暗号解読への対策を導入",
+  "points": [
+   "GoogleがGeminiに暗号解読を防ぐ対策を導入",
+   "規約を改め、広く使う暗号を弱める利用の禁止を明確化",
+   "防御目的の耐量子暗号への移行などには引き続き使える"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
   "source": "GIGAZINE",
   "group": "国内",
