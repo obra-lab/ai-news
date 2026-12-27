@@ -1,22 +1,45 @@
 # 最新AIニュースまとめ
 
-主要ソースのAIニュースを毎時集め、日本語3行に要約して載せる静的サイト。GitHub Actions + GitHub Pages で動く。
+厳選ソースのAIニュースを、日本語3行に要約して載せるサイトです。毎時更新。
 
-- `sources.json` ソース一覧。1行足せば増える。`"filter": true` はAI関連の語を含む記事だけ拾う。`"type": "html"` はRSSのないサイト用。`"site"` はアイコンを取るページ(省略時はRSSと同じドメイン)
-- `collect.py` 収集と要約。`--check` で全ソースの読み取り確認
-- `build.py` `data/` から `_site/` を作る
-- `.github/workflows/hourly.yml` 毎時50分に収集、push されたら公開
+**https://obra-lab.github.io/ai-news/** ([Atomフィード](https://obra-lab.github.io/ai-news/feed.xml))
 
 ## 動き方
 
-1. GitHub Actions が毎時50分に見出しとリンクを集め、サイトを更新する
-2. Claude Code のクラウド定期実行が毎時00分に `SUMMARIZE.md` の手順で要約を書き、push する。push されるとサイトも更新される
+1. 毎時50分ごろ、GitHub Actions が各ソースの新着の見出しとリンクを集める
+2. 毎時00分すぎ、Claude Code のクラウド定期実行が [SUMMARIZE.md](SUMMARIZE.md) の手順で記事を読み、要約とタグを付けて push する
+3. push されると、GitHub Actions がサイトを作り直して GitHub Pages に公開する
 
-Secrets に `ANTHROPIC_API_KEY` を登録すると、2の代わりに Actions がAPIで要約する(モデルは Variables の `MODEL`、既定は `claude-opus-5-6`)。
+要約はAIで生成しています。誤りがあり得るため、正確な内容はリンク先の記事で確認してください。記事の本文はこのリポジトリに保存しません(要約前の記事だけ、配信元フィードの抜粋を300字まで保存します)。
 
-## 手元で試す
+## ファイル
 
-    python -m venv .venv
-    .venv/Scripts/python -m pip install -r requirements.txt
-    SUMMARIZER=ollama .venv/Scripts/python collect.py
-    .venv/Scripts/python build.py    # _site/index.html を開く
+| ファイル | 役割 |
+|---|---|
+| `sources.json` | ソース一覧 |
+| `collect.py` | 新着の収集と、要約の取り込み |
+| `SUMMARIZE.md` | 要約とタグ付けの手順と基準 |
+| `build.py` | `data/` から静的サイトを `_site/` に作る |
+| `data/` | 記事の見出し・リンク・要約・タグ(月ごと) |
+| `icons/` | 各ソースのアイコン |
+| `.github/workflows/hourly.yml` | 収集と公開の自動実行 |
+
+## ソースを足す
+
+`sources.json` に1行足します。
+
+- `filter`: `true` にすると、AI関連の語を含む記事だけを拾う
+- `type`: RSSのないサイトは `"html"`(一覧ページから日付と見出しを読む)
+- `site`: アイコンを取るページ。省略するとRSSと同じドメイン
+
+`python collect.py --check` で、全ソースが読めるかを確認できます。
+
+## 手元で動かす
+
+```
+pip install -r requirements.txt
+python collect.py
+python build.py
+```
+
+`_site/index.html` を開くと確認できます。

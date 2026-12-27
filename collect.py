@@ -7,8 +7,7 @@
 
 要約に使うAIは環境変数で決まる:
   ANTHROPIC_API_KEY があれば Claude (モデルは MODEL)
-  なければ SUMMARIZER=ollama で手元の Ollama (モデルは OLLAMA_MODEL)
-  どちらもなければ要約なし(見出しとリンクだけ)で保存し、次に使えるときに要約する
+  なければ要約なし(見出しとリンクだけ)で保存する。要約は SUMMARIZE.md の手順で後から付ける
 """
 import calendar
 import hashlib
@@ -45,7 +44,6 @@ MAX_PER_RUN = int(os.getenv("MAX_PER_RUN") or 40)  # 1回に要約する上限(�
 MAX_TRIES = 3
 BODY_CHARS = 12000
 MODEL = os.getenv("MODEL") or "claude-opus-5-6"
-OLLAMA_MODEL = os.getenv("OLLAMA_MODEL") or "gemma3:4b"
 # 並び順がサイトのタグの並び順になる。変えるときは PROMPT と SUMMARIZE.md の説明も直す
 Tag = Literal["最新LLM", "ツール", "製品・機能", "開発", "記事", "研究", "ビジネス", "社会・規制", "セキュリティ", "ゲーム", "小ネタ"]
 TAGS = get_args(Tag)
@@ -231,34 +229,6 @@ def pick_backend():
             return r.parsed_output, r.usage.input_tokens, r.usage.output_tokens
         return MODEL, call, 6  # 同時に要約する数
 
-    if os.getenv("SUMMARIZER") == "ollama":
-        # 小型モデルは字数と項目数を守りにくいので、項目数は書式で縛り、長い行は1行ずつ縮め直す
-        schema = Summary.model_json_schema()
-        schema["properties"]["points"].update(minItems=3, maxItems=3)
-        schema["properties"]["tags"].update(minItems=1, maxItems=2)
-
-        def chat(messages, **extra):
-            body = json.dumps({"model": OLLAMA_MODEL, "stream": False, "messages": messages,
-                               "options": {"num_ctx": 8192, "temperature": 0.2}, **extra}).encode()
-            req = urllib.request.Request("http://127.0.0.1:11434/api/chat", body, {"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=300) as r:
-                d = json.load(r)
-            return d["message"]["content"], d.get("prompt_eval_count", 0), d.get("eval_count", 0)
-
-        def call(text):
-            out, i, o = chat([{"role": "system", "content": PROMPT},
-                              {"role": "user", "content": text[:6000] + "\n\npoints は3項目。各項目は30字くらいの短い1文にする。"}],
-                             format=schema)
-            s = Summary.model_validate_json(out)
-            for n, p in enumerate(s.points):
-                if len(p) > 50:
-                    short, i2, o2 = chat([{"role": "user", "content":
-                        "次の文を、いちばん大事な事実だけ残して30字くらいの1文に縮めて。常体で、縮めた文だけを出力する。\n\n" + p}])
-                    short = short.strip().splitlines()[0].strip("「」 ") if short.strip() else p
-                    s.points[n] = min(p, short, key=len)
-                    i, o = i + i2, o + o2
-            return s, i, o
-        return OLLAMA_MODEL, call, 1
     return None, None, 1
 
 
