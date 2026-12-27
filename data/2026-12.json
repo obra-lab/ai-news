@@ -20,6 +20,46 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://www.cnn.co.jp/tech/35257074.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "米銀行、AIの台頭で直面する「時間との戦い」 サイバー攻撃の高速化から預金守る",
+  "published": "2026-12-27T08:31:59+00:00",
+  "added": "2026-12-27T10:10:03.309431+00:00",
+  "title": "米銀、AIで高速化する攻撃と戦う",
+  "points": [
+   "米銀がAIで高速化するサイバー攻撃への対応を急ぐ",
+   "ある信用組合は1日約160万回の攻撃を受けている",
+   "暗号が破られる懸念から耐量子暗号への移行を進める"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://togetter.com/li/2790548",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も",
+  "published": "2026-12-27T08:02:05+00:00",
+  "added": "2026-12-27T10:10:03.309431+00:00",
+  "title": "AI「Muse」の使用感が続々と集まる",
+  "points": [
+   "Museと他のAIの違いについて利用者の感想が集まった",
+   "ブラウザ操作の代行や食事の記録が便利との声がある",
+   "無断に近い予約や個人情報の扱いに注意を促す声も"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.yomiuri.co.jp/national/20261227-GYT1T00013/",
   "source": "はてブ IT",
   "group": "国内",
@@ -57,6 +97,26 @@
   "tags": [
    "ツール"
   ],
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://note.com/shu_yamaguchi/n/n8af5bcd56855",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周",
+  "published": "2026-12-27T05:32:27+00:00",
+  "added": "2026-12-27T10:10:03.309431+00:00",
+  "title": "「AIで生産性は上がらない」と断言する訳",
+  "points": [
+   "山口周氏がAIで生産性は向上しないと主張した",
+   "計算資源が爆発的に増えた半世紀も伸び率は低下した",
+   "省力化で空いた時間は意義の薄い仕事で埋まると指摘"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
