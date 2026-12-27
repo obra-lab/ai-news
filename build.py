@@ -15,6 +15,8 @@ NAME = os.getenv("SITE_NAME") or "最新AIニュース"
 URL = (os.getenv("SITE_URL") or "http://localhost:8840").rstrip("/")
 JST = timezone(timedelta(hours=9))
 DAYS_PER_PAGE = 7
+X_LINK = ('<a class="x" href="https://x.com/ainews_summary" target="_blank" rel="noopener" aria-label="X(@ainews_summary)" title="X(@ainews_summary)">'
+          '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>')
 WEEK = "月火水木金土日"
 
 CSS = """
@@ -23,11 +25,14 @@ CSS = """
 body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 "Noto Sans JP","Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;letter-spacing:-.01em}
 h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans JP","Hiragino Sans","Yu Gothic UI",sans-serif;font-weight:700;letter-spacing:-.02em}
 header,main,footer{padding-inline:max(16px,calc((100vw - 1200px)/2))}
-header{text-align:center;padding-block:22px 18px;border-bottom:1px solid var(--line)}
-h1{margin:0;font-weight:900;font-size:min(36px,8.2vw);line-height:1.2}
+header{position:relative;text-align:center;padding-block:22px 18px;border-bottom:1px solid var(--line)}
+h1{margin:0;font-weight:900;font-size:min(36px,7vw);line-height:1.2}
 h1 a{color:inherit;text-decoration:none}
 header p{margin:4px 0 0;font-size:14px;color:var(--sub)}
 header p a,footer a{color:var(--link)}
+.x{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}header .x,footer .x{color:var(--ink)}header .x:hover,footer .x:hover{color:var(--link)}
+header .x{position:absolute;top:21px;right:max(4px,calc((100vw - 1200px)/2 - 12px))}
+footer{display:flex;align-items:center;gap:8px}footer .x{flex:none;margin:-10px -12px -10px auto}
 #tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
 button{font:inherit;cursor:pointer;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:99px}
 #tags button{font-size:14px;min-height:38px;padding:0 14px;border-color:#9aa4ae}
@@ -155,12 +160,12 @@ def page(title, days, by_day, root, picked="", nav=""):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text x='50' y='.9em' font-size='90' text-anchor='middle'>📰</text></svg>">
 <link rel="alternate" type="application/atom+xml" title="{h(NAME)}" href="{root}feed.xml"><style>{CSS}</style></head><body>
-<header><h1><a href="{root}index.html">{h(NAME)}🤖📰</a></h1><p>厳選ソースのAIニュースを3行で要約<span style="display:inline-block">（※最終更新 {datetime.now(JST):%m/%d %H:%M}）</span></p>
+<header><h1><a href="{root}index.html">{h(NAME)}🤖📰</a></h1>{X_LINK}<p>厳選ソースのAIニュースを3行で要約<span style="display:inline-block">（※最終更新 {datetime.now(JST):%m/%d %H:%M}）</span></p>
 {chips}<form><label for="day">日付から探す <input id="day" type="date" min="{every[0]}" max="{every[-1]}" value="{picked}"></label>
 <input id="q" type="search" placeholder="キーワードで絞り込む" aria-label="キーワード"></form>
 <p id="msg" role="status"></p>{back}</header>
 <main>{body}<p id="none" hidden>該当する記事はありません。</p>{nav}</main>
-<footer>※要約はAIで生成しています。誤りがあり得るため、正確な内容はリンク先の記事で確認してください。 <a href="{root}feed.xml">Atomフィード</a></footer><script>const ROOT={json.dumps(root)},DAYS={json.dumps(every)};{JS}</script></body></html>"""
+<footer><span>※要約はAIで生成しています。誤りがあり得るため、正確な内容はリンク先の記事で確認してください。 <a href="{root}feed.xml">Atomフィード</a></span>{X_LINK}</footer><script>const ROOT={json.dumps(root)},DAYS={json.dumps(every)};{JS}</script></body></html>"""
 
 
 def feed(items):
