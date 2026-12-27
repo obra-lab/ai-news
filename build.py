@@ -24,7 +24,7 @@ body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 "Noto Sans JP","Hir
 h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans JP","Hiragino Sans","Yu Gothic UI",sans-serif;font-weight:700;letter-spacing:-.02em}
 header,main,footer{padding-inline:max(16px,calc((100vw - 1200px)/2))}
 header{text-align:center;padding-block:22px 18px;border-bottom:1px solid var(--line)}
-h1{margin:0;font-weight:900;font-size:36px;line-height:1.2}
+h1{margin:0;font-weight:900;font-size:min(36px,6.6vw);line-height:1.2}
 h1 a{color:inherit;text-decoration:none}
 header p{margin:4px 0 0;font-size:14px;color:var(--sub)}
 header p a,footer a{color:var(--link)}
@@ -150,7 +150,7 @@ def page(title, days, by_day, root, picked="", nav=""):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text x='50' y='.9em' font-size='90' text-anchor='middle'>📰</text></svg>">
 <link rel="alternate" type="application/atom+xml" title="{h(NAME)}" href="{root}feed.xml"><style>{CSS}</style></head><body>
-<header><h1><a href="{root}index.html">{h(NAME)}</a></h1><p>厳選ソースのAIニュースを3行で要約。毎時更新（最終更新 {datetime.now(JST):%m/%d %H:%M}）</p>
+<header><h1><a href="{root}index.html">{h(NAME)}🤖📰</a></h1><p>厳選ソースのAIニュースを3行で要約。毎時更新（最終更新 {datetime.now(JST):%m/%d %H:%M}）</p>
 {chips}<form><label for="day">日付から探す <input id="day" type="date" min="{every[0]}" max="{every[-1]}" value="{picked}"></label>
 <input id="q" type="search" placeholder="キーワードで絞り込む" aria-label="キーワード"></form>
 <p id="msg" role="status"></p>{back}</header>
