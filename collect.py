@@ -135,6 +135,20 @@ def read_pattern_list(src):
     return list(out.values())
 
 
+def read_papers(src):
+    """Hugging Face Daily Papers から、票が min_votes 以上の論文を拾う。票は後から増えるので days 日前まで見直す。"""
+    today, out = datetime.now(timezone.utc).date(), []
+    for n in range(src["days"]):
+        day = today - timedelta(days=n)
+        for p in json.loads(get(f"{src['url']}?date={day}&limit=100")):
+            paper = p["paper"]
+            if paper.get("upvotes", 0) >= src["min_votes"]:
+                out.append({"url": f"https://arxiv.org/abs/{paper['id']}", "source": src["name"], "group": src["group"],
+                            "original_title": strip_tags(paper["title"]), "published": f"{day}T00:00:00+00:00",
+                            "excerpt": strip_tags(paper.get("summary"))})
+    return out
+
+
 def read_feed(src):
     result = read_once(src)
     if result[2]:  # 一時的な失敗があるので1回だけ読み直す
@@ -146,6 +160,8 @@ def read_feed(src):
 def read_once(src):
     """1ソースを読み、(ソース, 記事リスト, エラー) を返す。1つ落ちても全体は止めない。"""
     try:
+        if src.get("type") == "papers":
+            return src, read_papers(src), None  # 休み明けなどは0件でも正常
         if src.get("type") == "html":
             out = read_pattern_list(src) if src.get("pattern") else read_html_list(src)
             return src, out, None if out else "一覧を読めない(ページの作りが変わった可能性)"
@@ -332,7 +348,7 @@ def main():
         return apply()
     sources = json.loads((ROOT / "sources.json").read_text("utf-8"))
     now = datetime.now(timezone.utc)
-    since = (now - timedelta(days=MAX_AGE_DAYS)).isoformat()
+    since_days = lambda src: (now - timedelta(days=src.get("days", MAX_AGE_DAYS))).isoformat()
     until = (now + timedelta(hours=1)).isoformat()
     with ThreadPoolExecutor(8) as ex:
         results = list(ex.map(read_feed, sources))
@@ -341,9 +357,10 @@ def main():
 
     if "--check" in sys.argv:
         for src, its, err in results:
-            recent = [i for i in its if i["published"] >= since]
+            days = src.get("days", MAX_AGE_DAYS)
+            recent = [i for i in its if i["published"] >= since_days(src)]
             newest = max((i["published"] for i in its), default="-")[:16]
-            log(f"{'NG' if err else 'OK'}  {src['name']:<20} 全{len(its):>4}件 直近{MAX_AGE_DAYS}日{len(recent):>3}件 最新{newest} {err or ''}")
+            log(f"{'NG' if err else 'OK'}  {src['name']:<20} 全{len(its):>4}件 直近{days}日{len(recent):>3}件 最新{newest} {err or ''}")
         return
 
     items = load_items(sorted(DATA.glob("*.json"))[-2:])  # 新着の判定には直近2か月で足りる
@@ -352,7 +369,7 @@ def main():
         if err:
             log(f"::warning::{src['name']} を読めない: {err}")
         for it in its:
-            if it["url"] in items or not since <= it["published"] <= until:
+            if it["url"] in items or not since_days(src) <= it["published"] <= until:
                 continue
             if src.get("filter") and not AI_WORDS.search(it["original_title"] + " " + it["excerpt"][:300]):
                 continue

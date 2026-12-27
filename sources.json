@@ -21,6 +21,7 @@
   {"name": "Publickey", "url": "https://www.publickey1.jp/atom.xml", "group": "国内", "filter": true},
   {"name": "GIGAZINE", "url": "https://gigazine.net/news/rss_2.0/", "group": "国内", "filter": true},
   {"name": "はてブ IT", "url": "https://b.hatena.ne.jp/hotentry/it.rss", "group": "国内", "filter": true, "site": "https://b.hatena.ne.jp/"},
+  {"name": "arXiv 話題の論文", "url": "https://huggingface.co/api/daily_papers", "group": "海外", "type": "papers", "min_votes": 50, "days": 7, "site": "https://arxiv.org/"},
   {"name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "group": "海外"},
   {"name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "group": "海外"},
   {"name": "Ars Technica", "url": "https://arstechnica.com/ai/feed/", "group": "海外"},

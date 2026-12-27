@@ -971,6 +971,103 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.41450",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+  "published": "2026-12-25T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "RSIBench:AIは自らのハーネスを改善できるか",
+  "points": [
+   "エージェントの自己改善を測るベンチマーク",
+   "重みは固定し、未知タスクで最終版を評価",
+   "Opus 5は8.33pt向上、GPT-5.5は微増"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.41291",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+  "published": "2026-12-25T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "3DGameAgentBench:要求変更で評価",
+  "points": [
+   "要求が変わるゲーム開発を測るベンチマーク",
+   "65本の3Dゲームを529件の要求で追跡",
+   "最終テスト全合格の約半数が旧テストで失敗"
+  ],
+  "tags": [
+   "研究",
+   "ゲーム"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.35524",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Omni-Agent: Harnessing Agents for Any Modality",
+  "published": "2026-12-25T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Omni-Agent:任意のモダリティに対応",
+  "points": [
+   "どんな形式のデータも扱うOSSハーネス",
+   "学習不要で任意のLLMが内容を理解できる",
+   "回答精度はツールのみ比で平均8.8pt向上"
+  ],
+  "tags": [
+   "研究",
+   "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.32186",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+  "published": "2026-12-25T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "ReSink:ハイブリッドLLMの反復崩壊を防ぐ",
+  "points": [
+   "KV削除で起きる反復ループの原因を解明",
+   "境界トークンだけ線形状態ゼロから計算",
+   "学習不要で遅延増は0.7%未満"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.31967",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+  "published": "2026-12-25T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Organizational AGI:自己進化する組織",
+  "points": [
+   "AGIを自己進化するエージェント組織と定式化",
+   "役割や共有記憶を安全管理下で適応させる",
+   "複雑な業務や長期の模擬では精度が急落"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
   "source": "DeepSeek",
   "group": "公式",
@@ -1512,6 +1609,120 @@
   "tags": [
    "開発",
    "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.39766",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+  "published": "2026-12-24T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "WebsiteBench:AIはサイトを再現できるか",
+  "points": [
+   "ブラウザ探索だけでサイトを再現させる評価",
+   "8モデルのテスト合格率は7.3〜26.1%",
+   "対話的な操作の再現や早期終了が課題"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.39625",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+  "published": "2026-12-24T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Agent-Venus:能力と安全を両立する小型AI",
+  "points": [
+   "安全性を組み込んだMoEエージェントを発表",
+   "失敗例から環境やハーネスを再帰的に改善",
+   "20の能力評価中18で比較対象を上回る"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.37536",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "published": "2026-12-24T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "長期記憶を書く専用モデルMemoraX W1",
+  "points": [
+   "記憶の抽出に特化したモデル群を開発",
+   "Qwen3.5-9Bを教師あり学習と強化学習",
+   "効率版は記憶トークンを52.1%削減"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.37079",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Parallelizing Flows for One-Pass Action Generation",
+  "published": "2026-12-24T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "OneFlow:1回の推論でロボット行動生成",
+  "points": [
+   "フロー型方策を1パスで動かす手法を提案",
+   "ノイズ段階の異なる行動列を並列に処理",
+   "実行エンジン併用で最大30倍高速化"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.36232",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+  "published": "2026-12-24T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Confucius4-T3PO:同時翻訳モデル",
+  "points": [
+   "品質と遅延を両立する同時翻訳LLMを公開",
+   "Qwen2.5-14Bを2段階で学習",
+   "遅延と品質のパレート順位で最適化"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.32044",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+  "published": "2026-12-24T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "DiGPro:勾配の集中を抑え忘却を軽減",
+  "points": [
+   "マルチモーダル継続学習の忘却対策を提案",
+   "更新が一部の共有重みに集中すると忘却増",
+   "過去データ不要で主要な勾配方向を減衰"
+  ],
+  "tags": [
+   "研究"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -2164,6 +2375,84 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.36899",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+  "published": "2026-12-23T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "WorkX:プライバシー重視の低コストAI助手",
+  "points": [
+   "端末とクラウドを併用するデスクトップ助手",
+   "推論の複雑さなどでターンごとにモデル選択",
+   "API料金38%減、総合スコアは約9点低下"
+  ],
+  "tags": [
+   "研究",
+   "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.35593",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+  "published": "2026-12-23T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "MiniSkydive:リアルタイムPC操作エージェント",
+  "points": [
+   "学習不要の全二重型PC操作エージェントを提案",
+   "知覚と実行を分離し、割り込みに即応する",
+   "OSWorldで手数を18.4%削減"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.35514",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+  "published": "2026-12-23T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "SIMON:コードで自己改善するロボット動作生成",
+  "points": [
+   "コーディングAIがヒト型ロボの動作を自己改善",
+   "重み更新なしで反省やスキルを蓄積する",
+   "1856の模擬場面で98.4%を解決"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.35112",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+  "published": "2026-12-23T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "med-e1:医療エージェント向けの行動基盤",
+  "points": [
+   "医療向けプラグイン集と自己改善エンジンを公開",
+   "15ツールで75の参照元を検索できる",
+   "3つの医療ベンチで性能が一貫して向上"
+  ],
+  "tags": [
+   "研究",
+   "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
   "source": "Simon Willison",
   "group": "海外",
@@ -2741,6 +3030,83 @@
   ],
   "tags": [
    "記事"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.34628",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+  "published": "2026-12-22T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "自己管理型エージェントチームが集合知を実現",
+  "points": [
+   "全員が編成権を持つエージェントチームを提案",
+   "参加・離脱や共有文脈を各自が管理",
+   "32体構成より8.9点高く費用は43%減"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.34550",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Ichnia: From General to Medical Deep Research",
+  "published": "2026-12-22T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Ichnia:汎用から医療向け深層調査へ",
+  "points": [
+   "汎用と医療向けの調査エージェントを開発",
+   "根拠や未解決点を構造化した状態で保持",
+   "BrowseCompで88.1%を記録"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.33656",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+  "published": "2026-12-22T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Hidden Positives:コード検索評価の盲点",
+  "points": [
+   "コード検索の評価が性能を過小評価と指摘",
+   "正しい別実装が不正解扱いされている",
+   "1.93億ペアのMegaCodeで学習"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18102",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+  "published": "2026-12-22T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "CyberPlayground:脆弱性発見の評価基盤",
+  "points": [
+   "リポジトリ単位の脆弱性発見ベンチを公開",
+   "90のOSSに合成脆弱性501件を埋め込む",
+   "最強モデルでも検証済み再現率は61.7%"
+  ],
+  "tags": [
+   "研究",
+   "セキュリティ"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -3543,6 +3909,82 @@
   "tags": [
    "開発",
    "記事"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.31363",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+  "published": "2026-12-21T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Delta3R:ストリーミング3D再構成の差分記憶",
+  "points": [
+   "映像から逐次3D再構成するモデルを提案",
+   "固定サイズの状態をフレーム単位で更新",
+   "ピークメモリを約40%削減"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.19990",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Can Video Generation Models Really Learn to Reason?",
+  "published": "2026-12-21T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "動画生成モデルは本当に推論を学べるのか",
+  "points": [
+   "事後学習だけでは推論を習得できないと結論",
+   "未知のタスクや規則の組合せはほぼ0点",
+   "視覚推論の大規模事前学習が必要と示唆"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.12272",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Demystifying Thinking With Images",
+  "published": "2026-12-21T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Thinking With Imagesの仕組みを解明",
+  "points": [
+   "画像を切り抜き考える手法の効果を分析",
+   "汎用ベンチでは無くても精度は同等以上",
+   "利点は解像度の差を埋める学習戦略にある"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.10994",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+  "published": "2026-12-21T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "再帰的タスク進化:端末エージェントの訓練",
+  "points": [
+   "モデルの試行から次の訓練課題を作る手法",
+   "苦手なスキルや途中状態を課題に反映",
+   "pass@1が42.70%から62.64%に向上"
+  ],
+  "tags": [
+   "研究"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -4441,6 +4883,178 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.29408",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+  "published": "2026-12-18T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "AutoCV-Bench: AIは画像認識の開発を自律で担えるか",
+  "points": [
+   "最先端モデルに画像認識システムを作らせ評価",
+   "46課題の平均で人間専門家の基準に到達",
+   "指導役に回るとトークン費用が59%減"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.29238",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+  "published": "2026-12-18T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "WorldAtlas: 世界生成の統一ベンチマーク",
+  "points": [
+   "分野で異なる世界生成の評価を統一する指標",
+   "44モデル・変種を113回評価して比較",
+   "高画質でもカメラ制御や物理性に弱い傾向"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.29160",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+  "published": "2026-12-18T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "ESPA: 民生機器で兆パラメータ級を動かす",
+  "points": [
+   "端末内で完結するAIアシスタントESPAを提案",
+   "24GB GPUのノートPCで1.6Tモデルを実行",
+   "重みを全メモリ階層に分散しoMLXの最大15倍速"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.29132",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+  "published": "2026-12-18T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Recurva: 再帰的自己改善を入れ子ループで検証",
+  "points": [
+   "自己改善の設計と監査を行う基盤Recurvaを提案",
+   "可視の評価と封印した評価を分ける入れ子構造",
+   "CyberGym再現率が28.47%から42.87%に向上"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.29072",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "PEAR-Go: Learning to Use Robots Efficiently",
+  "published": "2026-12-18T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "PEAR-Go: ロボット活用を効率よく学習",
+  "points": [
+   "ロボット操作AIの効率的な追加学習法を提案",
+   "短い課題への分割と思考量に応じた報酬を使う",
+   "LIBEROで学習費80%超減、成功率も向上"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.28817",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+  "published": "2026-12-18T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "ARC-AGI-3D: 3D環境での課題実行を評価",
+  "points": [
+   "抽象的な目標から行動する力を測る指標を公開",
+   "独立課題の正答は首位AIが45.8%、人間88.1%",
+   "緊急事態への対応は240件中4件とほぼ未解決"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.27404",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+  "published": "2026-12-18T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "COOK-E: 調理で人とロボットの協働を評価",
+  "points": [
+   "長時間の調理で協働を測るCOOK-Eを公開",
+   "平均では人が単独で作業する方が高成績",
+   "操作の不正確さ、計画不足、遅延が重なり失敗"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.25628",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "FEAL: The First Exam for Agentic Laboratories",
+  "published": "2026-12-18T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "FEAL: 実験するAIエージェント向けの試験",
+  "points": [
+   "AIの実験遂行力と安全性を測るFEALを公開",
+   "全例合格はGPT-6 Astraでも90課題中15",
+   "分類された失敗の50.1%が測定の解釈ミス"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.23279",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+  "published": "2026-12-18T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "AASIST4:音声ディープフェイク検出の大規模研究",
+  "points": [
+   "汎化性の高い音声偽造検出器を公開",
+   "15ベンチの統合EERは4.05%",
+   "性能差の要因は構造より学習データ"
+  ],
+  "tags": [
+   "研究",
+   "セキュリティ"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://anond.hatelabo.jp/20261205023035",
   "source": "はてブ IT",
   "group": "国内",
@@ -5274,6 +5888,45 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.25958",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+  "published": "2026-12-17T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "PixVerse-Omni: 90秒の2K動画を生成",
+  "points": [
+   "90秒の2K動画を直接生成するモデルを発表",
+   "疎な注意機構などで提供計算コストを約60%減",
+   "テキストから動画の両部門で首位を獲得"
+  ],
+  "tags": [
+   "研究",
+   "製品・機能"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.11568",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+  "published": "2026-12-17T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "今何が重要か？対話AIの注目点のずれを分析",
+  "points": [
+   "ユーザーの注目点を予測する課題を定式化",
+   "評価した全LLMの的中率は難条件で46%未満",
+   "注目点を冒頭に置くと対話の回数が減る"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
   "source": "Claude Code",
   "group": "公式",
@@ -6012,6 +6665,44 @@
   "tags": [
    "製品・機能",
    "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22951",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+  "published": "2026-12-16T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "行く先で広がる世界モデルJiT-World",
+  "points": [
+   "移動に応じて世界を作るJiT-Worldを提案",
+   "コードAIと動画生成モデルを2Dの枠で接続",
+   "画面外の変化も保ちながら探索できる"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22573",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "360°-JEPA: Latent Prediction Is All You Need",
+  "published": "2026-12-16T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "360°-JEPA: 潜在予測だけでパノラマに適応",
+  "points": [
+   "既存の画像エンコーダを全天球画像に適応",
+   "同じ視線方向の表現を予測する単純な目的関数",
+   "85k枚の学習は1.5GPU時間、推論費は不変"
+  ],
+  "tags": [
+   "研究"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -6893,6 +7584,103 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.22396",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+  "published": "2026-12-15T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "HiDream Video、物理と因果に強い動画生成へ",
+  "points": [
+   "動画生成のO1-VideoとA1を報告",
+   "O1-VideoはVBenchで89.74点の首位",
+   "A1はコードで操作可能な世界を構築する"
+  ],
+  "tags": [
+   "研究",
+   "最新LLM"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.21487",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+  "published": "2026-12-15T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "失敗した試行を活かす推論時探索手法FLEx",
+  "points": [
+   "独立生成と逐次生成を組み合わせる手法を提案",
+   "両者のロジット差を外挿し、追加学習は不要",
+   "solve@8が独立生成より平均3.3pt向上"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.20313",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "NexTron: Next-Generation Training Engine for Frontier Models",
+  "published": "2026-12-15T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "NexTron:次世代の大規模モデル学習エンジン",
+  "points": [
+   "GPUメモリの制約を崩す学習エンジンを発表",
+   "モデル状態はRAM、計算分だけHBMに置く",
+   "2.8兆パラメータを100万トークン長で学習"
+  ],
+  "tags": [
+   "研究",
+   "開発"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.19038",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+  "published": "2026-12-15T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "ArcheOne-3D:指示で3D物体を特定",
+  "points": [
+   "言語指示から3D物体を特定するMLLMを提案",
+   "画像などから3Dの境界ボックスを直接出力",
+   "VLAに使うとRoboTwin2.0で4.2%改善"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18501",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+  "published": "2026-12-15T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "OpenPhysics-Bench:AIの物理研究力を測定",
+  "points": [
+   "物理の研究課題50件でAIを測る指標を発表",
+   "未解決41問中30問で既存の基準を超えた",
+   "独立検証を経て35件の新しい科学成果を確認"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
   "source": "TechCrunch",
   "group": "海外",
@@ -7451,6 +8239,65 @@
   ],
   "tags": [
    "最新LLM"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18627",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+  "published": "2026-12-14T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Lento 1.0:リアルタイム汎用ロボットAI",
+  "points": [
+   "Qwen3.8-27Bベースのロボット操作AI",
+   "必要最小限の操作IFにして汎化性能を高めた",
+   "遅延0.89秒でGPT-6 Astraの10倍超速い"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17072",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+  "published": "2026-12-14T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "ロボットの経験を他機で使えるスキルに変換",
+  "points": [
+   "経験をスキル化し共有するOpenSauceを公開",
+   "実機間の転移で成功率が30%から94.4%に",
+   "新規データや再学習なしで別の環境に適応する"
+  ],
+  "tags": [
+   "研究",
+   "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.16318",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+  "published": "2026-12-14T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "医療向けモデルLingSante-3.1-flash",
+  "points": [
+   "医療推論を強化したオープンウェイトモデル公開",
+   "総560B、トークン毎に25Bを使うMoE",
+   "2.4兆トークンの医療コーパスなどで事前学習"
+  ],
+  "tags": [
+   "最新LLM",
+   "研究"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -8156,6 +9003,102 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.17246",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+  "published": "2026-12-11T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "大規模基盤モデルの潜在知識を理解し活用する",
+  "points": [
+   "基盤モデルの潜在知識を整理した解説論文",
+   "プローブや介入で知識の利用を検証",
+   "性能向上は情報の出所の確認が必要"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17181",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+  "published": "2026-12-11T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "3D Coding:基礎から応用までの総覧",
+  "points": [
+   "3Dをプログラムで表す3Dコーディングを体系化",
+   "50のデータセットと71の評価指標を整理",
+   "編集後も設計意図が保たれるか試す手順を提案"
+  ],
+  "tags": [
+   "研究",
+   "記事"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17172",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+  "published": "2026-12-11T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "PyRUA-Coder 1.0:即応ロボットAI",
+  "points": [
+   "コードで操作する27Bのロボット用モデルを公開",
+   "トークン消費を18〜45分の1に削減",
+   "推論は約1秒、未知の実機でも追加学習なし"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.15631",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+  "published": "2026-12-11T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Qwen-SVG:コードで映像や音声を統合生成",
+  "points": [
+   "文字・画像・動画・音声をコードで生成する",
+   "音声はMDCTベースの表現でコードに格納",
+   "JavaScriptのレンダラーで波形を合成"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.14777",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+  "published": "2026-12-11T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Object Anchor:物体の一貫性を保つ映像生成",
+  "points": [
+   "3D描画を映像化する際の物体の一貫性を改善",
+   "物体ごとに世界座標の固定アンカーを設定する",
+   "オープンソースで物体の一貫性などが最高水準"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
   "source": "ITmedia AI+",
   "group": "国内",
@@ -8858,6 +9801,83 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.15097",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+  "published": "2026-12-10T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "WeMM-Embedding-Omni",
+  "points": [
+   "全モダリティ対応の埋め込みモデル群",
+   "規模は0.9Bから35B-A3Bまで",
+   "モデルの重みとコードを公開"
+  ],
+  "tags": [
+   "研究",
+   "最新LLM"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.13820",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+  "published": "2026-12-10T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "PsyPhys-Bench:VLMは顔から状態を読めるか",
+  "points": [
+   "VLMは顔から生理状態を読み取れない",
+   "31モデルを1万110問で評価",
+   "改良版は心拍の平均誤差4.9bpm"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.11844",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Coding2Anything",
+  "published": "2026-12-10T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Coding2Anything",
+  "points": [
+   "コード生成の用途拡大を概観する論文",
+   "コードを生成と制御の接点と位置付け",
+   "7分野の手法と評価指標を調査"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.11463",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+  "published": "2026-12-10T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "CausalViT:百万トークン級の因果的視覚エンコーダ",
+  "points": [
+   "因果的な視覚エンコーダCausalViTを発表",
+   "履歴メモリ一定で数百万トークン対応",
+   "視覚トークンを60〜75%削減可能"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
   "source": "Google AI",
   "group": "公式",
@@ -9497,6 +10517,83 @@
   "tags": [
    "開発",
    "記事"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.12838",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+  "published": "2026-12-09T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "RSI-Exam 1.0:再帰的自己改善の評価指標",
+  "points": [
+   "エージェントの自己改善力を測る指標",
+   "80課題を未知の入力で検証",
+   "首位はGPT-6.2 Astraで48.7点"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.11712",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+  "published": "2026-12-09T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Code Any Shape:画像1枚から3Dプログラム生成",
+  "points": [
+   "画像1枚から3Dコードを一度で生成",
+   "61.7万組の学習データを構築",
+   "エージェント型並みで費用は約200分の1"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.09708",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+  "published": "2026-12-09T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "ZGCM-1.5-27B:ベンチ特化学習の効果と限界",
+  "points": [
+   "完全公開モデルZGCM-1.5-27Bを発表",
+   "失敗例を新たな学習課題へ反復変換",
+   "高得点化はUX悪化を招く場合も"
+  ],
+  "tags": [
+   "研究",
+   "最新LLM"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.09310",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+  "published": "2026-12-09T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "ECOS:探索を調整するオンポリシー自己蒸留",
+  "points": [
+   "自己蒸留の不安定さを抑えるECOS提案",
+   "失敗時は生成エントロピーが急落",
+   "15条件で性能と安定性が向上"
+  ],
+  "tags": [
+   "研究"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -10376,6 +11473,83 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.11702",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+  "published": "2026-12-08T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "WorldRender:世界モデル向けデータセット",
+  "points": [
+   "代理3D条件の動画生成用データを公開",
+   "3段階の詳細度と長い移動経路を収録",
+   "再訪時の一貫性で非公開モデル超え"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.11222",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+  "published": "2026-12-08T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Seoul Drive Model:街路を運転世界に",
+  "points": [
+   "ソウルの街と交通を再現する世界モデル",
+   "交通シミュレーションと動画生成を連携",
+   "自然言語で仮定の状況を検証可能"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.05701",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+  "published": "2026-12-08T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "身体性知能の6段階と自己進化ロボットへの道筋",
+  "points": [
+   "ロボットの能力獲得を6段階で示す枠組みを提案",
+   "重みを固定しても技能や記憶の保持で改善しうる",
+   "調査した24例に持続的な自律改善の十分な証拠なし"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.05429",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+  "published": "2026-12-08T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Vidu S3:リアルタイム対話・編集・ゲーム生成",
+  "points": [
+   "動画生成モデル群Vidu S3を発表",
+   "一般向けGPUで1080pを即時出力",
+   "重みとコードは12月7日から公開"
+  ],
+  "tags": [
+   "研究",
+   "ゲーム"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
   "source": "TechCrunch",
   "group": "海外",
@@ -10838,6 +12012,44 @@
   ],
   "tags": [
    "記事"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.07395",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+  "published": "2026-12-07T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "MiniMax Sparse Attention 2",
+  "points": [
+   "GPU特性に合わせた疎な注意機構MSA2を発表",
+   "層あたりのKVキャッシュをM3の4分の1に削減",
+   "演算速度はMSA比でデコード時に8.00倍"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.04464",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+  "published": "2026-12-07T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "ORGWorld：企業業務でAIエージェントを評価",
+  "points": [
+   "56の模擬企業で1日の業務を試す指標を公開",
+   "Claude Fable 5.2の解決率は69.6%",
+   "18モデル中13モデルは20%未満にとどまる"
+  ],
+  "tags": [
+   "研究"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -11639,6 +12851,101 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.06322",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Agentic Geometric Perception",
+  "published": "2026-12-04T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Agentic Geometric Perception",
+  "points": [
+   "エージェントが幾何認識の推論手順を自ら構築",
+   "追加学習なしで画像ごとにプログラムを生成",
+   "16設定中15で既存の最強手法を上回る"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.05524",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+  "published": "2026-12-04T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "AnyFlow 2.0：動画拡散モデルの蒸留手法",
+  "points": [
+   "少ステップ化する蒸留手法AnyFlow 2.0を発表",
+   "軌道と分布の教師信号を同じ中間状態に適用",
+   "5.6B〜33Bで最高水準のデータ不要蒸留を達成"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.05086",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+  "published": "2026-12-04T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Seoul World Model 2：実都市を模擬",
+  "points": [
+   "自然言語の指示で実都市の仮想状況を映像化",
+   "地理情報から制約と地上〜空撮の視点を自動決定",
+   "SWM1比で空撮のカメラ誤差を65.9%削減"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.03907",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+  "published": "2026-12-04T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "重みを再利用するRecurloop Transformer",
+  "points": [
+   "層とトークンの両方向で重みを再利用する手法",
+   "FLOP効率は最大2.39倍に向上",
+   "H100での学習は1.64〜1.85倍速い"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.41659",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+  "published": "2026-12-04T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "GUI操作の位置特定は人間の効率に並べるか",
+  "points": [
+   "GUI操作の効率を測る指標SS-Eを公開",
+   "小さな対象や複雑な画面では人間に大きく劣る",
+   "長い推論やズームは概して効率を下げる"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
   "source": "NVIDIA",
   "group": "公式",
@@ -12281,6 +13588,102 @@
   "tags": [
    "ツール",
    "記事"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.04362",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+  "published": "2026-12-03T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "EmbodiVerse：多様な機体の身体知能を評価",
+  "points": [
+   "未知の機体を想定した大規模な評価指標を公開",
+   "143種の機体による1,000タスクで構成",
+   "精密な接触制御や動的な安定化には課題が残る"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.04349",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+  "published": "2026-12-03T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "質問に合う視点の軌跡でMLLMの4D理解を改善",
+  "points": [
+   "動きを質問の視点で表すQuartet4Dを提案",
+   "世界座標の軌跡を与えるだけでは改善が限定的",
+   "2つの指標で幾何強化モデルを一貫して上回る"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.03900",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+  "published": "2026-12-03T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "DiffusionPOND：少ステップ生成の強化学習",
+  "points": [
+   "教師モデル不要のオンライン強化学習手法を提案",
+   "生成結果を報酬で正例と負例に分け分布を合わせる",
+   "14Bの動画生成で品質を初期状態より20.1%改善"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.03216",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+  "published": "2026-12-03T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Beers：VLMに画素空間での画像生成を追加",
+  "points": [
+   "VLMを土台に理解・生成・編集を統合",
+   "拡散モデルやVAEに頼らずRGBを直接予測",
+   "理解力をほぼ保ち同規模で最高水準の生成性能"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.01413",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+  "published": "2026-12-03T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "LLMのゲーム開発力を測るベンチマーク",
+  "points": [
+   "ゲーム制作の全工程を評価する指標を提案",
+   "土台構築・素材生成・テストの3段階で診断",
+   "完成ゲームを安定して作るにはまだ遠い"
+  ],
+  "tags": [
+   "研究",
+   "ゲーム"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
@@ -12969,6 +14372,85 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.02442",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+  "published": "2026-12-02T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Freehand:判断をモデルに任せるハーネス",
+  "points": [
+   "シェル・記憶・メーターだけ渡す設計を提案",
+   "3社の純正ハーネスを全11条件で上回る",
+   "平均5.1点高く、コストは49%低い"
+  ],
+  "tags": [
+   "研究",
+   "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.02428",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+  "published": "2026-12-02T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "生成レンダラーとしての動画モデル",
+  "points": [
+   "動画生成は条件に忠実な描画へ移行と主張",
+   "340超の研究を整理し72システムを比較",
+   "入力指定をテキストから構造まで段階分け"
+  ],
+  "tags": [
+   "研究",
+   "記事"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.02356",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+  "published": "2026-12-02T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "医療エージェント構築基盤Sage-Med-Harness",
+  "points": [
+   "医療エージェントを必要に応じ組み立てる",
+   "1万超の部品を標準化し安全性も監査",
+   "ウイルス分類で74の基盤モデルを超える"
+  ],
+  "tags": [
+   "研究",
+   "ツール"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.02084",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+  "published": "2026-12-02T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "作業を裏で委任する対話モデルSage-Interaction",
+  "points": [
+   "全二重会話と非同期の作業委任を統合",
+   "長い処理は裏で実行し、その間も会話継続",
+   "FD-Bench V1.5で80.73を記録"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
   "source": "NVIDIA",
   "group": "公式",
@@ -13397,6 +14879,198 @@
   ],
   "tags": [
    "記事"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.41909",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+  "published": "2026-12-01T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Semantic Forcingで対話型動画生成",
+  "points": [
+   "指示で展開を操る動画生成手法を提案",
+   "言語モデルが意味を計画し拡散モデルが描画",
+   "約274万本の動画データEventVidを構築"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.41434",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+  "published": "2026-12-01T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "AgentDoG2:長期タスクの安全性評価",
+  "points": [
+   "長時間エージェントのリスク対策枠組み",
+   "前版より約100倍高速に安全性を評価",
+   "全モデルとデータセットを公開"
+  ],
+  "tags": [
+   "研究",
+   "セキュリティ"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.40972",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+  "published": "2026-12-01T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "運転映像の通知能力を測るDriveStreamBench",
+  "points": [
+   "運転映像の監視・通知を測る指標を公開",
+   "共通の運転事象で認知を4段階に分けて評価",
+   "評価した全モデルが基本能力で力不足"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.38800",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+  "published": "2026-12-01T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "AAAWorld:一文でAAAゲームは作れるか",
+  "points": [
+   "1001本のゲームを含む人間評価の指標",
+   "GPT-6 Astraが全難度で最高の達成率",
+   "改善にはプレイヤーの感想が自動報告に勝る"
+  ],
+  "tags": [
+   "研究",
+   "ゲーム"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.38132",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+  "published": "2026-12-01T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "Skill-Venus:エージェント向けスキル検索",
+  "points": [
+   "実行中に必要なスキルを都度検索する仕組み",
+   "約10万の実行可能タスクで学習データ作成",
+   "平均スコア6.3%向上、検索は26.4%減"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.38006",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+  "published": "2026-12-01T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "MarrBench:古典的視覚タスクで評価",
+  "points": [
+   "エージェント自身の視覚を測る54タスク",
+   "Gemini 4 Argonが65.2点で首位",
+   "画素単位の描き分けは認識より大幅に困難"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.37932",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Mundo: Towards Customizable World Models",
+  "published": "2026-12-01T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "カスタマイズ可能な世界モデルMundo",
+  "points": [
+   "物体と物理特性を編集できる世界モデル",
+   "視覚言語エージェントが物体配置を復元",
+   "3D再構成と動画生成で既存手法を上回る"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.37452",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "When Does Temporal Grounding Help Video Reasoning?",
+  "published": "2026-12-01T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "時間的根拠付けは動画推論に役立つのか",
+  "points": [
+   "回答が根拠区間に依存するかを測る手法",
+   "多くのモデルは元モデルより依存が弱い",
+   "依存度が高いモデルでのみ精度向上に寄与"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.36464",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+  "published": "2026-12-01T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "EmbodiedExploreGym:身体性タスク評価",
+  "points": [
+   "3D環境で探索や記憶を使う課題を評価",
+   "307タスクで12のマルチモーダルLLMを比較",
+   "最高はGemini-4-Argonの67.43%"
+  ],
+  "tags": [
+   "研究"
+  ],
+  "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.34821",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+  "published": "2026-12-01T00:00:00+00:00",
+  "added": "2026-12-27T04:30:00+00:00",
+  "title": "LoopTitan:MoEの層再利用の効果を検証",
+  "points": [
+   "層の再利用自体の効果はほぼないと判明",
+   "利得は主にネットワーク形状などに由来",
+   "17の事前学習モデルを公開"
+  ],
+  "tags": [
+   "研究"
   ],
   "is_ai": true,
   "model": "Claude Sonnet 5.6"
