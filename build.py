@@ -18,13 +18,12 @@ DAYS_PER_PAGE = 7
 WEEK = "月火水木金土日"
 
 CSS = """
-:root{color-scheme:light;--ink:#292a2e;--sub:#5b6570;--line:#dde2e7;--link:#0b57d0;--band:#e3effd;--band-line:#c3dbf7}
+:root{color-scheme:light;--ink:#292a2e;--sub:#5b6570;--line:#dde2e7;--link:#0b57d0}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#fff;color:var(--ink);font:16px/1.7 "Noto Sans JP","Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;letter-spacing:-.01em}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 "Noto Sans JP","Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;letter-spacing:-.01em}
 h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans JP","Hiragino Sans","Yu Gothic UI",sans-serif;font-weight:700;letter-spacing:-.02em}
 header,main,footer{padding-inline:max(16px,calc((100vw - 1200px)/2))}
-main{flex:1}header,footer{background:var(--band)}
-header{text-align:center;padding-block:22px 18px;border-bottom:1px solid var(--band-line)}
+header{text-align:center;padding-block:22px 18px;border-bottom:1px solid var(--line)}
 h1{margin:0;font-weight:900;font-size:min(36px,8.2vw);line-height:1.2}
 h1 a{color:inherit;text-decoration:none}
 header p{margin:4px 0 0;font-size:14px;color:var(--sub)}
@@ -42,13 +41,13 @@ input{font:inherit;font-size:16px;font-weight:400;height:44px;padding:0 12px;bor
 #msg{color:#b3261e}#msg:empty{display:none}
 :focus-visible{outline:3px solid var(--link);outline-offset:2px}
 /* 数字は漢字より低く見えるので少し大きくしてそろえる */
-h2{margin:28px 0 14px;font-family:inherit;font-weight:700;font-size:22px}h2 b{font-size:1.15em}
+h2{margin:28px 0 14px;font-family:inherit;font-weight:500;font-size:22px}h2 b{font-size:1.15em;font-weight:inherit}
 h2 small{font-weight:400;font-size:15px;color:var(--sub);margin-left:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
 article{position:relative;display:flex;flex-direction:column;height:266px;padding:14px 16px 12px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 3px #14191f14}
 article:hover{border-color:var(--link)}
 /* カードの大きさをそろえる: 見出し2行、要約は3項目×2行ぶんの枠を必ず取り、あふれたら…にする */
-h3{display:flex;align-items:center;margin:-14px -16px 0;padding:8px 16px;height:calc(2.8em + 17px);background:var(--band);border-bottom:1px solid var(--band-line);border-radius:9px 9px 0 0;font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+h3{margin:0;height:2.8em;font-size:16px;line-height:1.4;overflow-wrap:anywhere}
 h3 a,li span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 li span{overflow-wrap:anywhere}
 h3 a{color:var(--ink);text-decoration:none}h3 a::after{content:'';position:absolute;inset:0;border-radius:10px}article:hover h3 a{color:var(--link)}
@@ -59,7 +58,7 @@ h3+.meta{margin-top:12px}
 .pager{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:36px}
 .pager a,.pager b{display:flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border:1px solid #9aa4ae;border-radius:8px;color:var(--ink);font-weight:700;text-decoration:none}
 .pager a:hover{border-color:var(--link);color:var(--link)}.pager b{background:var(--ink);border-color:var(--ink);color:#fff}
-footer{margin-top:40px;padding-block:20px 40px;border-top:1px solid var(--band-line);font-size:14px;color:var(--sub)}
+footer{margin-top:40px;padding-block:20px 40px;border-top:1px solid var(--line);font-size:14px;color:var(--sub)}
 [hidden]{display:none!important}
 """
 
@@ -148,7 +147,7 @@ def page(title, days, by_day, root, picked="", nav=""):
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{h(title)}</title><meta name="description" content="厳選ソースのAIニュースを3行で要約。毎時更新。">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text x='50' y='.9em' font-size='90' text-anchor='middle'>📰</text></svg>">
 <link rel="alternate" type="application/atom+xml" title="{h(NAME)}" href="{root}feed.xml"><style>{CSS}</style></head><body>
 <header><h1><a href="{root}index.html">{h(NAME)}🤖📰</a></h1><p>厳選ソースのAIニュースを3行で要約<span style="display:inline-block">（※最終更新 {datetime.now(JST):%m/%d %H:%M}）</span></p>
