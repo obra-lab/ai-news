@@ -18,7 +18,7 @@ DAYS_PER_PAGE = 7
 WEEK = "月火水木金土日"
 
 CSS = """
-:root{color-scheme:light;--ink:#14191f;--sub:#5b6570;--line:#dde2e7;--link:#0b57d0}
+:root{color-scheme:light;--ink:#292a2e;--sub:#5b6570;--line:#dde2e7;--link:#0b57d0}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 "Noto Sans JP","Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;letter-spacing:-.01em}
 h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans JP","Hiragino Sans","Yu Gothic UI",sans-serif;font-weight:700;letter-spacing:-.02em}
