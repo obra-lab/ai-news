@@ -1,7 +1,7 @@
 name: hourly
 on:
   schedule:
-    - cron: "17 * * * *" # 毎時17分(0分は混み合って遅れやすい)
+    - cron: "50 * * * *" # 毎時50分。00分に動くClaudeの要約の前に見出しを集めておく
   workflow_dispatch:
   push:
     branches: [main]
@@ -27,6 +27,7 @@ jobs:
           cache: pip
       - run: pip install -q -r requirements.txt
       - run: python collect.py
+        if: github.event_name != 'push' # 要約の push では集め直さず、公開だけする
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MODEL: ${{ vars.MODEL }}

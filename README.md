@@ -9,8 +9,8 @@
 
 ## 動き方
 
-1. GitHub Actions が毎時17分に見出しとリンクを集め、サイトを更新する
-2. Claude Code のクラウド定期実行が `SUMMARIZE.md` の手順で要約を書き、push する。push されるとサイトも更新される
+1. GitHub Actions が毎時50分に見出しとリンクを集め、サイトを更新する
+2. Claude Code のクラウド定期実行が毎時00分に `SUMMARIZE.md` の手順で要約を書き、push する。push されるとサイトも更新される
 
 Secrets に `ANTHROPIC_API_KEY` を登録すると、2の代わりに Actions がAPIで要約する(モデルは Variables の `MODEL`、既定は `claude-opus-5-6`)。
 

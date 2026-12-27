@@ -1,7 +1,7 @@
 # 要約の手順(定期実行のClaude用)
 
 1. `git pull` して `pip install -q -r requirements.txt`
-2. `python collect.py --pending` を実行し、`_work/pending.json` を読む。0件なら終了
+2. `python collect.py` で新着を集めてから `python collect.py --pending` を実行し、`_work/pending.json` を読む。0件なら commit せずに終了
 3. 各記事を自分で読んで要約し、`_work/summaries.json` に配列で書く。要約をスクリプトや正規表現で作らない
    `{"url": 元のまま, "title": "...", "points": ["...", "...", "..."], "tags": ["...", "..."], "is_ai": true, "model": "使ったモデル名"}`
 4. `python collect.py --apply` を実行し、取り込めなかったものは直してもう一度実行する
