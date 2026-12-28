@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://gigazine.net/news/20261228-canva-ai-report/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
+  "published": "2026-12-28T11:00:00+00:00",
+  "added": "2026-12-28T11:10:10.190238+00:00",
+  "title": "AI生成の多用を消費者の74%が敬遠",
+  "points": [
+   "AI素材を多用するブランドを74%が敬遠",
+   "経営者の96%はブランドに合うと回答",
+   "2000人企業の修正費は年3750万ドルと推定"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261228-pope-leo-warns-ai-risks-christmas/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -143,6 +163,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://japan.cnet.com/article/35257079/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "264億パラメーターのAI、MacBook Airで動作する約4.8GBに圧縮、個人利用は無料",
+  "published": "2026-12-28T03:51:10+00:00",
+  "added": "2026-12-28T11:10:10.190238+00:00",
+  "title": "264億パラメーターAIを約4.8GBに圧縮",
+  "points": [
+   "Fermionが「Neutrino-2」を公開",
+   "元の19.53GBを量子化で約4分の1に圧縮",
+   "平均スコアは88.01%から86.97%に低下"
+  ],
+  "is_ai": true,
+  "tags": [
+   "最新LLM"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261228-google-cryptanalysis-safeguards-gemini/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -179,6 +219,26 @@
   "is_ai": true,
   "tags": [
    "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167585.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "GoogleがGeminiの活用法を紹介する電子書籍を無償公開 ～全国の大学生と合同で作成【再掲】【今すぐ読みたい！人気記事】",
+  "published": "2026-12-28T03:01:36+00:00",
+  "added": "2026-12-28T11:10:10.190238+00:00",
+  "title": "GoogleがGemini活用事例集を無償公開",
+  "points": [
+   "Googleが大学生と合同で電子書籍を作成",
+   "社会人の業務にも役立つ45の活用例を収録",
+   "200以上の大学から800人超の学生が参加"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能"
   ],
   "score": 2,
   "model": "Claude Sonnet 5.6"
