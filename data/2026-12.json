@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
+  "published": "2026-12-28T14:00:00+00:00",
+  "added": "2026-12-28T14:10:10.905187+00:00",
+  "title": "Macの画面に矢印を描くAI向けツール",
+  "points": [
+   "AIがMac画面に矢印や枠を描くOSSが登場",
+   "Claude CodeとCodexにスキルを導入できる",
+   "macOS 14以降に対応しMITライセンスで公開"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
   "source": "Ars Technica",
   "group": "海外",
@@ -18,6 +38,27 @@
    "記事"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "I’m ready to hand my inbox over to AI",
+  "published": "2026-12-28T13:00:00+00:00",
+  "added": "2026-12-28T14:10:10.905187+00:00",
+  "title": "受信トレイはAIに任せたい",
+  "points": [
+   "GmailのAI Inboxを記者が高く評価",
+   "不要なメールを除き、やることリストで表示",
+   "返信の下書きもボタン一つで生成できる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "製品・機能"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -202,6 +243,26 @@
    "ツール"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する【生成AIストリーム】",
+  "published": "2026-12-28T06:08:50+00:00",
+  "added": "2026-12-28T14:10:10.905187+00:00",
+  "title": "Claudeの秘書役だけをAPI課金で動かす方法",
+  "points": [
+   "定額契約のまま秘書役だけ従量課金にする手順",
+   "apiKeyHelper設定を起動時に渡して切替",
+   "Teamの付属クレジットは対話利用に使えない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -406,6 +467,27 @@
   "is_ai": true,
   "tags": [
    "ビジネス"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://third-intelligence.com/ja/posts/edama-dev-notes",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "【edama 開発後記】米中の大規模言語モデルにそろそろ追いつけそうな気がしてきた話",
+  "published": "2026-12-28T03:04:18+00:00",
+  "added": "2026-12-28T14:10:10.905187+00:00",
+  "title": "国産LLMは米中に追いつける？edama開発後記",
+  "points": [
+   "edama開発者が米中に追いつける見通しを示した",
+   "学習効率は海外の公開モデルと同等以上という",
+   "GLM-5級の事前学習は約8〜21億円と試算"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "研究"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
