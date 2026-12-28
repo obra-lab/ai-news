@@ -13,6 +13,14 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "_site"
 NAME = os.getenv("SITE_NAME") or "最新AIニュース"
 URL = (os.getenv("SITE_URL") or "http://localhost:8840").rstrip("/")
+# Google アナリティクス(タグマネージャー経由)。手元の確認は数えないよう、公開用のビルドだけに入れる
+ANALYTICS = """<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WMWNCBBJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+""" if URL.startswith("https://") else ""
 JST = timezone(timedelta(hours=9))
 DAYS_PER_PAGE = 7
 X_LINK = ('<a class="x" href="https://x.com/ainews_summary" target="_blank" rel="noopener" aria-label="X(@ainews_summary)" title="X(@ainews_summary)">'
@@ -154,7 +162,7 @@ def page(title, days, by_day, root, picked="", nav=""):
     back = f'<p><a href="{root}index.html">最新の記事に戻る</a></p>' if picked else ""
     body = "".join(f"<section><h2>{big_digits(day_label(d))}<small>{len(by_day[d])}件</small></h2><div class='grid'>{''.join(card(i, root) for i in by_day[d])}</div></section>" for d in days)
     return f"""<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ja"><head><meta charset="utf-8">{ANALYTICS}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{h(title)}</title><meta name="description" content="厳選ソースのAIニュースを3行で要約。毎時更新。">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text x='50' y='.9em' font-size='90' text-anchor='middle'>📰</text></svg>">
