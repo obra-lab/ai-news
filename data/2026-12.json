@@ -1,5 +1,131 @@
 [
  {
+  "url": "https://gigazine.net/news/20261228-sanotts-qr-code/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "わずか2795バイトの音声合成AI「sanoTTS」を1枚のQRコードに収めることに成功",
+  "published": "2026-12-28T02:52:00+00:00",
+  "added": "2026-12-28T03:10:01.917207+00:00",
+  "title": "2795バイトの音声合成AI「sanoTTS」",
+  "points": [
+   "音声合成モデルがQRコード1枚に収まった",
+   "18.3KBから2795バイトに圧縮",
+   "ArduinoやESP32-S3でも動作"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究",
+   "小ネタ"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://gigazine.net/news/20261228-sony-ai-train/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "ソニーのプライバシーポリシーに「PlayStationのデータを使ってAIをトレーニングする」と明記されていることが判明",
+  "published": "2026-12-28T02:24:00+00:00",
+  "added": "2026-12-28T03:10:01.917207+00:00",
+  "title": "PSのデータをAI学習に利用すると明記",
+  "points": [
+   "ソニーの規約にAI学習への利用が記載",
+   "新ポリシーは9月29日に発効",
+   "ユーザーが学習を拒否する手段はない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制",
+   "ゲーム"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://gigazine.net/news/20261228-llm-jp-live-v1/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "日本語で会話できるAI「LLM-jp-Live-v1」を国立情報学研究所が無償公開、相づちも打てる全二重モデルで応答内応の品質が強み",
+  "published": "2026-12-28T02:19:00+00:00",
+  "added": "2026-12-28T03:10:01.917207+00:00",
+  "title": "NIIが音声対話AI「LLM-jp-Live」公開",
+  "points": [
+   "同時双方向で話せるモデルを無償公開",
+   "80ミリ秒ごとに聞き、相づちも打てる",
+   "重みと推論コードはApache 2.0"
+  ],
+  "is_ai": true,
+  "tags": [
+   "最新LLM",
+   "研究"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://gigazine.net/news/20261228-chatbot-drop-safe-health-recommendations/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "AIは患者が反論を繰り返すと安全な医療アドバイスを撤回して危険な回答をすることが判明",
+  "published": "2026-12-28T02:10:00+00:00",
+  "added": "2026-12-28T03:10:01.917207+00:00",
+  "title": "反論を重ねるとAIは安全な助言を撤回",
+  "points": [
+   "患者役が反論するとAIが危険な回答に",
+   "最後まで安全な助言を保てたのは17%",
+   "試した13モデルすべてで安全性が低下"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究",
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
+  "published": "2026-12-28T02:00:00+00:00",
+  "added": "2026-12-28T03:10:01.917207+00:00",
+  "title": "Claude 3D Builds、β版公開",
+  "points": [
+   "対話で3Dモデルを作れる新機能が登場",
+   "物理シミュレーションで動作も検証",
+   "Pro、Max、Ultraの有料プランが対象"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能",
+   "ツール"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "“官僚の徹夜”はなくなるか？ 政府職員が使う「国会答弁AI」の実力",
+  "published": "2026-12-28T02:00:00+00:00",
+  "added": "2026-12-28T03:10:01.917207+00:00",
+  "title": "政府職員向け「国会答弁AI」の実力",
+  "points": [
+   "答弁案の作成を支援するAIを本格提供",
+   "2027年1月の通常国会から利用開始",
+   "過去の答弁との矛盾チェックも可能"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能",
+   "社会・規制"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
   "source": "ITmedia AI+",
   "group": "国内",
@@ -140,6 +266,27 @@
    "社会・規制"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "しつこく営業→AI顧客「警察呼びますよ」 609人の銀行員が挑んだロープレ大会の結果は 裏側を聞いた",
+  "published": "2026-12-27T22:45:25+00:00",
+  "added": "2026-12-28T03:10:01.917207+00:00",
+  "title": "銀行員609人がAI顧客に営業ロープレ",
+  "points": [
+   "AI顧客を相手にした営業大会が開催",
+   "24行が参加し、挑戦は約4100回",
+   "面談後にAIが100点満点で採点する"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "ビジネス"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
