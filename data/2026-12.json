@@ -327,6 +327,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://x.com/studio_yebisu/status/2137349136320229473",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "StudioYebisuさんはTwitterを使っています: 「Anthropic再び海外で炎上中 普段いちばん高いところから「AIの安全性」「透明性」を説教してくるAnthropicが、課金ユーザーのPCに暗号化スキャナーを黙って仕込んでバレたの、今年一番きれいな特大ブーメランだと思う。 発覚の経緯がまずロックすぎる。」 / Twitter",
+  "published": "2026-12-28T06:28:28+00:00",
+  "added": "2026-12-28T19:10:17.358451+00:00",
+  "title": "Anthropicに暗号化スキャナー混入と批判する投稿",
+  "points": [
+   "Anthropicが海外で再び炎上中だとする投稿",
+   "課金ユーザーのPCに暗号化スキャナーを仕込んだと主張",
+   "安全性や透明性を訴える姿勢との矛盾を批判"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
   "source": "はてブ IT",
   "group": "国内",
