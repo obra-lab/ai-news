@@ -1,5 +1,46 @@
 [
  {
+  "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+  "source": "TechCrunch",
+  "group": "海外",
+  "original_title": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "published": "2026-12-28T22:30:28+00:00",
+  "added": "2026-12-28T23:10:11.923757+00:00",
+  "title": "2027年は脆弱性の修正対応が急増する恐れ",
+  "points": [
+   "脆弱性の急増でセキュリティ対応が増える可能性",
+   "今月の脆弱性は約1.9万件、前年は約5400件",
+   "AI利用企業では若手プログラマーの採用が大幅減"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "社会・規制"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
+  "published": "2026-12-28T22:00:00+00:00",
+  "added": "2026-12-28T23:10:11.923757+00:00",
+  "title": "ダイキン、問い合わせ整理をAIで効率化",
+  "points": [
+   "年約4000件の海外問い合わせ処理にAIを導入",
+   "OracleのAIが翻訳と要約、企業調査を担う",
+   "関連作業の工数を月間約75時間削減した"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
   "source": "TechCrunch",
   "group": "海外",
