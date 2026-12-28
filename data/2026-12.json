@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://gigazine.net/news/20261228-pope-leo-warns-ai-risks-christmas/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "ローマ教皇レオ14世がクリスマスにAIリスクを警告、「人間の生命を経済的利益や権力追求に従属させる傾向」を批判",
+  "published": "2026-12-28T10:00:00+00:00",
+  "added": "2026-12-28T10:10:17.721650+00:00",
+  "title": "ローマ教皇、クリスマスにAIリスクを警告",
+  "points": [
+   "教皇レオ14世がクリスマスにAIの危うさを訴えた",
+   "AI産業は人命を利益や権力に従属させていると批判",
+   "ガザやウクライナ、スーダンの戦争も非難した"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261228-facestealer/",
   "source": "GIGAZINE",
   "group": "国内",
