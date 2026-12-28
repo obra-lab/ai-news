@@ -1,5 +1,68 @@
 [
  {
+  "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+  "source": "Ars Technica",
+  "group": "海外",
+  "original_title": "2026 was the year that AI changed security forever",
+  "published": "2026-12-28T13:00:38+00:00",
+  "added": "2026-12-28T13:10:06.983175+00:00",
+  "title": "2026年、AIがセキュリティを一変させた",
+  "points": [
+   "AIが2026年の主要な保安ニュースを席巻",
+   "Firefoxの欠陥271件の発見にAIが貢献",
+   "エージェントの欠陥や誇大な脅威論も目立った"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "記事"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "The year AI broke our faith in the written world",
+  "published": "2026-12-28T12:30:00+00:00",
+  "added": "2026-12-28T13:10:06.983175+00:00",
+  "title": "AI文章が揺るがす書き言葉への信頼",
+  "points": [
+   "AI利用疑惑が相次ぎ文学界の分断が深まる",
+   "検出ツールPangramが論争の中心になった",
+   "見逃しや誤判定など精度への疑問も残る"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://gigazine.net/news/20261228-amazon-instinct/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+  "published": "2026-12-28T12:15:00+00:00",
+  "added": "2026-12-28T13:10:06.983175+00:00",
+  "title": "AmazonがInstinctと商品検索で提携",
+  "points": [
+   "会話AIのInstinctでAmazon商品を探せる",
+   "購入はAmazonのサイトやアプリに移って行う",
+   "MetaやOpenAIとも協議中だが姿勢は慎重"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス",
+   "製品・機能"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
   "source": "The Verge",
   "group": "海外",
@@ -76,6 +139,27 @@
   "is_ai": true,
   "tags": [
    "社会・規制"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita",
+  "published": "2026-12-28T08:11:31+00:00",
+  "added": "2026-12-28T13:10:06.983175+00:00",
+  "title": "皆が作るのに誰も使わない個人開発",
+  "points": [
+   "AIで作り手が増えアプリが使われにくい",
+   "試して広める層まで作る側に回ったと分析",
+   "継続保守や独自データが差別化の鍵と提言"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
@@ -225,6 +309,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://smhn.info/202612-meta-muse-network-real-name-visible",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "他の人には表示されないのはずの本名、相手に丸見え。Muse新機能に注意 - すまほん!!",
+  "published": "2026-12-28T04:05:16+00:00",
+  "added": "2026-12-28T13:10:06.983175+00:00",
+  "title": "Museで相手に本名が見える恐れに注意",
+  "points": [
+   "Muse同士の連携機能で本名が相手に見える",
+   "表示されるのはMetaアカウント名",
+   "気になる人はつながる前に名前を変更する"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能",
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://japan.cnet.com/article/35257079/",
   "source": "はてブ IT",
   "group": "国内",
@@ -291,8 +396,19 @@
   "group": "国内",
   "original_title": "AI・半導体相場はいつまで 2027年の株式市場は？ | NHKニュース",
   "published": "2026-12-28T03:18:16+00:00",
-  "excerpt": "AI・半導体相場はいつまで 2027年の株式市場は？ | NHKニュース 2026年の株式市場は、日経平均株価が初めて7万円を突破、歴史的な株高の年でした。市場関係者が語るのは、予想を大きく上回るAI・半導体需要の強さ、そして、すそ野の広がりです。 一方、夏以降、株価は水…",
-  "added": "2026-12-28T12:10:04.155246+00:00"
+  "added": "2026-12-28T12:10:04.155246+00:00",
+  "title": "AI・半導体相場はいつまで続くのか",
+  "points": [
+   "AI・半導体需要が2026年の株高を支えた",
+   "日経平均株価は史上初めて7万円を突破した",
+   "需要は予想を大きく上回り裾野も広がった"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
  },
  {
   "url": "https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167585.html",
@@ -575,6 +691,26 @@
    "1つのMLLMで空間推論と3D復元を行う手法",
    "外部の幾何モジュールなしで深度と姿勢を推定",
    "VSI-Benchで74.2、1フレーム約33ms"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.34357",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+  "published": "2026-12-28T00:00:00+00:00",
+  "added": "2026-12-28T13:10:06.983175+00:00",
+  "title": "Muonの更新幅を角度で制御する新手法",
+  "points": [
+   "最適化手法Muonを改良したASMを提案",
+   "重みの増大で実質の更新幅が縮む点に着目",
+   "言語と画像の実験で一貫してMuonを上回る"
   ],
   "is_ai": true,
   "tags": [
