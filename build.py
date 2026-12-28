@@ -22,7 +22,7 @@ ANALYTICS = """<script async src="https://www.googletagmanager.com/gtm.js?id=GTM
 </script>
 """ if URL.startswith("https://") else ""
 JST = timezone(timedelta(hours=9))
-DAYS_PER_PAGE = 7
+DAYS_PER_PAGE = 3
 X_LINK = ('<a class="x" href="https://x.com/ainews_summary" target="_blank" rel="noopener" aria-label="X(@ainews_summary)" title="X(@ainews_summary)">'
           '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>')
 WEEK = "月火水木金土日"
@@ -127,8 +127,8 @@ def card(it, root):
             f'<p class="meta">{icon(it["source"], root)}<b>{h(it["source"])}</b>{clock}</p></article>')
 
 
-def weeks(days):
-    """新しい日から7日ずつに区切る(記事のない日も1日と数える)。"""
+def split_pages(days):
+    """新しい日から DAYS_PER_PAGE 日ずつに区切る(記事のない日も1日と数える)。"""
     newest, out = datetime.fromisoformat(days[0]), {}
     for d in days:
         out.setdefault((newest - datetime.fromisoformat(d)).days // DAYS_PER_PAGE, []).append(d)
@@ -140,7 +140,7 @@ def pager(pages, now, root):
         return ""
     out, last = [], -1
     for n in range(len(pages)):
-        if n not in (0, len(pages) - 1) and abs(n - now) > 2:
+        if n not in (0, len(pages) - 1) and abs(n - now) > 1:
             continue
         if n - last > 1:
             out.append("<span>…</span>")
@@ -196,7 +196,7 @@ def main():
     if (ROOT / "icons").exists():
         shutil.copytree(ROOT / "icons", OUT / "icons", dirs_exist_ok=True)
     write = lambda p, s: (OUT / p).write_text(s, "utf-8")
-    pages = weeks(days)
+    pages = split_pages(days)
     for n, ds in enumerate(pages):
         root = "../" if n else ""
         write(page_path(n), page(f"{NAME} - {n + 1}ページ目" if n else NAME, ds, by_day, root, nav=pager(pages, n, root)))
