@@ -1,5 +1,107 @@
 [
  {
+  "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+  "published": "2026-12-27T23:00:00+00:00",
+  "added": "2026-12-28T00:10:08.237677+00:00",
+  "title": "九州電力、M365管理を自動化し75%削減",
+  "points": [
+   "九州電力がM365の管理を自動化した",
+   "管理者の払い出し作業は月80時間が20時間に",
+   "利用開始まで最大11日が即時対応になった"
+  ],
+  "is_ai": false,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+  "published": "2026-12-27T23:00:00+00:00",
+  "added": "2026-12-28T00:10:08.237677+00:00",
+  "title": "日立がSakana AIと組んだ狙い",
+  "points": [
+   "日立がSakana AIとの提携を発表した",
+   "フィジカルAIと防御の両輪を強化する",
+   "AIの指令を監視し危険時は別装置が停止"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス",
+   "セキュリティ"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+  "published": "2026-12-27T23:00:00+00:00",
+  "added": "2026-12-28T00:10:08.237677+00:00",
+  "title": "年末年始に学べるAI無料資料まとめ",
+  "points": [
+   "無料公開のAI資料・教材12点を紹介",
+   "東大松尾研のLLM講義資料などを掲載",
+   "企業のAI活用事例や研修資料も含む"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+  "published": "2026-12-27T23:00:00+00:00",
+  "added": "2026-12-28T00:10:08.237677+00:00",
+  "title": "2026年に注目されたAI記事10選",
+  "points": [
+   "@ITが26年の注目AI記事10本を発表",
+   "順位はアクセスや反響を基に決めた",
+   "仕事やキャリアへの影響にも関心が集まる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+  "published": "2026-12-27T22:58:56+00:00",
+  "added": "2026-12-28T00:10:08.237677+00:00",
+  "title": "Google、Geminiの暗号解読利用を制限",
+  "points": [
+   "GoogleがAIの暗号弱体化利用の禁止を明確化",
+   "最新モデルには専用の安全対策を導入中",
+   "耐量子暗号への移行などは引き続き利用可"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
   "source": "TechCrunch",
   "group": "海外",
