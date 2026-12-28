@@ -20,6 +20,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://note.com/takahiroanno/n/n3e38ba985fbb",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "これから10年で人類が全勝しなければならないAI時代の7つの戦い｜安野貴博",
+  "published": "2026-12-28T13:54:15+00:00",
+  "added": "2026-12-28T15:10:04.097616+00:00",
+  "title": "AI時代に人類が勝つべき7つの戦い",
+  "points": [
+   "安野貴博氏が今後10年の7つの課題を論じた",
+   "悪用、富の集中、野良AIや超知能などが相手",
+   "一つでも落とせば明るい未来はないと指摘"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
   "source": "Ars Technica",
   "group": "海外",
@@ -203,6 +224,26 @@
    "開発"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://dev.classmethod.jp/articles/ai-builders-day-2026-mcp-server/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "【資料公開】AI Builders Day 2026で「AIエージェントを作るつもりがMCP Serverを作っていた件」というタイトルで登壇しました！ | DevelopersIO",
+  "published": "2026-12-28T08:06:32+00:00",
+  "added": "2026-12-28T15:10:04.097616+00:00",
+  "title": "専用AIエージェントをやめMCPに",
+  "points": [
+   "専用エージェントをMCPサーバーに切り替えた",
+   "会話と推論は普段使うAIに任せる構成",
+   "描画や見切れ検査は別のLambdaで非同期実行"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
