@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+  "source": "TechCrunch",
+  "group": "海外",
+  "original_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+  "published": "2026-12-28T20:33:01+00:00",
+  "added": "2026-12-28T21:10:04.764810+00:00",
+  "title": "AI大手の参入に備える起業5つの教訓",
+  "points": [
+   "投資家と経営者がAI大手と戦う5つの教訓を語った",
+   "Cursorなどは大手の注力領域でも成功している",
+   "優位は一時的で、実行力と自己変革が鍵になる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
   "source": "Google AI",
   "group": "公式",
@@ -241,6 +261,27 @@
   "is_ai": true,
   "tags": [
    "社会・規制"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "source": "TechCrunch",
+  "group": "海外",
+  "original_title": "Can a word-guessing game keep AI under control?",
+  "published": "2026-12-28T08:55:00+00:00",
+  "added": "2026-12-28T21:10:04.764810+00:00",
+  "title": "予測精度の指標でAI開発に上限を設けられるか",
+  "points": [
+   "OpenAIが開発抑制の指標にperplexityを提案",
+   "次の語の予測を測る値で、低いほど予測が正確",
+   "学習後の改良は反映されないなど弱点も指摘される"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制",
+   "記事"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
