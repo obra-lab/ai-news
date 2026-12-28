@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://gigazine.net/news/20261228-facestealer/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "北朝鮮の仮想通貨窃盗計画「FaceStealer」の恐るべき実態が明らかに、ビデオ通話からAI製マルウェアを侵入させパスワードなどを抜き出しさらにそのビデオ通話の動画を使って次の犠牲者を誘き出す",
+  "published": "2026-12-28T07:25:00+00:00",
+  "added": "2026-12-28T08:10:05.726990+00:00",
+  "title": "北朝鮮の暗号資産窃盗FaceStealer",
+  "points": [
+   "ビデオ通話に誘いマルウェアを仕込む手口が判明",
+   "被害者は900人以上、被害額は4億ドル超",
+   "通話の録画映像を使い次の標的をおびき出す"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261228-t3os-ai-agent-os/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -332,6 +352,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://note.com/uzumaki_inc/n/n1b9123a55fad",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "受託開発がここ3年でどんどん減り、ゼロになった。経営者から見えている景色｜UZUMAKI",
+  "published": "2026-12-28T00:19:34+00:00",
+  "added": "2026-12-28T08:10:05.726990+00:00",
+  "title": "受託開発がゼロに、経営者が見た3年",
+  "points": [
+   "AIの浸透で受託開発が減り、ついにゼロになった",
+   "価値は作ることから何を作るかを固めることへ",
+   "現在は現場に入りAIと人の分担を設計し直す"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "ビジネス"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168193.html",
   "source": "はてブ IT",
   "group": "国内",
@@ -347,6 +388,26 @@
   "is_ai": true,
   "tags": [
    "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.41456",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+  "published": "2026-12-28T00:00:00+00:00",
+  "added": "2026-12-28T08:10:05.726990+00:00",
+  "title": "映像の空間推論と3D復元を統合するUspace",
+  "points": [
+   "1つのMLLMで空間推論と3D復元を行う手法",
+   "外部の幾何モジュールなしで深度と姿勢を推定",
+   "VSI-Benchで74.2、1フレーム約33ms"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
   ],
   "score": 2,
   "model": "Claude Sonnet 5.6"
