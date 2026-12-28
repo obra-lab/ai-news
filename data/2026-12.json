@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+  "source": "Google AI",
+  "group": "公式",
+  "original_title": "6 ways to stick to your 2027 resolutions with Search",
+  "published": "2026-12-28T16:00:00+00:00",
+  "added": "2026-12-28T16:10:03.268996+00:00",
+  "title": "検索で2027年の抱負を続ける6つの方法",
+  "points": [
+   "Googleが抱負に役立つ検索の使い方を紹介",
+   "節約・運動・語学・旅行・料理などが対象",
+   "AI Modeで運動の予定表や献立も作成できる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能"
+  ],
+  "score": 1,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+  "published": "2026-12-28T15:13:10+00:00",
+  "added": "2026-12-28T16:10:03.268996+00:00",
+  "title": "対中AI半導体規制法、トランプ氏署名せず成立へ",
+  "points": [
+   "トランプ氏は署名拒否も法の成立は容認",
+   "Nvidiaの最先端Blackwellの対中販売を禁止",
+   "AI半導体の輸出前に所在確認の仕組みが必須"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/",
   "source": "GIGAZINE",
   "group": "国内",
