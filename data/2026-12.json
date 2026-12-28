@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://gigazine.net/news/20261228-t3os-ai-agent-os/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "AIエージェントに使わせる前提のOS「t3os」が登場、macOSと比べてエラーを70％削減",
+  "published": "2026-12-28T06:29:00+00:00",
+  "added": "2026-12-28T07:10:00.734977+00:00",
+  "title": "AIエージェント向けOS「t3os」が登場",
+  "points": [
+   "Theo氏がAIに操作させる前提のOS「t3os」を公開",
+   "開発者によるとmacOS比でエラーが70％減少",
+   "Ubuntuが土台で、エージェント専用のサブPCを推奨"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261228-claude-opus-silently-removing-scientific-data/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -39,6 +59,27 @@
    "研究"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化 - fltech - 富士通研究所の技術ブログ",
+  "published": "2026-12-28T04:35:44+00:00",
+  "added": "2026-12-28T07:10:00.734977+00:00",
+  "title": "富士通、PHOTONの性能と画像処理への拡張を紹介",
+  "points": [
+   "富士通がPHOTONの開発成果を技術ブログで公開",
+   "35BモデルはSWE-Bench Pro V2で69.70％",
+   "画像エンコーダは4K相当でCPU処理が9.7倍高速"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究",
+   "最新LLM"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
