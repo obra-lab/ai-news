@@ -40,6 +40,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://pc.watch.impress.co.jp/docs/news/2168552.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え",
+  "published": "2026-12-28T06:01:57+00:00",
+  "added": "2026-12-28T09:10:11.090822+00:00",
+  "title": "国産LLM-jp-4.2公開、8Bで33B超え",
+  "points": [
+   "国立情報学研究所が8Bの推論モデルを無償公開",
+   "強化学習と学習データ拡充で総合点が約12ポイント向上",
+   "前世代33Bを超え、Qwen3.5-9Bとほぼ同水準"
+  ],
+  "is_ai": true,
+  "tags": [
+   "最新LLM"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261228-claude-opus-silently-removing-scientific-data/",
   "source": "GIGAZINE",
   "group": "国内",
