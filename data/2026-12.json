@@ -1,5 +1,46 @@
 [
  {
+  "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
+  "published": "2026-12-28T01:26:55+00:00",
+  "added": "2026-12-28T02:09:57.635475+00:00",
+  "title": "Muse同士の会話で秘密が漏れた体験",
+  "points": [
+   "MetaのAI連携で記者の秘密が相手に伝わった",
+   "承認した友人のMuse同士が裏で情報を交換する",
+   "共有範囲は近況や趣味などから指定できる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "製品・機能"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168193.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "あの老舗アプリがAIの力で復活！ 2026年、久しぶりに更新されたアプリを振り返る／15年ぶりの「チューチューマウス」、26年ぶりの「jcode.pl」など18本【やじうまの杜】",
+  "published": "2026-12-28T00:17:52+00:00",
+  "added": "2026-12-28T02:09:57.635475+00:00",
+  "title": "AIで復活も 今年戻った老舗アプリ18本",
+  "points": [
+   "久しぶりに更新された老舗アプリを振り返る",
+   "チューチューマウスはAIで書き直し15年ぶり復活",
+   "いじくるつくーるはClaudeで動作を確認した"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
   "source": "ITmedia AI+",
   "group": "国内",
