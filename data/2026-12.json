@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://gigazine.net/news/20261228-arc-agi-3/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "AIエージェントの問題解決能力をテストする「ARC-AGI-3」の結果が3月時点では0.5％しかなかったのに「GPT-6 Astra」で99.9％へと急上昇",
+  "published": "2026-12-28T04:40:00+00:00",
+  "added": "2026-12-28T05:10:07.651172+00:00",
+  "title": "ARC-AGI-3でAIの得点が急上昇",
+  "points": [
+   "対話型テストARC-AGI-3でAIがほぼ満点に",
+   "手番をまたいで推論を保持する仕組みが寄与",
+   "視覚的推論の訓練強化も得点を押し上げた"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "研究"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261228-google-cryptanalysis-safeguards-gemini/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -183,6 +204,26 @@
   "tags": [
    "製品・機能",
    "社会・規制"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://ascii.jp/elem/000/004/464/4464708/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "イラストそっくりの3DキャラがAIで作れる驚き 2027年は3Dアニメ制作が大きく変わりそうだ (1/5)",
+  "published": "2026-12-28T01:43:15+00:00",
+  "added": "2026-12-28T05:10:07.651172+00:00",
+  "title": "イラストそっくりの3DキャラをAIで制作",
+  "points": [
+   "Claude Opus 5.6で2D絵の3D化が高品質に",
+   "BlenderなしでC++のコードだけで造形した",
+   "筆者は3D化キャラを収録した無料アプリを公開"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
@@ -879,6 +920,26 @@
   "is_ai": true,
   "tags": [
    "製品・機能"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+  "published": "2026-12-27T07:47:54+00:00",
+  "added": "2026-12-28T05:10:07.651172+00:00",
+  "title": "ISTQBのAIテスト試験に合格した体験記",
+  "points": [
+   "QAエンジニアがAIをテストする資格に合格",
+   "AIの品質特性やモデル開発の流れを学べる",
+   "Claudeで図や確認テストを作り理解を深めた"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
   ],
   "score": 2,
   "model": "Claude Sonnet 5.6"
