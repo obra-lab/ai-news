@@ -614,6 +614,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "http://chunkofcoal.com/posts/gpu-json/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "JSON Huang: an algorithm for parsing JSON on GPUs Part 1: maps, monoids, and prefix scans",
+  "published": "2026-12-28T02:53:33+00:00",
+  "added": "2026-12-28T20:10:00.426798+00:00",
+  "title": "GPUでJSONを解析する手法 第1回",
+  "points": [
+   "GPU上でJSONを解析する手法の連載が開始",
+   "モノイドと並列プレフィックススキャンを使う",
+   "Rust製ライブラリpleasantで実装"
+  ],
+  "is_ai": false,
+  "tags": [
+   "開発"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261228-sanotts-qr-code/",
   "source": "GIGAZINE",
   "group": "国内",
