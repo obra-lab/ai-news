@@ -1,5 +1,46 @@
 [
  {
+  "url": "https://gigazine.net/news/20261228-google-cryptanalysis-safeguards-gemini/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "GoogleのGemini CarbonとNeonが暗号技術解読に利用されるのを防ぐための保護策を導入へ、ポリシーで明示的に禁止",
+  "published": "2026-12-28T03:40:00+00:00",
+  "added": "2026-12-28T04:10:04.037014+00:00",
+  "title": "Gemini、暗号解読への悪用対策を導入",
+  "points": [
+   "Googleが暗号解読を防ぐ保護策を導入",
+   "対象は最新モデルのCarbonとNeon",
+   "防御目的の耐量子暗号対応などは可能"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "製品・機能"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://gigazine.net/news/20261228-ai-2027-trends/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "2027年に起こる「AIに関する4つのトレンド」を専門家が予想",
+  "published": "2026-12-28T03:31:00+00:00",
+  "added": "2026-12-28T04:10:04.037014+00:00",
+  "title": "2027年のAI4大トレンドを専門家が予想",
+  "points": [
+   "専門家が2027年の4つの動向を解説",
+   "エージェント拡大と収益化競争が進む",
+   "重大な失敗や理解を超える成果も予想"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261228-sanotts-qr-code/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -84,6 +125,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://blog.starley.co.jp/repair-after-merge",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "レビューがボトルネックならマージ後に修復すればいいじゃない：自動バグ修正のPRを月2000本作らせてみた",
+  "published": "2026-12-28T02:01:46+00:00",
+  "added": "2026-12-28T04:10:04.037014+00:00",
+  "title": "自動バグ修正PRを月2000本超マージ",
+  "points": [
+   "レビューをやめマージ後の修復に移行",
+   "直近30日の自己マージ修正は2270本",
+   "Claude Codeで監査し欠陥の種類ごと直す"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
   "source": "ITmedia AI+",
   "group": "国内",
@@ -158,6 +220,26 @@
    "久しぶりに更新された老舗アプリを振り返る",
    "チューチューマウスはAIで書き直し15年ぶり復活",
    "いじくるつくーるはClaudeで動作を確認した"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ “人が作ったBGM”にこだわる理由を聞いた",
+  "published": "2026-12-27T23:06:46+00:00",
+  "added": "2026-12-28T04:10:04.037014+00:00",
+  "title": "人作曲のBGMサイト「OpenTracks」が好調",
+  "points": [
+   "人が作った曲だけのBGM配布が伸長",
+   "音源を使う動画の視聴は月約100億回",
+   "規約でAI生成曲や制作補助のAIを禁止"
   ],
   "is_ai": true,
   "tags": [
@@ -1213,6 +1295,27 @@
    "小ネタ"
   ],
   "is_ai": false,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話 -",
+  "published": "2026-12-26T06:45:56+00:00",
+  "added": "2026-12-28T04:10:04.037014+00:00",
+  "title": "AI時代に合わせ開発部の等級を再定義",
+  "points": [
+   "ハコベルが開発職の等級定義を刷新",
+   "共通の価値観や影響範囲など3層で構成",
+   "作業量より事業成果への責任を重視"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
