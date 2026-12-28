@@ -102,6 +102,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2167818.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "【特集】 ATOKが間違えた文章も正しく変換。AI対応IMEが話題らしいので試してみた",
+  "published": "2026-12-27T22:26:50+00:00",
+  "added": "2026-12-28T01:10:05.326297+00:00",
+  "title": "AI活用の新興IME3種を試してみた",
+  "points": [
+   "AIでライブ変換する個人開発系IME3種を比較",
+   "対象はMeltypeとMozkeyとSweet IME",
+   "長文は好成績も区切りが曖昧な文に課題"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
   "source": "TechCrunch",
   "group": "海外",
@@ -308,6 +329,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168326.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "【AIこんな感じで使ってます】 大原はあんまり使ってません……いえ、控えめにAIを使ってます",
+  "published": "2026-12-27T21:59:02+00:00",
+  "added": "2026-12-28T01:10:05.326297+00:00",
+  "title": "大原氏の控えめなAIの使い方",
+  "points": [
+   "筆者はAIの利用を一部の用途に限定している",
+   "Gemini Notebookで取材の録音を文字起こし",
+   "原典探しに役立つGoogle検索のAI概要も活用"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
   "source": "TechCrunch",
   "group": "海外",
@@ -325,6 +366,27 @@
    "セキュリティ"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "[スタパ齋藤の「スタパトロニクスMobile」] MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け",
+  "published": "2026-12-27T17:54:38+00:00",
+  "added": "2026-12-28T01:10:05.326297+00:00",
+  "title": "MetaのAI「Muse」を半月使った感想",
+  "points": [
+   "半月使ったMuseを月3499円で有料契約",
+   "画像の加工や動画生成、手続きの支援まで対応",
+   "調べ物は速いGeminiと使い分けている"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "製品・機能"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -648,6 +710,27 @@
   "tags": [
    "開発",
    "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/27/news004.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力",
+  "published": "2026-12-27T00:33:40+00:00",
+  "added": "2026-12-28T01:10:05.326297+00:00",
+  "title": "AI時代にインフラエンジニアに残る仕事",
+  "points": [
+   "AIがインフラの設計や運用にも広がっている",
+   "CiscoではClaudeが設計の問題点を指摘",
+   "人には要件を伝え提案を判断する力が必要"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
