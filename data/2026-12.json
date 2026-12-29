@@ -1,5 +1,65 @@
 [
  {
+  "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "A guide to Congress’ big plans for Big Tech",
+  "published": "2026-12-29T13:00:00+00:00",
+  "added": "2026-12-29T13:09:58.773207+00:00",
+  "title": "米民主党が描く巨大テック追及の計画",
+  "points": [
+   "両院で多数派の民主党が規制と調査へ",
+   "NvidiaやMusk氏のDOGEが調査対象に",
+   "AI大手CEOの追及や監視型価格も焦点"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "Claude’s office suite is a logical step toward workplace slopification",
+  "published": "2026-12-29T13:00:00+00:00",
+  "added": "2026-12-29T13:09:58.773207+00:00",
+  "title": "Claudeのオフィス機能と仕事の粗製化",
+  "points": [
+   "記者がClaudeの文書作成機能に懸念",
+   "指示だけで文書をスライドに変換できる",
+   "人とAIの貢献の境目が曖昧になると指摘"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
+  "published": "2026-12-29T13:00:00+00:00",
+  "added": "2026-12-29T13:09:58.773207+00:00",
+  "title": "無人店舗の買い物で利他的な意欲が低下か",
+  "points": [
+   "AI無人店舗の利用で人助けの意欲が低下",
+   "学内の実験ではボランティア時間が減少",
+   "友人や家族との買い物で影響は和らぐ"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
   "source": "The Verge",
   "group": "海外",
@@ -3476,6 +3536,26 @@
    "ゲーム"
   ],
   "is_ai": true,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.39353",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+  "published": "2026-12-25T00:00:00+00:00",
+  "added": "2026-12-29T13:09:58.773207+00:00",
+  "title": "再帰的自己改善の基盤Multivac-RSI",
+  "points": [
+   "AIなどを自己改善させる汎用基盤を提案",
+   "改善ループと安全な実行用の関門が柱",
+   "科学的発見やPC操作などの実験で検証"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
