@@ -161,6 +161,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
+  "published": "2026-12-29T12:47:13+00:00",
+  "added": "2026-12-29T17:09:55.509148+00:00",
+  "title": "5年前の自分に教えたい生成AI時代の生き方",
+  "points": [
+   "生成AIで変わった開発を過去の自分に伝える体裁の記事",
+   "何を作るか、なぜ作るかの判断の価値が上がった",
+   "若手には単一ツールの開発から保守まで任せる案"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
   "source": "The Verge",
   "group": "海外",
