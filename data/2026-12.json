@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+  "published": "2026-12-29T03:00:00+00:00",
+  "added": "2026-12-29T04:09:53.774043+00:00",
+  "title": "AIにネットショップを1年運営させる実験",
+  "points": [
+   "AIに仮想の店舗経営を1年任せる指標を開発",
+   "GPT-5.6 Solが資金を約14.3倍に増やし首位",
+   "全90回の試行のうち10回が途中で破産した"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
   "source": "ITmedia AI+",
   "group": "国内",
