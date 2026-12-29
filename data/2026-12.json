@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
+  "published": "2026-12-29T10:00:00+00:00",
+  "added": "2026-12-29T10:09:58.629031+00:00",
+  "title": "ChatGPT頼りの本人訴訟で秘密保持命令に違反",
+  "points": [
+   "Airbnbと争う男性がAI利用で命令違反と認定",
+   "機密資料のフォルダをCodexに読ませて分析",
+   "裁判所は申立て費用の支払いを命じAI全面禁止は却下"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
   "source": "GIGAZINE",
   "group": "国内",
