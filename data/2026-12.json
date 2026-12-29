@@ -1,5 +1,66 @@
 [
  {
+  "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+  "published": "2026-12-28T23:00:00+00:00",
+  "added": "2026-12-29T00:10:02.121059+00:00",
+  "title": "中堅・中小のAI活用、壁は利用者の偏り",
+  "points": [
+   "1300社調査で利用者の偏りが課題に浮上",
+   "導入済み企業の27.0%が全社に広がらないと回答",
+   "ツール選定が開発元の情報頼みなのが一因との見方"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス",
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+  "published": "2026-12-28T23:00:00+00:00",
+  "added": "2026-12-29T00:10:02.121059+00:00",
+  "title": "ai&がAI半導体を大量確保できた理由",
+  "points": [
+   "創業約2年半のai&がAI半導体を大量に確保",
+   "Tenstorrent製の保有数は世界最多とCEOが推定",
+   "CEOが持つ半導体企業との人脈が強みと説明"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る",
+  "published": "2026-12-28T23:00:00+00:00",
+  "added": "2026-12-29T00:10:02.121059+00:00",
+  "title": "2026年の読者の関心はAIの効果と置き場所",
+  "points": [
+   "ITmedia AI+が年間の人気記事を振り返り",
+   "個人の時短が組織の成果に結び付かない点に注目",
+   "ローカルLLMや国産AIなど実行場所にも関心"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
   "source": "TechCrunch",
   "group": "海外",
