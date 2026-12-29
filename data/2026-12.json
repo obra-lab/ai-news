@@ -20,6 +20,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://japan.cnet.com/article/35257123/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Claude、利用者のPC情報をひそかに収集 発覚後に機能を削除",
+  "published": "2026-12-29T04:24:10+00:00",
+  "added": "2026-12-29T07:09:54.589415+00:00",
+  "title": "ClaudeアプリにPC情報の非公表収集機能",
+  "points": [
+   "Claudeの公式アプリがPC情報を無断で送信していた",
+   "解析では識別情報など136項目の報告書が作られた",
+   "Anthropic側は試験と説明し、最新版では削除済み"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://sizu.me/chihiroxx/posts/798dnhadk4fb",
   "source": "はてブ IT",
   "group": "国内",
