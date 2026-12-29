@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説",
+  "published": "2026-12-29T09:00:00+00:00",
+  "added": "2026-12-29T09:09:49.061332+00:00",
+  "title": "数学をLeanで形式化する監査ツール群",
+  "points": [
+   "数学教授がAnthropicと検証用ツールを開発",
+   "量子トポロジーの定理など421件の成果を収録",
+   "定義の誤りは4種のツールで点検して防ぐ"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究",
+   "ツール"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://nyaruru.hatenablog.com/entry/2026/12/28/181923",
   "source": "はてブ IT",
   "group": "国内",
@@ -41,6 +62,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "今度こそクラウド環境に移行しよう",
+  "published": "2026-12-29T05:17:47+00:00",
+  "added": "2026-12-29T09:09:49.061332+00:00",
+  "title": "AIエージェント用クラウド環境の作り方",
+  "points": [
+   "複数クラウドで同じ開発環境を再現する構成",
+   "bootstrap.sh 1本で設定を揃える",
+   "認証情報は暗号化しCloudflareに保管"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://japan.cnet.com/article/35257123/",
   "source": "はてブ IT",
   "group": "国内",
@@ -78,6 +119,26 @@
    "記事"
   ],
   "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://news.yahoo.co.jp/articles/fe321403ac5733924e8e0cd1900f387a824dbdf2",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "「時間がない」69歳の孫正義氏、AIに人生かけたが株価は半分（中央日報日本語版） - Yahoo!ニュース",
+  "published": "2026-12-29T03:34:12+00:00",
+  "added": "2026-12-29T09:09:49.061332+00:00",
+  "title": "孫正義氏のAI投資と株価急落",
+  "points": [
+   "ソフトバンク株が最高値から52.2%下落",
+   "保有価値の75%がArmとOpenAIに集中",
+   "社債金利は過去最高の年9.75%に到達"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -381,6 +442,26 @@
    "記事"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168469.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "【AIこんな感じで使ってます】 スペック解説の下書きはAI任せ、評価は自分でしゃべって書く",
+  "published": "2026-12-28T21:06:38+00:00",
+  "added": "2026-12-29T09:09:49.061332+00:00",
+  "title": "レビュー記事執筆でのAI活用術",
+  "points": [
+   "ライターが原稿制作でのAIの使い方を紹介",
+   "スペック解説の下書きはAIに任せる",
+   "製品の評価は音声入力で自分の言葉にする"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
