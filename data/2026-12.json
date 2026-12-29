@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://gigazine.net/news/20261230-anthropic-crypto-dump/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
+  "published": "2026-12-29T22:00:00+00:00",
+  "added": "2026-12-29T22:09:57.857297+00:00",
+  "title": "Anthropicの暗号ノートに誇張の指摘",
+  "points": [
+   "Claude作成の暗号学ノートに誇張の指摘が出た",
+   "Symbolic Softwareが222件を調べ10事例を列挙",
+   "Leanの形式証明と実際の安全性に大きな隔たり"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
   "source": "TechCrunch",
   "group": "海外",
@@ -38,6 +59,26 @@
    "社会・規制"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "米Google、生成AI「ジェミニ」のコード流出 サイバー攻撃で - 日本経済新聞",
+  "published": "2026-12-29T16:55:56+00:00",
+  "added": "2026-12-29T22:09:57.857297+00:00",
+  "title": "GoogleのGeminiのコードが流出",
+  "points": [
+   "サイバー攻撃でGeminiのコードが外部に流出",
+   "従業員の認証情報に関わる脆弱性を悪用された",
+   "試験用クラウドに侵入され、FBIの捜査も報道"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 5,
   "model": "Claude Sonnet 5.6"
  },
  {
