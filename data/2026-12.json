@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://gigazine.net/news/20261229-codex-iphone-app/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
+  "published": "2026-12-29T05:48:00+00:00",
+  "added": "2026-12-29T06:10:01.158636+00:00",
+  "title": "CodexでMacなしのiPhoneアプリ開発が可能に",
+  "points": [
+   "Codex CloudでiOSアプリの作成とプレビューに対応",
+   "作りたい内容を説明し、画面で試しながら修正できる",
+   "MacやXcodeを自分で用意する必要はない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://sizu.me/chihiroxx/posts/798dnhadk4fb",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "転職をしました｜chihiroxx",
+  "published": "2026-12-29T04:19:00+00:00",
+  "added": "2026-12-29T06:10:01.158636+00:00",
+  "title": "転職をしました",
+  "points": [
+   "長野への転居に伴う転職活動を振り返った体験談",
+   "正社員は22社の選考で内定がなく、業務委託で参画",
+   "多くの企業でAIを活用した開発の力が求められた"
+  ],
+  "is_ai": false,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
   "source": "ITmedia AI+",
   "group": "国内",
@@ -159,6 +199,26 @@
    "記事"
   ],
   "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2168456.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "【西川和久の不定期コラム】 コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年",
+  "published": "2026-12-28T21:07:58+00:00",
+  "added": "2026-12-29T06:10:01.158636+00:00",
+  "title": "コードも日常作業もAIに任せた2026年",
+  "points": [
+   "AIの用途がエージェントに広がった1年を振り返る",
+   "ローカルLLMでは30B前後の高性能化が目立った",
+   "メモリ高騰などでPCの値上がりが深刻な問題に"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
