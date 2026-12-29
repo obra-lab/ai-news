@@ -20,6 +20,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "PlayStation has been training AI on your personal data for months",
+  "published": "2026-12-29T13:57:14+00:00",
+  "added": "2026-12-29T15:09:55.416568+00:00",
+  "title": "SonyがPSの個人データでAI学習",
+  "points": [
+   "SonyがPSの個人情報をAI学習に使える規約に変更",
+   "変更は9月29日に発効し、利用者への通知は12月",
+   "利用者が学習を拒む明確な方法は示されていない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
   "source": "The Verge",
   "group": "海外",
@@ -120,6 +140,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://www.nikkei.com/article/DGXZQOUC2443J0U6A221C2000000/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "主要企業3割がAIで｢社員減らす」、経営改革へ活用広がる 日経調査 - 日本経済新聞",
+  "published": "2026-12-29T09:20:39+00:00",
+  "added": "2026-12-29T15:09:55.416568+00:00",
+  "title": "主要企業3割がAIで「社員減」",
+  "points": [
+   "国内主要企業の社長の3割がAIで社員削減の方向",
+   "日経が12月に社長ら135人から回答を得た調査",
+   "AIで収益に貢献した社員を賃金で報いる企業が多い"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス",
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -138,6 +179,27 @@
    "ツール"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://gihyo.jp/article/2026/12/daily-linux-261229",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "2026年のLinuxを振り返る | gihyo.jp",
+  "published": "2026-12-29T07:36:18+00:00",
+  "added": "2026-12-29T15:09:55.416568+00:00",
+  "title": "2026年のLinuxを振り返る",
+  "points": [
+   "2026年のLinux開発はAIが広く浸透した1年",
+   "AIのパッチ急増でメンテナーの負担が深刻化",
+   "AIが発見した脆弱性「Copy Fail」も話題に"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -279,6 +341,26 @@
    "記事"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.techno-edge.net/article/2026/12/29/6196.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "MacもXcodeも不要、スマホでiPhoneアプリを試作・テスト ChatGPT Codex CloudがiOSプレビュー対応 | テクノエッジ TechnoEdge",
+  "published": "2026-12-29T03:04:51+00:00",
+  "added": "2026-12-29T15:09:55.416568+00:00",
+  "title": "Codex CloudがiOSプレビュー対応",
+  "points": [
+   "Codex CloudでiOSアプリを操作して試せるように",
+   "WebAssemblyに変換しMacもXcodeも使わず動く",
+   "App Store公開には従来どおりMacとXcodeが必要"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール"
+  ],
+  "score": 4,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -1545,6 +1627,27 @@
   "tags": [
    "記事",
    "製品・機能"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開",
+  "published": "2026-12-28T01:06:30+00:00",
+  "added": "2026-12-29T15:09:55.416568+00:00",
+  "title": "AI生成コードを証明する「PDD Kit」",
+  "points": [
+   "GitHub NextがPDD KitをMITライセンスで公開",
+   "承認した仕様をコードが満たすか数学的に証明",
+   "証明が及ばない部分はテストで補い区別して示す"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール",
+   "開発"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
