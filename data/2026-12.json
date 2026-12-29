@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://www.nikkei.com/article/DGXZQOUE2540X0V21C26A1000000/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "北朝鮮IT技術者、AIで身分偽り帯広企業に潜入 核開発の外貨稼ぎか - 日本経済新聞",
+  "published": "2026-12-29T17:55:05+00:00",
+  "added": "2026-12-29T20:10:01.932095+00:00",
+  "title": "北朝鮮IT技術者、AIで身分偽り帯広企業に潜入",
+  "points": [
+   "北朝鮮工作員とみられる人物が帯広の企業に潜入",
+   "身分偽装やプログラム作成にAIを使っていた",
+   "リモート拠点を設けて開発を担い、外貨を稼いだ"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4",
   "source": "はてブ IT",
   "group": "国内",
