@@ -1,5 +1,107 @@
 [
  {
+  "url": "https://gigazine.net/news/20261230-ai-predict-risk-of-death/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果",
+  "published": "2026-12-29T23:00:00+00:00",
+  "added": "2026-12-29T23:09:57.168077+00:00",
+  "title": "顔写真からAIが患者の死亡リスクを予測",
+  "points": [
+   "顔写真1枚で死亡リスクを測るAIを研究者が開発",
+   "救急経由の入院患者の写真2万7660枚を使用",
+   "現場の早期警告スコアより予測精度が34%高い"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+  "published": "2026-12-29T22:44:41+00:00",
+  "added": "2026-12-29T23:09:57.168077+00:00",
+  "title": "MetaのAI責任者、人間を「愚か」と発言",
+  "points": [
+   "非公開の場で人間を「愚か」と呼ぶ録音が判明",
+   "AIが人の仕事を代替するとの見通しも語った",
+   "本人は文脈を無視した引用と反論し、言葉遣いは謝罪"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス",
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+  "published": "2026-12-29T22:29:31+00:00",
+  "added": "2026-12-29T23:09:57.168077+00:00",
+  "title": "Googleに攻撃、Gemini 4のコードが流出",
+  "points": [
+   "Gemini 4の2モデルのコードが攻撃で流出",
+   "従業員の認証情報関連の脆弱性を悪用された",
+   "顧客や学習データへの不正アクセス痕跡はない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 5,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "危うい生成AIの「使い放題」 DMMが115モデルのコストと情報を一元管理",
+  "published": "2026-12-29T22:00:00+00:00",
+  "added": "2026-12-29T23:09:57.168077+00:00",
+  "title": "DMM、115モデルの費用と情報を一元管理",
+  "points": [
+   "DMMがAI共通基盤に利用制限の機能を追加",
+   "部署ごとに予算上限や使えるモデルを設定できる",
+   "カード番号やAPIキーを検知して送信を遮断"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "AIに任せた業務を誰が監視する？ 企業セキュリティの新たな問題",
+  "published": "2026-12-29T22:00:00+00:00",
+  "added": "2026-12-29T23:09:57.168077+00:00",
+  "title": "AIに任せた業務の監視が企業の新課題に",
+  "points": [
+   "クラウドストライクが2027年の予測を公表",
+   "AIの行動や権限を後から検証する需要が高まる",
+   "監視業務の自律性はレベル2から4へ進む見通し"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261230-anthropic-crypto-dump/",
   "source": "GIGAZINE",
   "group": "国内",
