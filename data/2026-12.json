@@ -348,6 +348,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "脆弱性診断AIエージェント「aka」を内製して分かったこと - STORES Product Blog",
+  "published": "2026-12-28T10:29:56+00:00",
+  "added": "2026-12-29T01:10:02.819048+00:00",
+  "title": "脆弱性診断AI「aka」内製の知見",
+  "points": [
+   "STORESが脆弱性診断AIを内製し運用",
+   "使い捨て環境で攻撃検証し修正PRも作る",
+   "検出した問題104件の修正がマージ済み"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "開発"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261228-pope-leo-warns-ai-risks-christmas/",
   "source": "GIGAZINE",
   "group": "国内",
