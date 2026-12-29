@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表（ビジネス＋IT） - Yahoo!ニュース",
+  "published": "2026-12-29T16:45:14+00:00",
+  "added": "2026-12-29T19:10:03.868736+00:00",
+  "title": "Geminiの試験環境に侵入、コード複製される",
+  "points": [
+   "GoogleがGeminiのテスト環境への侵入を公表",
+   "Gemini 4の2モデルのコードの複製を取得された",
+   "モデル改ざんや顧客データへの不正アクセス兆候はない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 5,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
   "source": "TechCrunch",
   "group": "海外",
