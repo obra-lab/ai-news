@@ -41,6 +41,47 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+  "source": "Google AI",
+  "group": "公式",
+  "original_title": "60 of our biggest announcements in 2026",
+  "published": "2026-12-29T15:00:00+00:00",
+  "added": "2026-12-29T18:09:57.598871+00:00",
+  "title": "Googleの2026年の主な発表60件",
+  "points": [
+   "Googleが2026年の主な発表60件を月ごとに振り返った",
+   "9月にはGemini 4シリーズの第1弾Argonを発表した",
+   "12月はGemini TitaniumとHeliumを新たに投入した"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+  "source": "Google AI",
+  "group": "公式",
+  "original_title": "The latest AI news we announced in December 2026",
+  "published": "2026-12-29T15:00:00+00:00",
+  "added": "2026-12-29T18:09:57.598871+00:00",
+  "title": "Googleが12月のAI発表を総まとめ",
+  "points": [
+   "Googleが12月発表の新モデルや新機能をまとめて紹介",
+   "Gemini Heliumは出力トークン数を4割以上削減した",
+   "サイバー防御向けのTitaniumは承認済みの提携先に提供"
+  ],
+  "is_ai": true,
+  "tags": [
+   "最新LLM",
+   "製品・機能"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
   "source": "はてブ IT",
   "group": "国内",
@@ -303,6 +344,27 @@
    "開発"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に",
+  "published": "2026-12-29T06:20:10+00:00",
+  "added": "2026-12-29T18:09:57.598871+00:00",
+  "title": "RTX 3060で30Bモデルを高速化",
+  "points": [
+   "VRAM 12GBのGPUでMuse Glimmer 1.5を検証",
+   "約500字の返答にかかる時間が約21分半から79秒に短縮",
+   "ただし最速の2bit版は指示に従う問題4問をすべて落とした"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
