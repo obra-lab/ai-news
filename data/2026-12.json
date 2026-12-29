@@ -40,6 +40,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://edu.watch.impress.co.jp/docs/news/2168364.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "文部科学省、生成AIガイドライン（改定素案）を公表 事業者向けや教科ごとの留意点も明記",
+  "published": "2026-12-28T23:57:59+00:00",
+  "added": "2026-12-29T05:09:57.736074+00:00",
+  "title": "文科省、生成AI指針の改定素案を公表",
+  "points": [
+   "文科省が学校向け生成AI指針の改定素案を示した",
+   "事業者向けの項目を新設し、安全な設計を求める",
+   "対策が不十分な環境では成績などの入力を禁じる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
   "source": "ITmedia AI+",
   "group": "国内",
