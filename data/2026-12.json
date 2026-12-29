@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+  "published": "2026-12-29T02:54:02+00:00",
+  "added": "2026-12-29T03:09:58.606205+00:00",
+  "title": "Claudeアプリの端末情報収集コードを削除",
+  "points": [
+   "Anthropicが端末情報を集めるコードを削除",
+   "事前説明なしに個人向けの1割未満で試験",
+   "不正利用対策が目的で、会話内容は未収集"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
   "source": "ITmedia AI+",
   "group": "国内",
@@ -119,6 +139,26 @@
    "ビジネス"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://blog.takuros.net/entry/2026/12/06/184945",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AIエージェントと人類の境界と、私の本。AWSのre:Invent 2026のキーノートを聞いた感想 - プログラマでありたい",
+  "published": "2026-12-28T17:33:28+00:00",
+  "added": "2026-12-29T03:09:58.606205+00:00",
+  "title": "re:Inventで見たAIエージェントの境界",
+  "points": [
+   "AIエージェントの本番運用と信頼が焦点に",
+   "IAMの新機能でどのエージェントかを追跡",
+   "エージェントを信用せず外側の境界で制限する"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
