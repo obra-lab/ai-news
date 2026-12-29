@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://nyaruru.hatenablog.com/entry/2026/12/28/181923",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "自分専用 IME は良いぞという話 - NyaRuRuが地球にいたころ",
+  "published": "2026-12-29T06:40:17+00:00",
+  "added": "2026-12-29T08:10:01.630737+00:00",
+  "title": "自分専用IMEをLLMで作る利点",
+  "points": [
+   "Mozcの開発に関わる人が個人用IMEを考察",
+   "今のコーディングAIは変換の改善まで担える",
+   "万人向けIMEは機能追加と保守の負担が重い"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261229-codex-iphone-app/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -60,6 +81,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news018.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "92万円超で「Mac Studio」を2台購入、8カ月後に1台を売却 それでもローカルLLM用に“残してよかった”理由",
+  "published": "2026-12-29T03:17:16+00:00",
+  "added": "2026-12-29T08:10:01.630737+00:00",
+  "title": "Mac Studio2台をローカルLLMに",
+  "points": [
+   "2月に92万円超で2台購入し10月に1台を売却",
+   "残した1台は今も自宅で24時間働き続けている",
+   "2台を直結し生成速度は毎秒80.8トークンに"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
   "source": "ITmedia AI+",
   "group": "国内",
@@ -97,6 +138,46 @@
    "セキュリティ"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Removing a fraud prevention test from Claude | Claude Help Center",
+  "published": "2026-12-29T01:46:16+00:00",
+  "added": "2026-12-29T08:10:01.630737+00:00",
+  "title": "Claude、不正対策の試験機能を撤回",
+  "points": [
+   "Claude Desktopの不正対策テストを全員停止",
+   "対象は個人向けプラン利用者の10%未満だった",
+   "収集した端末識別情報などのデータは削除する"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOFL2401HTU6A221C2000000/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
+  "published": "2026-12-29T01:35:06+00:00",
+  "added": "2026-12-29T08:10:01.630737+00:00",
+  "title": "小幡氏「AIバブル崩壊で5万円割れ」",
+  "points": [
+   "慶応大の小幡績教授が27年の株式相場を予測",
+   "AIの普及は続くが過去最大のバブルは崩壊と指摘",
+   "日経平均は26年6月に7万2366円の最高値を記録"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -202,6 +283,46 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AI駆動開発を行うためのタスク管理方針",
+  "published": "2026-12-28T22:06:59+00:00",
+  "added": "2026-12-29T08:10:01.630737+00:00",
+  "title": "AI駆動開発のタスク管理方針",
+  "points": [
+   "複数のAIに並行作業させるための方針を提案",
+   "issueに触る範囲と依存を書き4状態で管理する",
+   "人の事前確認は元に戻せない変更だけに絞る"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUD171UN0X11C26A2000000/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AIが壊す学歴社会 「スキルファースト」への脱皮、世界に続け - 日本経済新聞",
+  "published": "2026-12-28T22:00:17+00:00",
+  "added": "2026-12-29T08:10:01.630737+00:00",
+  "title": "AIが壊す学歴社会と能力重視",
+  "points": [
+   "AI時代の人材と教育の変化の兆しを日経が解説",
+   "ChatGPTが東大と京大の入試で首席合格の成績",
+   "企業には大卒かどうかを問わない採用の動きも"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
   "source": "ITmedia AI+",
   "group": "国内",
@@ -219,6 +340,27 @@
    "記事"
   ],
   "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した - Qiita",
+  "published": "2026-12-28T21:17:24+00:00",
+  "added": "2026-12-29T08:10:01.630737+00:00",
+  "title": "町を走るゲームをClaude Codeで改造",
+  "points": [
+   "大阪舞台のゲームを日本各地を走れるよう改造",
+   "地図はOpenStreetMapや地理院タイルから生成",
+   "トンネルと電車の駅への対応はまだできていない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ゲーム",
+   "開発"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
