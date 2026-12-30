@@ -1,5 +1,46 @@
 [
  {
+  "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+  "source": "Simon Willison",
+  "group": "海外",
+  "original_title": "Jarvis",
+  "published": "2026-12-30T01:28:11+00:00",
+  "added": "2026-12-30T02:09:51.967531+00:00",
+  "title": "声で3Dモデルを作り印刷するJarvis体験",
+  "points": [
+   "OpenAIのSkydiveでMacのアプリを音声操作",
+   "口頭で説明した立体をBambu Studioで造形",
+   "そのままプリンターへ送る体験に驚いた"
+  ],
+  "is_ai": true,
+  "tags": [
+   "小ネタ",
+   "ツール"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://togetter.com/li/2791883",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "印刷業界で「入稿データはAIで作ってますけど大丈夫ですか？」という質問に、「AIってイラレのことですよね？」とAdobe IllustratorかAIなのかを確認するのが面倒くさい",
+  "published": "2026-12-30T01:21:16+00:00",
+  "added": "2026-12-30T02:09:51.967531+00:00",
+  "title": "印刷の「AI」はイラレか生成AIかで混乱",
+  "points": [
+   "入稿の「AI」がどちらを指すか確認が必要に",
+   "印刷業界では長年イラレをエーアイと呼ぶ",
+   "「.ai」と書けば誤解が減るとの意見も出た"
+  ],
+  "is_ai": true,
+  "tags": [
+   "小ネタ"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -283,6 +324,27 @@
   "tags": [
    "セキュリティ",
    "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2168735.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "【特集】 iPhoneのAIはなぜ微妙なままなのか。Muse人気が突いたスマホ標準AIの弱点",
+  "published": "2026-12-29T21:53:36+00:00",
+  "added": "2026-12-30T02:09:51.967531+00:00",
+  "title": "iPhoneのAIはなぜ微妙なままなのか",
+  "points": [
+   "スマホ標準AIより外部のMuseが人気を集める",
+   "標準AIは端末内処理を重視し足かせになった",
+   "クラウド上の個人データでMuseが便利に動く"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "製品・機能"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
