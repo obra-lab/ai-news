@@ -40,6 +40,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる（CNN.co.jp） - Yahoo!ニュース",
+  "published": "2026-12-30T14:08:28+00:00",
+  "added": "2026-12-30T17:10:05.232155+00:00",
+  "title": "メタのAI責任者、侮蔑的発言を謝罪",
+  "points": [
+   "メタのワン氏がAIと人間を比べた発言を謝罪",
+   "非公開の場で人間を「愚か」などと呼んだと報道",
+   "本人はNYTが文脈から切り離して報じたと主張"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261230-open-notebook/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -95,6 +115,26 @@
   "is_ai": true,
   "tags": [
    "セキュリティ"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
+  "published": "2026-12-30T12:35:21+00:00",
+  "added": "2026-12-30T17:10:05.232155+00:00",
+  "title": "AIにE2Eを任せると不具合を見逃すのか",
+  "points": [
+   "バグ入りテストが誤って成功した例はゼロ",
+   "操作の再生では12件中6件が金額照合前に停止",
+   "毎回AIが操作すると20件同時で平均90秒"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
