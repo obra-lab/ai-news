@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+  "source": "TechCrunch",
+  "group": "海外",
+  "original_title": "How to get the AI pop-ups in your Google Docs to go away",
+  "published": "2026-12-30T15:27:00+00:00",
+  "added": "2026-12-30T16:10:05.712532+00:00",
+  "title": "GoogleドキュメントのAI表示を消す方法",
+  "points": [
+   "GoogleドキュメントのAI表示を消す手順を紹介",
+   "下部の入力欄はGeminiメニューで非表示にできる",
+   "Gmailの設定からスマート機能をまとめて切れる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
   "source": "The Verge",
   "group": "海外",
@@ -241,6 +261,15 @@
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://github.com/Cloto-dev/CPersona",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQLite file you own. MIT licensed.",
+  "published": "2026-12-30T03:31:48+00:00",
+  "excerpt": "GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQLite file you own. MIT licensed. Long-term memory for AI agents, in one SQLite file you own. CPersona",
+  "added": "2026-12-30T16:10:05.712532+00:00"
  },
  {
   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
