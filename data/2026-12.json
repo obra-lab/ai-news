@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+  "published": "2026-12-30T04:01:48+00:00",
+  "added": "2026-12-30T05:09:52.739264+00:00",
+  "title": "ファンがAIで作る“アニメの続き”に波紋",
+  "points": [
+   "ファンがAIで原作の続きを映像化し波紋",
+   "德野雄士監督はAIでの先行アニメ化に反対",
+   "漫画家の水無月すう氏は個人として感謝"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
   "source": "Simon Willison",
   "group": "海外",
