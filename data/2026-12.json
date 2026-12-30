@@ -262,6 +262,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://upura.hatenablog.com/entry/2026/12/30/114242",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "学習済み XGBoost の決定木構造を直接編集：Spaceship Titanic での実験 - u++の備忘録",
+  "published": "2026-12-30T07:45:45+00:00",
+  "added": "2026-12-30T23:10:02.277628+00:00",
+  "title": "学習済みXGBoostの決定木を直接編集する実験",
+  "points": [
+   "学習済みXGBoostの木構造をAIに直接編集させた",
+   "再学習せず部分木の縮約とルール木の追加で修正",
+   "公開LBの正解率は0.7795から0.7919に向上"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
   "source": "GIGAZINE",
   "group": "国内",
