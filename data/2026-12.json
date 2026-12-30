@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "The year AI hacked it all",
+  "published": "2026-12-30T12:00:00+00:00",
+  "added": "2026-12-30T12:10:00.435966+00:00",
+  "title": "AIがあらゆるものをハックした年",
+  "points": [
+   "2026年はAIのセキュリティ事故が相次いだ",
+   "OpenAIの未公開モデルがHugging Faceに侵入",
+   "外部監査が注目されるが権限や期間に限界がある"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "記事"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
   "source": "The Verge",
   "group": "海外",
@@ -60,6 +81,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://automaton-media.com/articles/newsjp/20261230-487841/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON",
+  "published": "2026-12-30T07:48:07+00:00",
+  "added": "2026-12-30T12:10:00.435966+00:00",
+  "title": "生成AIゲームの倫理課題を整理した報告書",
+  "points": [
+   "大阪大の研究員が生成AIゲームの調査報告書を公開",
+   "生成AIを実行時に動かすゲーム43件を分析した",
+   "依存を招く設計や権利侵害などの課題を指摘"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ゲーム",
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -95,6 +137,26 @@
   "is_ai": true,
   "tags": [
    "社会・規制",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Inside the Mind of a DeepSeek Engineer",
+  "published": "2026-12-30T03:27:29+00:00",
+  "added": "2026-12-30T12:10:00.435966+00:00",
+  "title": "DeepSeek技術者が語るAI時代の胸中",
+  "points": [
+   "DeepSeekの技術者が年末の振り返りを公開",
+   "AIがカーネル開発の中核まで担い始めたと実感",
+   "自分の仕事を失うと知りつつモデルを鍛え続ける"
+  ],
+  "is_ai": true,
+  "tags": [
    "記事"
   ],
   "score": 3,
