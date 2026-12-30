@@ -21,6 +21,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://news.yahoo.co.jp/articles/10edcfc0fbf06b4d3b39c8b3ac5432e6f1e3a2e8",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で（ロイター） - Yahoo!ニュース",
+  "published": "2026-12-30T02:37:32+00:00",
+  "added": "2026-12-30T07:09:59.497433+00:00",
+  "title": "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で",
+  "points": [
+   "GoogleがGemini 4のコード盗難を公表",
+   "認証情報絡みの脆弱性でテスト環境に侵入",
+   "モデル改ざんや顧客データ侵害の兆候はない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 5,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
   "source": "Simon Willison",
   "group": "海外",
