@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+  "source": "Qwen",
+  "group": "公式",
+  "original_title": "Qwen-Image-3.5: From Generation to the 100th Edit",
+  "published": "2026-12-30T08:00:00+00:00",
+  "added": "2026-12-30T08:09:55.759052+00:00",
+  "title": "画像生成モデルQwen-Image-3.5発表",
+  "points": [
+   "Alibabaが画像の生成・編集モデルを公開",
+   "100回超の編集でも指定外の部分を保てる",
+   "参照画像は10枚まで、透過画像も直接生成"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+  "published": "2026-12-30T07:35:00+00:00",
+  "added": "2026-12-30T08:09:55.759052+00:00",
+  "title": "Google不正侵入でGemini 4のコード流出",
+  "points": [
+   "HydrogenとCarbonのコードが複製された",
+   "従業員の認証情報に関する脆弱性を突かれた",
+   "顧客や訓練データへのアクセス証拠はない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 5,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
   "source": "はてブ IT",
   "group": "国内",
@@ -140,6 +180,46 @@
    "セキュリティ"
   ],
   "score": 5,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45409",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+  "published": "2026-12-30T00:00:00+00:00",
+  "added": "2026-12-30T08:09:55.759052+00:00",
+  "title": "指示で操れるリアルタイム動画生成YiMu",
+  "points": [
+   "音声と映像を同時生成するアバターモデル",
+   "生成中に話し方や動き、場面を文章で指示",
+   "768p・24fpsで配信し初回出力は900ms"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.44245",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "When Agents Can Rewrite Model Weights",
+  "published": "2026-12-30T00:00:00+00:00",
+  "added": "2026-12-30T08:09:55.759052+00:00",
+  "title": "エージェントがモデルの重みを書き換える",
+  "points": [
+   "勾配を使わない重み編集の効果と限界を検証",
+   "既存の挙動は制御できるが新しい推論力は乏しい",
+   "編集役を新しいGPTにするほど成績が向上"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -408,6 +488,26 @@
    "製品・機能"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168661.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "【AIこんな感じで使ってます】 「AI怖い(まんじゅう怖いじゃないよ)」50代ライターの超・消極的AI生活。ただし文字起こしだけは認める！",
+  "published": "2026-12-29T21:16:41+00:00",
+  "added": "2026-12-30T08:09:55.759052+00:00",
+  "title": "AIに消極的な50代ライターの活用術",
+  "points": [
+   "AIは調べもの中心で原稿は書かせない",
+   "文字起こしは頼り、専用レコーダーを4台所有",
+   "無料枠を組み合わせれば月の出費はゼロ"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
