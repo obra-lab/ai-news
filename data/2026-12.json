@@ -142,6 +142,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://www.nikkei.com/article/DGXZQOGN3000H0Q6A231C2000000/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "アンソロピック、隠しコードで端末情報収集 スパイウエアと批判も - 日本経済新聞",
+  "published": "2026-12-30T00:20:19+00:00",
+  "added": "2026-12-30T10:09:54.485753+00:00",
+  "title": "アンソロピック、隠しコードで端末情報収集",
+  "points": [
+   "利用者に明示せず端末情報を集める試験を終了した",
+   "不正検知が目的で、15〜27日に個人利用者が対象",
+   "ネット上では「スパイウエア」同然と批判が出た"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
   "source": "TechCrunch",
   "group": "海外",
@@ -775,6 +796,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://anond.hatelabo.jp/20261229224136",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "表のブクマを真似してmuseにIMEを作らせたら一日でメインIMEになった",
+  "published": "2026-12-29T13:46:13+00:00",
+  "added": "2026-12-30T10:09:54.485753+00:00",
+  "title": "museにIMEを作らせたら一日でメインに",
+  "points": [
+   "museに指示してAndroid版の日本語IMEを自作した",
+   "不具合や要望を伝えると直り、夕方には常用できた",
+   "Mozcの辞書を取り込み約460語から20万語に増えた"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
   "source": "The Verge",
   "group": "海外",
@@ -914,6 +956,27 @@
    "社会・規制"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除",
+  "published": "2026-12-29T09:50:43+00:00",
+  "added": "2026-12-30T10:09:54.485753+00:00",
+  "title": "Claudeアプリが無断で情報収集、削除へ",
+  "points": [
+   "Claude Desktopが同意なく端末情報を取得していた",
+   "アカウント不正利用対策の試験で、対象は1割未満",
+   "試験は終了し、収集データとコードは削除される"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "社会・規制"
+  ],
+  "score": 4,
   "model": "Claude Sonnet 5.6"
  },
  {
