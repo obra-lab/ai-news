@@ -496,6 +496,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://microsoft.ai/news/mai-2026-year-in-review/",
+  "source": "Microsoft AI",
+  "group": "公式",
+  "original_title": "Frontier intelligence, without the frontier price tag",
+  "published": "2026-12-30T00:00:00+00:00",
+  "added": "2026-12-30T20:10:02.627646+00:00",
+  "title": "MicrosoftのMAI、2026年を総括",
+  "points": [
+   "MicrosoftがMAIの2026年の歩みを総括した",
+   "コードモデルは約4割の価格でGPT-6.1 Solの98%の性能",
+   "1時間の音声を6秒未満、10セントで文字起こし"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://arxiv.org/abs/2612.45409",
   "source": "arXiv 話題の論文",
   "group": "海外",
