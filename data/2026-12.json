@@ -1,5 +1,130 @@
 [
  {
+  "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "source": "TechCrunch",
+  "group": "海外",
+  "original_title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "published": "2026-12-30T00:02:26+00:00",
+  "added": "2026-12-30T00:10:01.512942+00:00",
+  "title": "Meta AI責任者の非公開発言が波紋",
+  "points": [
+   "Wang氏の内輪の発言をNYTが報道",
+   "AIは起業で人を上回ると発言していた",
+   "本人は謝罪しつつ文脈の切り取りと反論"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制",
+   "ビジネス"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "source": "TechCrunch",
+  "group": "海外",
+  "original_title": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "published": "2026-12-29T23:23:56+00:00",
+  "added": "2026-12-30T00:10:01.512942+00:00",
+  "title": "TechCrunch記者が選ぶ今年の特ダネ",
+  "points": [
+   "TechCrunchが今年の独自報道を振り返り",
+   "防衛企業元幹部の攻撃ツール流出を収録",
+   "OpenAIを訴えたストーカー被害も掲載"
+  ],
+  "is_ai": false,
+  "tags": [
+   "記事"
+  ],
+  "score": 1,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
+  "published": "2026-12-29T23:00:00+00:00",
+  "added": "2026-12-30T00:10:01.512942+00:00",
+  "title": "2026年の大企業AI活用記事トップ10",
+  "points": [
+   "ITmediaが大企業のAI活用記事を順位化",
+   "首位は住友商事のM365 Copilot導入",
+   "成否は業務知識の整理とデータ整備次第"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "ビジネス"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+  "published": "2026-12-29T23:00:00+00:00",
+  "added": "2026-12-30T00:10:01.512942+00:00",
+  "title": "AI特需に沸く半導体企業の裏側",
+  "points": [
+   "半導体関連企業の人気記事をまとめて紹介",
+   "AI需要の一方で供給不安も広がる",
+   "TOTOは半導体材料で営業益の7割を稼ぐ"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス",
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体",
+  "published": "2026-12-29T23:00:00+00:00",
+  "added": "2026-12-30T00:10:01.512942+00:00",
+  "title": "富士通が描くフィジカルAIの正体",
+  "points": [
+   "富士通の空間理解AIを扱う記事を再掲",
+   "NVIDIA技術でAIとロボットを連携",
+   "人の行動を含む空間全体の理解が課題"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "ビジネス"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
+  "published": "2026-12-29T23:00:00+00:00",
+  "added": "2026-12-30T00:10:01.512942+00:00",
+  "title": "米投資家が占う2027年の技術トレンド",
+  "points": [
+   "米VCのCEOが2027年の注目技術を解説",
+   "特定業務のAIエージェント実運用が拡大",
+   "米大手5社の設備投資は8000億ドル超"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261230-ai-predict-risk-of-death/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -427,6 +552,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+  "published": "2026-12-29T11:59:23+00:00",
+  "added": "2026-12-30T00:10:01.512942+00:00",
+  "title": "AI前提の開発を生き抜いた工夫",
+  "points": [
+   "AI開発の負担を減らす工夫を筆者が紹介",
+   "役割を5つのSkillに分けセッションを短命化",
+   "AI同士の相互レビューで人の負担を軽減"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
   "source": "The Verge",
   "group": "海外",
@@ -607,6 +753,27 @@
   "is_ai": true,
   "tags": [
    "開発"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://product.st.inc/entry/2026/12/29/124004",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AI Coding agent は Ruby 処理系を作れるのか？（2026） - STORES Product Blog",
+  "published": "2026-12-29T04:46:12+00:00",
+  "added": "2026-12-30T00:10:01.512942+00:00",
+  "title": "AIエージェントはRubyを作れるか",
+  "points": [
+   "AIを使い8種類のRuby処理系を開発",
+   "korubyはrubyspecの99.81%を充足",
+   "一部の計測でYJITを上回るがRailsは苦戦"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
