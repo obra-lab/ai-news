@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+  "published": "2026-12-30T11:00:48+00:00",
+  "added": "2026-12-30T11:10:00.986715+00:00",
+  "title": "Google、Camera Coachを終了へ",
+  "points": [
+   "PixelのAI撮影支援機能を2027年1月末に削除",
+   "対象はPixel 10と11で、利用者の操作は不要",
+   "Googleは理由を利用が限定的だったためと説明"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AIはPCで“やりたいこと”をどう変えたのか？ AIエージェントが広がった2026年を振り返る",
+  "published": "2026-12-30T08:22:47+00:00",
+  "added": "2026-12-30T11:10:00.986715+00:00",
+  "title": "AIはPCでやりたいことをどう変えた？",
+  "points": [
+   "AIエージェントが広がった2026年を振り返る",
+   "AIがメモリやGPUの価格高騰を引き起こした",
+   "国内PC出荷は4〜9月に前年比33.5%減"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://qwen.ai/blog?id=qwen-image-3.5",
   "source": "Qwen",
   "group": "公式",
@@ -78,6 +118,27 @@
    "セキュリティ"
   ],
   "score": 5,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか",
+  "published": "2026-12-30T01:39:48+00:00",
+  "added": "2026-12-30T11:10:00.986715+00:00",
+  "title": "AIのリアルタイム翻訳に残る課題",
+  "points": [
+   "AI翻訳が進んでも即時の通訳はまだ不完全",
+   "DeepLは9月に音声から音声への翻訳を開始",
+   "翻訳を文字で表示するAIグラスも使える"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "製品・機能"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
