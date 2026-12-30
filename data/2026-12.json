@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "published": "2026-12-30T14:28:47+00:00",
+  "added": "2026-12-30T15:09:52.679957+00:00",
+  "title": "Geminiのコード流出、FBIが捜査と報道",
+  "points": [
+   "Gemini 4のコード流出をFBIが捜査との報道",
+   "12月24〜25日に試験用クラウドへ侵入された",
+   "盗まれた範囲や重みの有無は分かっていない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261230-open-notebook/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -179,6 +199,26 @@
    "セキュリティ"
   ],
   "score": 5,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.watch.impress.co.jp/docs/news/2168741.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など",
+  "published": "2026-12-30T06:09:35+00:00",
+  "added": "2026-12-30T15:09:52.679957+00:00",
+  "title": "Google、不正アクセスでGeminiのコード流出",
+  "points": [
+   "Gemini 4の2モデルのコードがコピーされた",
+   "従業員の認証情報に関わる脆弱性を悪用された",
+   "顧客や学習データへの侵入の形跡はないと説明"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
   "model": "Claude Sonnet 5.6"
  },
  {
