@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+  "published": "2026-12-30T13:00:00+00:00",
+  "added": "2026-12-30T13:09:55.584642+00:00",
+  "title": "Nvidia頼みの新興クラウドに暗雲",
+  "points": [
+   "Nvidiaが支えた新興クラウドに経営不安",
+   "CoreWeaveの負債は1年で3倍超に増加",
+   "融資難でNscaleはDC建設を一時停止"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+  "source": "Simon Willison",
+  "group": "海外",
+  "original_title": "Quoting Helen Toner",
+  "published": "2026-12-30T12:44:22+00:00",
+  "added": "2026-12-30T13:09:55.584642+00:00",
+  "title": "Googleは重み流出の有無を明言すべき",
+  "points": [
+   "Helen Toner氏がGoogleに明確な説明を要求",
+   "今の発表では重みが盗まれた可能性が残る",
+   "事実なら大手AI企業で初の重み流出となる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
   "source": "The Verge",
   "group": "海外",
