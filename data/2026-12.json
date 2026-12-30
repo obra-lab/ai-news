@@ -308,8 +308,19 @@
   "group": "国内",
   "original_title": "GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQLite file you own. MIT licensed.",
   "published": "2026-12-30T03:31:48+00:00",
-  "excerpt": "GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQLite file you own. MIT licensed. Long-term memory for AI agents, in one SQLite file you own. CPersona",
-  "added": "2026-12-30T16:10:05.712532+00:00"
+  "added": "2026-12-30T16:10:05.712532+00:00",
+  "title": "AI向けローカル記憶CPersona",
+  "points": [
+   "AIエージェントに長期記憶を持たせるMCPサーバー",
+   "記憶は手元のSQLiteファイル1つに保存する",
+   "保存も検索も生成モデルを呼ばずに処理する"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
  },
  {
   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
