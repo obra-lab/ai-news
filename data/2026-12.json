@@ -1123,6 +1123,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.45408",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "published": "2026-12-29T00:00:00+00:00",
+  "added": "2026-12-30T06:09:53.203582+00:00",
+  "title": "対話型世界モデルGWM-Elysium-v1",
+  "points": [
+   "計画と映像音声の生成を統合した世界モデル",
+   "場面の切れ目の破綻率を17.5%から0.6%に低減",
+   "5指標すべてで土台の双方向モデルを上回る"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://arxiv.org/abs/2612.44721",
   "source": "arXiv 話題の論文",
   "group": "海外",
