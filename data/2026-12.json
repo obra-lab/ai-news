@@ -102,6 +102,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://japan.cnet.com/article/35257137/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出",
+  "published": "2026-12-29T23:47:33+00:00",
+  "added": "2026-12-30T03:09:49.602663+00:00",
+  "title": "Gemini 4の2モデルのコードが流出",
+  "points": [
+   "GoogleがGemini 4のコード盗難を公表",
+   "従業員の認証情報に関わる脆弱性を悪用",
+   "顧客や学習データに不正アクセスの形跡なし"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 5,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
   "source": "TechCrunch",
   "group": "海外",
