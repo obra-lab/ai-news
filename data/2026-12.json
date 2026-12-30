@@ -367,6 +367,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://note.com/kudasai/n/n106c7c829ed3",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "アドベントカレンダー全部読んでいくら稼げるかやってみた｜rinrin",
+  "published": "2026-12-29T22:53:44+00:00",
+  "added": "2026-12-30T09:09:53.378254+00:00",
+  "title": "アドカレ全57本を読んで稼げるか検証",
+  "points": [
+   "AI投資の記事57本を読みbotを作る企画を実施",
+   "約50時間の作業で利益は12,201ドル",
+   "複数のClaudeを役割分担させて調査や運用を実施"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
   "source": "The Verge",
   "group": "海外",
@@ -915,6 +935,26 @@
    "社会・規制"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOGN251BZ0V21C26A2000000/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AWS幹部「光技術で日本企業と連携拡大」 NTTとも協力 - 日本経済新聞",
+  "published": "2026-12-29T09:16:21+00:00",
+  "added": "2026-12-30T09:09:53.378254+00:00",
+  "title": "AWS幹部「光技術で日本企業と連携拡大」",
+  "points": [
+   "AWSが光通信で日本企業との協業を拡大",
+   "AI向けデータセンターなどで使う技術や部品が対象",
+   "IOWNを開発するNTTとも水面下で協力"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
