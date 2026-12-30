@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://gigazine.net/news/20261230-open-notebook/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+  "published": "2026-12-30T14:00:00+00:00",
+  "added": "2026-12-30T14:09:58.620306+00:00",
+  "title": "NotebookLM風のOSS「Open Notebook」",
+  "points": [
+   "好きなAIで使えるNotebookLM代替を構築して検証",
+   "Ollamaなど24種のAIに対応し、ローカル運用も可能",
+   "資料の横断検索や最大4話者のポッドキャスト生成を搭載"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
   "source": "The Verge",
   "group": "海外",
@@ -956,6 +976,26 @@
    "社会・規制"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.nicovideo.jp/watch/sm47232010",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "[AI] インムザウルス発掘作戦 ～人類史上最大の掘り出し物～",
+  "published": "2026-12-29T13:52:09+00:00",
+  "added": "2026-12-30T14:09:58.620306+00:00",
+  "title": "[AI] インムザウルス発掘作戦",
+  "points": [
+   "AIを掲げた楽曲動画がニコニコ動画に公開された",
+   "投稿者にとって初のオリジナル曲となる",
+   "音楽生成AIのSUNOとYouTubeへのリンクも掲載"
+  ],
+  "is_ai": true,
+  "tags": [
+   "小ネタ"
+  ],
+  "score": 1,
   "model": "Claude Sonnet 5.6"
  },
  {
