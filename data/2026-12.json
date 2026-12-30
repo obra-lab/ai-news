@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
+  "published": "2026-12-30T01:00:00+00:00",
+  "added": "2026-12-30T01:09:52.585916+00:00",
+  "title": "公開AIの入手に本人登録を課す法案に反対",
+  "points": [
+   "米下院にTRACE法案が提出され反対の声",
+   "対象AIの入手に氏名や電話番号の登録を義務付ける",
+   "改良した派生モデルにも規制が及ぶと団体が懸念"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
   "source": "TechCrunch",
   "group": "海外",
@@ -18,6 +38,26 @@
    "ビジネス"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+  "published": "2026-12-30T00:00:20+00:00",
+  "added": "2026-12-30T01:09:52.585916+00:00",
+  "title": "Google「Gemini 4」のコードが流出",
+  "points": [
+   "Gemini 4の2モデルのコードが外部に流出",
+   "従業員の認証情報に絡む弱点を突きテスト環境に侵入",
+   "顧客や学習データへの不正アクセスは未確認"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 5,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -243,6 +283,27 @@
   "tags": [
    "セキュリティ",
    "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "2026年 AIハーネスの学びをまとめてみた",
+  "published": "2026-12-29T21:06:24+00:00",
+  "added": "2026-12-30T01:09:52.585916+00:00",
+  "title": "2026年 AIハーネスの学びをまとめてみた",
+  "points": [
+   "AIと開発して得たハーネス運用の知見を公開",
+   "守らせたい決まりはhooksで機械的に止める",
+   "ClaudeとCodexは使用量に応じて切り替える"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
