@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+  "published": "2026-12-30T23:00:00+00:00",
+  "added": "2026-12-31T00:10:05.228961+00:00",
+  "title": "生成AIのモデル・ハーネス・アプリの違い",
+  "points": [
+   "AIはモデル・ハーネス・アプリの3層で成る",
+   "ハーネスは頭脳に道具や記憶、権限を与える器",
+   "性能はモデル、安全管理はハーネスで考える"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+  "published": "2026-12-30T23:00:00+00:00",
+  "added": "2026-12-31T00:10:05.228961+00:00",
+  "title": "生成AIが人間のように文章を書ける背景",
+  "points": [
+   "生成AIが発展した背景を入門書の転載で解説",
+   "Transformerと大量データ、GPUが土台",
+   "規模を増やすほど伸びる経験則が投資を後押し"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://kindou.info/28030.html",
   "source": "はてブ IT",
   "group": "国内",
@@ -196,6 +236,26 @@
   "is_ai": true,
   "tags": [
    "製品・機能"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.cnn.co.jp/business/35257154.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる",
+  "published": "2026-12-30T09:00:34+00:00",
+  "added": "2026-12-31T00:10:05.228961+00:00",
+  "title": "MetaのAI責任者、人間への侮蔑発言を謝罪",
+  "points": [
+   "MetaのワンCAOが非公開の場での発言を謝罪",
+   "AIと比べて人間を侮辱する言葉を使ったと報道",
+   "本人はAIのリスクは軽減できると楽観を強調"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
@@ -893,6 +953,27 @@
    "製品・機能"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch） - Yahoo!ニュース",
+  "published": "2026-12-29T21:51:33+00:00",
+  "added": "2026-12-31T00:10:05.228961+00:00",
+  "title": "Claudeアプリが無断で端末情報を収集",
+  "points": [
+   "デスクトップ版が説明なく端末情報を集めていた",
+   "不正対策の試験で、対象は利用者の10%未満",
+   "Anthropicは試験を終了しデータを削除する方針"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "社会・規制"
+  ],
+  "score": 4,
   "model": "Claude Sonnet 5.6"
  },
  {
