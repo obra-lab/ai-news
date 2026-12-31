@@ -1,5 +1,67 @@
 [
  {
+  "url": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
+  "published": "2026-12-31T02:00:00+00:00",
+  "added": "2026-12-31T02:10:00.609565+00:00",
+  "title": "AlphaFold研究者が数学者に助言",
+  "points": [
+   "構造生物学者が数学者に「抗っても無駄」と助言",
+   "AlphaFoldの登場で研究テーマが大きく変化した",
+   "AIで手が出せなかった難問に挑めるようになった"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出 | NHKニュース",
+  "published": "2026-12-31T01:23:41+00:00",
+  "added": "2026-12-31T02:10:00.609565+00:00",
+  "title": "Geminiのコードが攻撃で流出",
+  "points": [
+   "Geminiのコードがサイバー攻撃で外部に流出",
+   "流出したのは生成AIのプログラムのコード",
+   "GoogleはAI防衛に幅広い連携が必要と訴える"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+  "published": "2026-12-31T01:00:00+00:00",
+  "added": "2026-12-31T02:10:00.609565+00:00",
+  "title": "Gensparkの音声入力端末を試す",
+  "points": [
+   "Gensparkの新端末VoicePadを先行して試用",
+   "5つのボタンにアプリ起動と音声入力を割り当て",
+   "PC向けマイクに特化し、配送は27年2月予定"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能",
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
   "source": "ITmedia AI+",
   "group": "国内",
@@ -61,6 +123,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日",
+  "published": "2026-12-30T22:26:22+00:00",
+  "added": "2026-12-31T02:10:00.609565+00:00",
+  "title": "AIエージェントを常駐させる毎日",
+  "points": [
+   "MuseとHermes Agentを日常に常駐させた体験談",
+   "移動を検知してエージェントがその場で反応する",
+   "クラウドAIなどの利用料は月約5800円が基本"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://kindou.info/28030.html",
   "source": "はてブ IT",
   "group": "国内",
@@ -96,6 +179,26 @@
   "is_ai": true,
   "tags": [
    "製品・機能"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://anond.hatelabo.jp/20261230233652",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "プログラマ廃業へのカウントダウン",
+  "published": "2026-12-30T15:04:17+00:00",
+  "added": "2026-12-31T02:10:00.609565+00:00",
+  "title": "プログラマ廃業へのカウントダウン",
+  "points": [
+   "コーディングはAIが完全に優位になったと主張",
+   "運用や企画の仕事も順にAIへ移ると予想する",
+   "2028年にはほぼ全エンジニアが無価値と悲観"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
   ],
   "score": 2,
   "model": "Claude Sonnet 5.6"
