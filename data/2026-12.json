@@ -1,5 +1,46 @@
 [
  {
+  "url": "https://note.com/suthio/n/n19184f0b19e5",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "2026年、AIとソフトウェア開発の現在地｜すてぃお",
+  "published": "2026-12-31T03:32:35+00:00",
+  "added": "2026-12-31T04:09:57.944536+00:00",
+  "title": "2026年、AIとソフトウェア開発の現在地",
+  "points": [
+   "AIの使い方で開発者の生産性の差が拡大",
+   "Opusの課題成功率は半年で約3倍に",
+   "実装の次はレビューとCI待ちが詰まる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+  "published": "2026-12-31T03:00:00+00:00",
+  "added": "2026-12-31T04:09:57.944536+00:00",
+  "title": "ChatGPTと検索、学びやすいのは？",
+  "points": [
+   "ChatGPT利用は学習効果が低い傾向",
+   "80人を募り、最終35人が8日間学習",
+   "知識の応用や情報の比較評価で差が出た"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -182,6 +223,26 @@
    "記事"
   ],
   "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://studiomasakaki.com/articles/13180167/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策",
+  "published": "2026-12-30T19:52:52+00:00",
+  "added": "2026-12-31T04:09:57.944536+00:00",
+  "title": "Meta「Muse」の危険性と安全設定",
+  "points": [
+   "MetaのAI「Muse」で事故報告が相次ぐ",
+   "アカウント停止や住所漏洩、無断注文の例",
+   "常に許可を避け、秘密は教えないのが対策"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
