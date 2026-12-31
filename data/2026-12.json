@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "source": "TechCrunch",
+  "group": "海外",
+  "original_title": "AI is coming up with math that even experts find strange",
+  "published": "2026-12-31T19:27:58+00:00",
+  "added": "2026-12-31T20:10:03.671300+00:00",
+  "title": "AIの新しい数学に専門家も困惑",
+  "points": [
+   "OpenAIのAIがRiemann予想を解いたと報道",
+   "「テンソル幾何」と呼ばれる手法を編み出した",
+   "一流の数学者もこの手法を完全には理解できていない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
   "source": "TechCrunch",
   "group": "海外",
@@ -957,6 +977,26 @@
    "記事"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUE024920S6A201C2000000/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "国立情報学研究所・新井紀子教授「AIは倫理を過小評価、長期視点が欠如」 - 日本経済新聞",
+  "published": "2026-12-30T11:10:53+00:00",
+  "added": "2026-12-31T20:10:03.671300+00:00",
+  "title": "新井紀子教授「AIは倫理を過小評価」",
+  "points": [
+   "新井紀子教授がAIの倫理軽視を日経の取材で指摘",
+   "AIには長期的な視点が欠けているとの見方",
+   "超人的AIの登場が予測される2027年を前にした連載"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
