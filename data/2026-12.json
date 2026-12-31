@@ -41,6 +41,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "もっとも効果的な、AI臭のする文章の脱臭スキル",
+  "published": "2026-12-31T15:17:27+00:00",
+  "added": "2026-12-31T21:09:54.910188+00:00",
+  "title": "AI臭を最も効果的に抜く文章スキル",
+  "points": [
+   "自然な日本語を書くためのスキルをGistで公開",
+   "中身はユーザー自身に書くよう指示するだけ",
+   "AI臭を消すにはAIに書かせないという趣旨"
+  ],
+  "is_ai": true,
+  "tags": [
+   "小ネタ"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://note.com/teba_eleven/n/n33d4e23ac125",
   "source": "はてブ IT",
   "group": "国内",
@@ -449,6 +469,26 @@
    "開発"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://x.ai/news/grok-5",
+  "source": "xAI",
+  "group": "公式",
+  "original_title": "Introducing Grok 5",
+  "published": "2026-12-31T00:00:00+00:00",
+  "added": "2026-12-31T21:09:54.910188+00:00",
+  "title": "xAI、新モデルGrok 5をベータ公開",
+  "points": [
+   "コーディングや工学向けの最上位モデルを公開",
+   "1.8兆パラメータのループ型Transformer",
+   "入力2ドル・出力6ドルで、ベータ中は半額"
+  ],
+  "is_ai": true,
+  "tags": [
+   "最新LLM"
+  ],
+  "score": 5,
   "model": "Claude Sonnet 5.6"
  },
  {
