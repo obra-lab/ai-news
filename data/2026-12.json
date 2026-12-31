@@ -206,6 +206,68 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "【大河原克行の「パソコン業界、東奔西走」】 顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由",
+  "published": "2026-12-30T21:56:32+00:00",
+  "added": "2026-12-31T05:10:03.006903+00:00",
+  "title": "デル宮崎拠点がAI本格導入に慎重な理由",
+  "points": [
+   "デル宮崎拠点はAIの全面対応化に慎重",
+   "日本語対応の不具合で満足度6割台の恐れ",
+   "AIに任せ、人は高度な製品対応を目指す"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://non117.com/entry/2026/12/31/040905",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "2026年、変わったこと・変わらなかったこと - しゅみは人間の分析です",
+  "published": "2026-12-30T21:09:37+00:00",
+  "added": "2026-12-31T05:10:03.006903+00:00",
+  "title": "2026年、変わったこと・変わらなかったこと",
+  "points": [
+   "開発者が育児や家購入の1年を振り返った",
+   "調べ物や日記レビューなどにAIを活用",
+   "大事な事務作業は複数AIで相互レビュー"
+  ],
+  "is_ai": false,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://forbesjapan.com/articles/detail/110247",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "グーグル、最新AI「Gemini 4」のコード流出 マスクらAI企業トップ5人が2月に米議会の公聴会へ | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+  "published": "2026-12-30T21:06:54+00:00",
+  "added": "2026-12-31T05:10:03.006903+00:00",
+  "title": "Gemini 4のコード流出、米議会は公聴会へ",
+  "points": [
+   "ハッカーがGemini 4のコードを複製取得",
+   "顧客や学習データへの不正アクセス形跡なし",
+   "AI大手5社のCEOが2月9日の公聴会に出席"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "社会・規制"
+  ],
+  "score": 5,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://kindou.info/28030.html",
   "source": "はてブ IT",
   "group": "国内",
@@ -601,6 +663,26 @@
    "Gemini 4の2モデルのコードがコピーされた",
    "従業員の認証情報に関わる脆弱性を悪用された",
    "顧客や学習データへの侵入の形跡はないと説明"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://unit42.paloaltonetworks.com/ja/artex-and-ai-powered-red-teaming-tools/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "ARTEX と AI 搭載レッド チームツール：防御者が知っておくべきこと",
+  "published": "2026-12-30T05:34:29+00:00",
+  "added": "2026-12-31T05:10:03.006903+00:00",
+  "title": "AI搭載の侵入テストツール悪用と防御策",
+  "points": [
+   "攻撃者がARTEXで自律的な侵入を実行",
+   "公開APIを突き1日未満でクラウドに到達",
+   "認証の必須化と挙動ベースの検知が対策"
   ],
   "is_ai": true,
   "tags": [
