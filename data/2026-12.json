@@ -225,6 +225,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.47620",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Learning the dynamics of clinical trajectories during hospitalization",
+  "published": "2026-12-31T00:00:00+00:00",
+  "added": "2026-12-31T09:09:53.805569+00:00",
+  "title": "入院中の経過を学習する医療AI",
+  "points": [
+   "入院経過を学ぶ世界モデルLYNICを提案",
+   "149万人の209万件の入院記録で事前学習",
+   "患者表現を606件の予測・検索課題で検証"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://arxiv.org/abs/2612.47164",
   "source": "arXiv 話題の論文",
   "group": "海外",
@@ -240,6 +260,27 @@
   "is_ai": true,
   "tags": [
    "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://businesslaw.livedoor.blog/archives/52654746.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "「AIは責任を取れない」で思考停止させないための、有限責任AI制度というアイデア : 企業法務マンサバイバル",
+  "published": "2026-12-30T23:21:55+00:00",
+  "added": "2026-12-31T09:09:53.805569+00:00",
+  "title": "「有限責任AI」制度というアイデア",
+  "points": [
+   "AIに有限責任を与える制度案を法務ブログが提示",
+   "賠償資金と強制保険の枠内で損害を補償する",
+   "暴走を防ぐ資本規制や停止スイッチの設計も必要"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "社会・規制"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
@@ -811,6 +852,26 @@
    "セキュリティ"
   ],
   "score": 5,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://forest.watch.impress.co.jp/docs/news/2168748.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "高校生が作った自作スマートウォッチが登場、「誰でも機能を拡張できる」AI時代の拡張ビジョンとは？／ESP32マイコンでソフトも基板も自作、経済産業大臣賞も受賞",
+  "published": "2026-12-30T07:17:43+00:00",
+  "added": "2026-12-31T09:09:53.805569+00:00",
+  "title": "高校生が自作したスマートウォッチ",
+  "points": [
+   "高校生の自作スマートウォッチが大臣賞を受賞",
+   "ESP32-S3と独自設計の基板3枚で構成する",
+   "利用者がAIで機能を追加できる将来像を描く"
+  ],
+  "is_ai": false,
+  "tags": [
+   "小ネタ"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
