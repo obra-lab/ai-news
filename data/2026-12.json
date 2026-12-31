@@ -265,6 +265,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.45391",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+  "published": "2026-12-31T00:00:00+00:00",
+  "added": "2026-12-31T10:10:02.672409+00:00",
+  "title": "自己進化するコード動画エージェントReelvolve",
+  "points": [
+   "コードで動画を作るAIの自己進化手法を提案",
+   "コードと動画モデルの役割分担を経験で進化",
+   "総合評価は初期エージェントより最大7.1%向上"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://businesslaw.livedoor.blog/archives/52654746.html",
   "source": "はてブ IT",
   "group": "国内",
