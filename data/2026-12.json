@@ -21,6 +21,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
+  "published": "2026-12-31T11:37:01+00:00",
+  "added": "2026-12-31T14:09:58.152269+00:00",
+  "title": "Claude CodeをM365 Copilotで代替した苦闘記",
+  "points": [
+   "上限引き下げで停止したClaude Codeの代わりを自作",
+   "Chrome拡張と7つのエージェントなどで構成",
+   "作業の都度の進捗記録は再現できず手入力が残った"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://k0kubun.hatenablog.com/entry/2026-summary",
   "source": "はてブ IT",
   "group": "国内",
