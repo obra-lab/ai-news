@@ -144,6 +144,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://mq1.dev/entry/P3T88MOdMBMY",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Claudeやめた - まいの雑記帳",
+  "published": "2026-12-31T10:52:06+00:00",
+  "added": "2026-12-31T22:09:55.880855+00:00",
+  "title": "Claudeやめた - まいの雑記帳",
+  "points": [
+   "筆者がClaudeを解約し、別モデルの併用に移行",
+   "対話と設計はKimi K3.2 Flash、実装はDeepSeek",
+   "性能低下や過度な倫理観への不満が解約の理由"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
   "source": "はてブ IT",
   "group": "国内",
