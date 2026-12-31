@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
+  "published": "2026-12-31T13:25:49+00:00",
+  "added": "2026-12-31T16:09:56.306218+00:00",
+  "title": "GPT-6.3 Astraで将棋AI開発が激変",
+  "points": [
+   "Astra 6.3で将棋AIの学習器の改良が急加速",
+   "NNUEの学習時間は半年前の約1/10という実感",
+   "実験の計画から分析までAstraに任せる開発者も"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
   "source": "The Verge",
   "group": "海外",
