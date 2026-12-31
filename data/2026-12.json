@@ -205,6 +205,46 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.48994",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Omni Agents' Last Exam",
+  "published": "2026-12-31T00:00:00+00:00",
+  "added": "2026-12-31T08:10:10.325479+00:00",
+  "title": "音と映像の実務を測るOmniALE",
+  "points": [
+   "AIの音声・映像の実務力を測る指標を公開",
+   "8分野にわたる88の長期タスクで構成",
+   "首位のClaude Opus 5.6も平均62.34点"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.47164",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+  "published": "2026-12-31T00:00:00+00:00",
+  "added": "2026-12-31T08:10:10.325479+00:00",
+  "title": "記憶と推論でロボ操作するWoRV-0",
+  "points": [
+   "記憶と推論ができる9Bのロボ制御VLMを提案",
+   "模擬環境の実演2.6万件で訓練",
+   "RoboMMEで成功率93.1%を達成"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
   "source": "ITmedia AI+",
   "group": "国内",
@@ -527,6 +567,27 @@
    "ツール"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://dominion525.hatenablog.jp/entry/2026/12/30/212817",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Claude Code で使う ccstatusline を Rust に移植して高速化した - めもちょう。",
+  "published": "2026-12-30T13:13:21+00:00",
+  "added": "2026-12-31T08:10:10.325479+00:00",
+  "title": "ccstatuslineをRustで高速化",
+  "points": [
+   "Claude Codeの表示ツールをRustに移植",
+   "1回の表示が約80msから約4msに短縮",
+   "103種の部品と既存設定をそのまま使える"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール",
+   "開発"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
