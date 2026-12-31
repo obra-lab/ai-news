@@ -81,6 +81,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://www.nikkei.com/article/DGXZQOUC158H20V11C26A2000000/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "LINEヤフー、地方自治体のAI活用へ社員30人出向 デジタル格差縮小へ - 日本経済新聞",
+  "published": "2026-12-31T13:41:48+00:00",
+  "added": "2026-12-31T23:09:56.346423+00:00",
+  "title": "LINEヤフー、自治体のAI活用へ社員出向",
+  "points": [
+   "LINEヤフーが地方自治体に社員を出向させる",
+   "2028年度末までに約30人を市役所などへ送る",
+   "AI導入や業務改革を支え、デジタル格差を縮める"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
   "source": "はてブ IT",
   "group": "国内",
