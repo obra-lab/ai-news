@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://gigazine.net/news/20261231-crawl4ai/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
+  "published": "2026-12-31T06:00:00+00:00",
+  "added": "2026-12-31T06:10:07.220044+00:00",
+  "title": "AI向けスクレイピングCrawl4AI",
+  "points": [
+   "Web情報を収集・抽出するツールを紹介",
+   "OSS版は手元の環境にセルフホストできる",
+   "クラウド版は184種類のツールをMCPで使える"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://okayasu.hatenablog.jp/entry/2026/12/31/130900",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "6年前に書いたAIについてのブコメに、472ページほど追記しました - モフモフ社長の矛盾メモ",
+  "published": "2026-12-31T04:59:59+00:00",
+  "added": "2026-12-31T06:10:07.220044+00:00",
+  "title": "AI時代に自分でやりたいことを問う本",
+  "points": [
+   "AIとの生き方を論じた472ページの本を出版",
+   "任せられても自分でやりたい作業は残ると指摘",
+   "著者の体感では原稿の98%以上を自分で執筆"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://note.com/suthio/n/n19184f0b19e5",
   "source": "はてブ IT",
   "group": "国内",
@@ -100,6 +140,26 @@
    "記事"
   ],
   "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://note.com/goroman/n/n53e578494c6a",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AIエージェント時代の「育てる」と自責と他責｜a null-sensei",
+  "published": "2026-12-31T00:53:20+00:00",
+  "added": "2026-12-31T06:10:07.220044+00:00",
+  "title": "AIエージェントを育てる姿勢と自責",
+  "points": [
+   "育てるとは期待との誤差を減らすことと考察",
+   "指示や文脈の渡し方も誤差の原因になりうる",
+   "PID制御になぞらえて指摘の強さや頻度を説明"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -326,6 +386,27 @@
    "セキュリティ"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
+  "published": "2026-12-30T16:39:43+00:00",
+  "added": "2026-12-31T06:10:07.220044+00:00",
+  "title": "AI駆動開発の6人と振り返る2026年",
+  "points": [
+   "AI開発を率いる6人が今年の変化を語った",
+   "Rorkでは週に約1500件のPRがマージされる",
+   "確認の仕組み作りが仕事の中心になりつつある"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
