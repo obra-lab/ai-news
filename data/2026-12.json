@@ -40,6 +40,46 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://www.itmedia.co.jp/news/article/2606/15/1260615028/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+  "published": "2026-12-31T04:25:42+00:00",
+  "added": "2026-12-31T12:09:52.427148+00:00",
+  "title": "ChatGPTとGoogle検索、学習効果を比較",
+  "points": [
+   "ChatGPTでの調べ物は学習効果が低い傾向を示した",
+   "8日間の実験で、知識の応用や比較評価の力に差",
+   "完成した答えが出るため原理の学習や精査が減りがち"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://s01.ninja/ja/starlight-gakumas-cpk.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "スタァライト・学マス・超かぐや姫！",
+  "published": "2026-12-31T04:16:01+00:00",
+  "added": "2026-12-31T12:09:52.427148+00:00",
+  "title": "スタァライト・学マス・超かぐや姫！",
+  "points": [
+   "AI時代の人間性を3作品を通じて論じた長文の随想",
+   "AIで大量に生まれる粗悪な出力に質で抗うべきと主張",
+   "舞台に身を晒して意思を示すことが人間性の発露と説く"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://note.com/suthio/n/n19184f0b19e5",
   "source": "はてブ IT",
   "group": "国内",
@@ -892,6 +932,26 @@
    "小ネタ"
   ],
   "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "「AIくささ」の指摘まとめ 2026年版 - Qiita",
+  "published": "2026-12-30T06:11:34+00:00",
+  "added": "2026-12-31T12:09:52.427148+00:00",
+  "title": "「AIくささ」の指摘まとめ 2026年版",
+  "points": [
+   "AIくさいと指摘される表現を整理したまとめを公開",
+   "記事28件、X投稿6件、推敲スキル28件から収集",
+   "記号や単語、定型句などに分けて例と対処法を紹介"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
