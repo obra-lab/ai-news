@@ -42,6 +42,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "神の存在証明に学ぶLeanの活用と限界について",
+  "published": "2026-12-31T10:28:50+00:00",
+  "added": "2026-12-31T15:09:53.569067+00:00",
+  "title": "神の存在証明で考えるLeanの活用と限界",
+  "points": [
+   "デカルトの神の存在証明をLeanで検証した",
+   "循環する証明は停止性を示せずエラーになる",
+   "前提の真偽や式への翻訳は人間が判断する"
+  ],
+  "is_ai": false,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://k0kubun.hatenablog.com/entry/2026-summary",
   "source": "はてブ IT",
   "group": "国内",
@@ -1361,6 +1382,26 @@
    "研究"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.43788",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+  "published": "2026-12-30T00:00:00+00:00",
+  "added": "2026-12-31T15:09:53.569067+00:00",
+  "title": "Ruler-SI：エージェント自己改善の適応型検証",
+  "points": [
+   "評価量を適応的に配分するRuler-SIを提案",
+   "見込みの薄い改善候補は早い段階で棄却する",
+   "評価トークンを35%削減し性能向上は同等"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
