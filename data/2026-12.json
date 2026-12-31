@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "source": "TechCrunch",
+  "group": "海外",
+  "original_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "published": "2026-12-31T18:30:00+00:00",
+  "added": "2026-12-31T19:09:56.108513+00:00",
+  "title": "終了・失敗したAI事業の一覧",
+  "points": [
+   "終了や失敗に終わったAI事業を一覧にまとめた",
+   "対話アプリのCharacter.aiは10月に破産申請",
+   "SoraやAtlasなどOpenAIの終了例も挙げる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ビジネス",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://note.com/teba_eleven/n/n33d4e23ac125",
   "source": "はてブ IT",
   "group": "国内",
@@ -1403,6 +1424,27 @@
    "記事"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "source": "Hugging Face",
+  "group": "公式",
+  "original_title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "published": "2026-12-30T00:00:00+00:00",
+  "added": "2026-12-31T19:09:56.108513+00:00",
+  "title": "ARD 1.0とデータ検索基盤Banyan",
+  "points": [
+   "エージェントが公開データを探せる仕組み",
+   "12.5万超の変数を収録し数値は発行元から取得",
+   "18問の検証で平均所要時間が65%短くなった"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール",
+   "開発"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
