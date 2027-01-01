@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+  "published": "2027-01-01T20:00:00+00:00",
+  "added": "2027-01-01T21:10:08.685795+00:00",
+  "title": "2027年をAI実装元年にする分かれ道",
+  "points": [
+   "2027年がAI活用の分岐点になると論じた",
+   "目先の効率化を急ぎ組織設計が置き去りに",
+   "IT部門と事業部門で事実の共有を提案"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
   "source": "TechCrunch",
   "group": "海外",
