@@ -248,6 +248,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://www.techno-edge.net/article/2026/12/31/6200.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge",
+  "published": "2026-12-31T09:29:55+00:00",
+  "added": "2027-01-01T01:09:52.343606+00:00",
+  "title": "米5機関、AIで弱まった暗号を公表",
+  "points": [
+   "米NSAなど5機関が弱体化した暗号を名指し公表",
+   "P-256などの楕円曲線暗号は2027年末で使用不可",
+   "発端はOpenAIとAnthropicのAIによる弱点発見"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://ayumax.net/ja/entry/2026/12/30/235500/",
   "source": "はてブ IT",
   "group": "国内",
