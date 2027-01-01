@@ -206,6 +206,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://codezine.jp/news/detail/30801",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Docker、コーディングエージェント「Cline」をSandbox内で実行する方法を公開",
+  "published": "2026-12-31T11:41:19+00:00",
+  "added": "2027-01-01T07:10:00.206566+00:00",
+  "title": "Docker、ClineをSandbox内で動かす方法を公開",
+  "points": [
+   "DockerがClineを隔離実行する手順を公開",
+   "独自カーネルを持つmicroVMでコマンドを実行",
+   "変更は別コピーに残し、確認後に手元へ適用"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "ツール"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
   "source": "はてブ IT",
   "group": "国内",

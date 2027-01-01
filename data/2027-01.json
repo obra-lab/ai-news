@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://gigazine.net/news/20270101-grok-5-beta/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
+  "published": "2027-01-01T06:54:00+00:00",
+  "added": "2027-01-01T07:10:00.206566+00:00",
+  "title": "「Grok 5」ベータ版が一部ユーザーに公開",
+  "points": [
+   "SpaceXSIが新AI「Grok 5」のベータ版を発表",
+   "総合性能指数は60で大手の最上位モデルに並ぶ",
+   "料金は100万トークンで入力2ドル、出力6ドル"
+  ],
+  "is_ai": true,
+  "tags": [
+   "最新LLM"
+  ],
+  "score": 5,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://note.com/goroman/n/n6716ea83390b",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AI時代の生存戦略ではなく、妖怪化しない戦略｜a null-sensei",
+  "published": "2027-01-01T03:52:50+00:00",
+  "added": "2027-01-01T07:10:00.206566+00:00",
+  "title": "AI時代の生存戦略ではなく、妖怪化しない戦略",
+  "points": [
+   "AIで得意が崩れる時代の心の持ち方を説く",
+   "脅威でプライドが増幅すると他者を締め出す",
+   "近道を恐れず、自分が何に怯えるかを見る"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.nikkei.com/article/DGXZQOUF130GY0T11C26A2000000/",
   "source": "はてブ IT",
   "group": "国内",
