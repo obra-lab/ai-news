@@ -62,6 +62,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://blog.yuuk.io/entry/2026/retrospective2026",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "2026年振り返り —ハッカーと画家とマタギ - ゆううきブログ",
+  "published": "2026-12-31T16:41:07+00:00",
+  "added": "2027-01-01T04:09:57.933218+00:00",
+  "title": "AIと歩んだ2026年の振り返り",
+  "points": [
+   "SREがAIで様変わりした1年の活動を回顧",
+   "GPUクラスタ監視のOSSを開発し本番投入",
+   "生産性の向上分は独創性の追求に充てたい"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107",
   "source": "はてブ IT",
   "group": "国内",
