@@ -101,6 +101,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "2027年のエンジニアの生き残り戦略を考えてみた",
+  "published": "2027-01-01T02:40:25+00:00",
+  "added": "2027-01-01T11:09:54.117111+00:00",
+  "title": "2027年のエンジニアの生き残り戦略",
+  "points": [
+   "AI時代に生き残る技術者の戦略を考察",
+   "フリーランスの案件倍率は約1/3に激減",
+   "裏側の専門性を軸に全領域と上流を担う"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://sorane.dev/books/security/toc",
   "source": "はてブ IT",
   "group": "国内",
@@ -181,6 +201,26 @@
    "社会・規制"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://sizu.me/sonatard/posts/w8wxxzo2cmm3",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "株式会社Stackの2026年開発体制の振り返り｜sonatard",
+  "published": "2027-01-01T00:10:37+00:00",
+  "added": "2027-01-01T11:09:54.117111+00:00",
+  "title": "株式会社Stackの2026年開発体制の振り返り",
+  "points": [
+   "StackがAI時代の1年の開発改善を総括",
+   "E2Eは6,500件に増えても25分以内で完了",
+   "AI向けルールはLintへ移して縮小する"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  }
 ]
