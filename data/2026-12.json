@@ -718,6 +718,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://arxiv.org/abs/2612.48821",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+  "published": "2026-12-31T00:00:00+00:00",
+  "added": "2027-01-01T10:09:51.801282+00:00",
+  "title": "SkyCUA:リアルタイムPC操作エージェント",
+  "points": [
+   "PC操作エージェントを高速化するSkyCUAを提案",
+   "高速系は推論文を書かず一度の計算でクリックを予測",
+   "難しい手順は低速モデルが操作し短い計画を残す"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://arxiv.org/abs/2612.47620",
   "source": "arXiv 話題の論文",
   "group": "海外",
