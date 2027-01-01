@@ -161,6 +161,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://qiita.com/01rabbit/items/7c7e48b517f43945182a",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した - Qiita",
+  "published": "2027-01-01T05:06:30+00:00",
+  "added": "2027-01-01T15:09:58.984535+00:00",
+  "title": "公開AIスキル集を精査し5本に再構成",
+  "points": [
+   "セキュリティ向けAIスキルを5本に作り直した",
+   "751本中598本は別のスキル集とほぼ一致",
+   "CVSSの点数や検知ルールに誤りも見つかった"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "ツール"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://note.com/goroman/n/n6716ea83390b",
   "source": "はてブ IT",
   "group": "国内",
