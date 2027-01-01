@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "Meet the new tech laws of 2027",
+  "published": "2027-01-01T13:00:00+00:00",
+  "added": "2027-01-01T13:10:01.669854+00:00",
+  "title": "2027年に米各州で始まる新テック法",
+  "points": [
+   "米各州でAIやSNSを縛る新法の多くが元日に施行",
+   "NYは最先端AIの開発企業に安全指針の公表を義務化",
+   "未成年を相手にするAIチャットボットも各州が制限"
+  ],
+  "is_ai": true,
+  "tags": [
+   "社会・規制"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
   "source": "Ars Technica",
   "group": "海外",
@@ -17,6 +37,26 @@
    "記事"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://zenn.dev/karamage/articles/49662933e2b0ae",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "2027年、新言語Bloodで変わるAI駆動開発",
+  "published": "2027-01-01T10:16:24+00:00",
+  "added": "2027-01-01T13:10:01.669854+00:00",
+  "title": "新言語Bloodで変わるAI駆動開発",
+  "points": [
+   "AI駆動開発向けの新言語Bloodを体験を交え紹介",
+   "関数が触る外部機能は宣言しないとコンパイル不可",
+   "360万行でも1行変更の検証は約0.2秒で完了"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
