@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+  "source": "TechCrunch",
+  "group": "海外",
+  "original_title": "How to regain control of your feed if you’re sticking with social media",
+  "published": "2027-01-01T18:00:00+00:00",
+  "added": "2027-01-01T18:09:54.211588+00:00",
+  "title": "SNSのおすすめ表示を自分で調整する方法",
+  "points": [
+   "主要SNSがおすすめ表示の調整機能を提供",
+   "Threadsは話題の増減を最長7日間指定",
+   "TikTokはAIで類義語も自動で除外する"
+  ],
+  "is_ai": true,
+  "tags": [
+   "製品・機能"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
   "source": "The Verge",
   "group": "海外",
@@ -17,6 +37,26 @@
    "セキュリティ"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://plaza.rakuten.co.jp/shinichi0329/diary/202701010001/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 - 新一の「心の一票」：楽天ブログ",
+  "published": "2027-01-01T14:16:53+00:00",
+  "added": "2027-01-01T18:09:54.211588+00:00",
+  "title": "宇宙際タイヒミューラー理論の形式化とAIの限界",
+  "points": [
+   "Leanでの理論形式化とAI活用の苦労を報告",
+   "AI向け解説資料は数学者が一から作る必要",
+   "文脈容量の限界でAIが自己矛盾を繰り返す"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
