@@ -21,6 +21,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+  "published": "2026-12-31T21:50:17+00:00",
+  "added": "2027-01-01T08:10:00.468976+00:00",
+  "title": "2026年のLLM動向と今後の展望",
+  "points": [
+   "Sebastian Raschkaが2026年のLLMを総括",
+   "主要なオープンウェイトLLMの公開は98件",
+   "商用モデルとの差は平均3〜6カ月と推定"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
   "source": "TechCrunch",
   "group": "海外",

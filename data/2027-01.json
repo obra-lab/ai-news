@@ -40,6 +40,69 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://blog.64p.org/entry/2027/01/01/101550",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "普段使ってる開発環境 2027 年初 - tokuhirom's blog",
+  "published": "2027-01-01T03:00:45+00:00",
+  "added": "2027-01-01T08:10:00.468976+00:00",
+  "title": "普段使ってる開発環境 2027 年初",
+  "points": [
+   "コードをAIが書くようになり開発環境が大きく変化",
+   "IDEをやめ、複数エージェントはherdrで実行",
+   "開発環境の管理はmiseを中心に集約"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://sorane.dev/books/security/toc",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "目次 — AI駆動型セキュア設計・開発",
+  "published": "2027-01-01T01:44:13+00:00",
+  "added": "2027-01-01T08:10:00.468976+00:00",
+  "title": "目次 — AI駆動型セキュア設計・開発",
+  "points": [
+   "AI駆動のセキュア設計と開発を扱う本の目次を公開",
+   "LLMを信じず閉ループの工程で堅牢性を作る方針",
+   "全11章と付録で認証や供給網、エージェントを扱う"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "開発"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Claude Codeと組み合わせるおすすめツール6選 | Docker",
+  "published": "2027-01-01T01:10:06+00:00",
+  "added": "2027-01-01T08:10:00.468976+00:00",
+  "title": "Claude Codeと組み合わせるツール6選",
+  "points": [
+   "DockerがClaude Code向けの6つの道具を紹介",
+   "microVMで隔離すれば権限確認なしで実行できる",
+   "文書取得や型エラー検出、費用確認の道具も挙げる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール",
+   "開発"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.nikkei.com/article/DGXZQOUF130GY0T11C26A2000000/",
   "source": "はてブ IT",
   "group": "国内",
