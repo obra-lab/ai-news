@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+  "source": "Ars Technica",
+  "group": "海外",
+  "original_title": "Physical AI’s big year came with warning signs of a possible slowdown",
+  "published": "2027-01-01T12:00:59+00:00",
+  "added": "2027-01-01T12:10:02.261965+00:00",
+  "title": "フィジカルAI躍進の年に見えた失速の兆し",
+  "points": [
+   "2026年はロボットやドローンの投入が急拡大",
+   "Amazonの倉庫ではロボット100万台超が稼働",
+   "自律性の限界や輸出入規制が普及の壁に"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20270101-9router/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -17,6 +37,26 @@
    "ツール"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.techno-edge.net/article/2027/01/01/6204.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "新しい曲を無限に無料で演奏し続ける、生成AI非使用のジャズ、フュージョン、ボサノヴァのバンドを公開。そして妻がピアノの前に座ってジャズを弾き始めた（CloseBox） | テクノエッジ TechnoEdge",
+  "published": "2027-01-01T08:17:47+00:00",
+  "added": "2027-01-01T12:10:02.261965+00:00",
+  "title": "生成AI不使用の無限演奏バンドを公開",
+  "points": [
+   "ジャズなど3種の無限演奏をブラウザ向けに公開",
+   "生成AIは使わず、プログラムと乱数で曲を作る",
+   "妻の3Dモデルがジャズピアノを弾く機能も実装"
+  ],
+  "is_ai": false,
+  "tags": [
+   "小ネタ"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
