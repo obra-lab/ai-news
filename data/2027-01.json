@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "published": "2027-01-01T16:56:47+00:00",
+  "added": "2027-01-01T17:09:56.634632+00:00",
+  "title": "Anthropic、会話名などの誤送信を認める",
+  "points": [
+   "Claudeの会話名を2年以上も外部のSiftに誤送信",
+   "モバイル版は位置情報も送った可能性がある",
+   "Siftと削除を進め、取引先やデータ収集も監査へ"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
   "source": "The Verge",
   "group": "海外",
