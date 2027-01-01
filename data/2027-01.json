@@ -20,6 +20,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://sorane.dev/books/security/ja/toc",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "目次 — AI駆動型セキュア設計・開発",
+  "published": "2027-01-01T12:39:48+00:00",
+  "added": "2027-01-01T14:10:02.549323+00:00",
+  "title": "AI駆動型セキュア設計・開発の本の目次",
+  "points": [
+   "AI駆動のセキュア設計を扱う本の目次を掲載",
+   "全11章と付録で脅威モデリングから運用まで扱う",
+   "LLMを信じず閉ループの検証で堅牢性を作る方針"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "開発"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
   "source": "Ars Technica",
   "group": "海外",
