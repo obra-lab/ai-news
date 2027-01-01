@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+  "published": "2026-12-31T23:00:00+00:00",
+  "added": "2027-01-01T00:10:01.622724+00:00",
+  "title": "図解で学ぶ「AI変革」とDXの違い",
+  "points": [
+   "AI変革「AX」とDXの違いを図で解説した",
+   "AXはAIを前提に業務そのものを作り直す",
+   "成果は業務の削減や判断の速さなどで測る"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "ビジネス"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
   "source": "TechCrunch",
   "group": "海外",
