@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "source": "The Verge",
+  "group": "海外",
+  "original_title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "published": "2027-01-01T21:08:31+00:00",
+  "added": "2027-01-01T22:09:56.453422+00:00",
+  "title": "Plaudで録音データに不正アクセス",
+  "points": [
+   "AI録音機のPlaudで顧客の録音が不正に閲覧された",
+   "文字起こしやAI要約も一部の顧客分が対象",
+   "影響人数は非公表で、該当者には直接連絡する"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
   "source": "ITmedia AI+",
   "group": "国内",
