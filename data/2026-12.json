@@ -269,6 +269,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://note.com/sakamoto_582/n/nbb51e7e59f0d",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "2027年のソフトウェアエンジニアの生存戦略｜サカモト@エンジニアキャリア論",
+  "published": "2026-12-31T08:07:56+00:00",
+  "added": "2027-01-01T02:09:52.108564+00:00",
+  "title": "2027年のソフトウェアエンジニアの生存戦略",
+  "points": [
+   "非専門家がAIで自作する時代の生き方を考察",
+   "筆者は約44時間で104本のPRをマージした",
+   "若手にはPlatform Engineerを一番勧める"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://ayumax.net/ja/entry/2026/12/30/235500/",
   "source": "はてブ IT",
   "group": "国内",
@@ -470,6 +490,15 @@
   ],
   "score": 4,
   "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://github.com/poteto/brainmaxxing",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "GitHub - poteto/brainmaxxing: stupid simple persistent memory and skill improvement",
+  "published": "2026-12-31T01:15:38+00:00",
+  "excerpt": "GitHub - poteto/brainmaxxing: stupid simple persistent memory and skill improvement Stupid simple persistent memory for Claude Code. A markdown vault that your agent reads at session start and writes to when it learns something. It's also an Obsidian vault, so you can browse your agent's memory your",
+  "added": "2027-01-01T02:09:52.108564+00:00"
  },
  {
   "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
