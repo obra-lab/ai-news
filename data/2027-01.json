@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://gigazine.net/news/20270101-9router/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+  "published": "2027-01-01T09:00:00+00:00",
+  "added": "2027-01-01T09:09:55.767266+00:00",
+  "title": "AIの接続先を自動で切り替える9Router",
+  "points": [
+   "無料のオープンソースAIルーターを紹介",
+   "定額枠が尽きると割安APIや無料枠へ切替",
+   "公称で入力20〜40%、出力最大65%削減"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://ascii.jp/elem/000/004/465/4465285/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "無料で今すぐ快適化しよう Windows 11を使いやすくする定番アプリ特集！ (1/3)",
+  "published": "2027-01-01T07:19:40+00:00",
+  "added": "2027-01-01T09:09:55.767266+00:00",
+  "title": "Windows 11向け無料定番アプリ特集",
+  "points": [
+   "使いやすくする無料アプリを紹介する特集",
+   "PowerToysなど純正アプリを強く推奨",
+   "圧縮や検索、デスクトップ整理も改善"
+  ],
+  "is_ai": false,
+  "tags": [
+   "記事"
+  ],
+  "score": 1,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20270101-grok-5-beta/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -77,6 +117,27 @@
   "tags": [
    "セキュリティ",
    "開発"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://proxia.hateblo.jp/entry/2027/01/01/084545",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AIスロップな世界でゲームをあそぶっていうこと。 - 名馬であれば馬のうち",
+  "published": "2027-01-01T01:18:59+00:00",
+  "added": "2027-01-01T09:09:55.767266+00:00",
+  "title": "AIスロップな世界でゲームを遊ぶこと",
+  "points": [
+   "生成AI製ゲームを題材にした年始の随筆",
+   "多くは平凡だが書きかたに責任を持つ例も",
+   "AI感の強い推理ゲームがSteamで支持率94%"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "ゲーム"
   ],
   "score": 2,
   "model": "Claude Sonnet 5.6"
