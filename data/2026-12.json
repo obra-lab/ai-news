@@ -539,8 +539,19 @@
   "group": "国内",
   "original_title": "GitHub - poteto/brainmaxxing: stupid simple persistent memory and skill improvement",
   "published": "2026-12-31T01:15:38+00:00",
-  "excerpt": "GitHub - poteto/brainmaxxing: stupid simple persistent memory and skill improvement Stupid simple persistent memory for Claude Code. A markdown vault that your agent reads at session start and writes to when it learns something. It's also an Obsidian vault, so you can browse your agent's memory your",
-  "added": "2027-01-01T02:09:52.108564+00:00"
+  "added": "2027-01-01T02:09:52.108564+00:00",
+  "title": "Claude Code向け記憶ツールbrainmaxxing",
+  "points": [
+   "Claude Code用の簡単な永続メモリーを公開",
+   "開始時にMarkdownを読み、学んだら書き込む",
+   "16の原則と6つのスキル、2つのフックを同梱"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
  },
  {
   "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
