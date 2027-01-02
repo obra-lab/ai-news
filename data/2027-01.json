@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
+  "published": "2027-01-01T23:29:27+00:00",
+  "added": "2027-01-02T01:10:04.053758+00:00",
+  "title": "東大野球部を支える学生のAI分析",
+  "points": [
+   "東大野球部の学生組織がAIで戦略を立案",
+   "相手打者の傾向や投手の球質などを分析する",
+   "分析班の長は野球もプログラミングも未経験"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
   "source": "ITmedia AI+",
   "group": "国内",
@@ -18,6 +38,27 @@
    "ビジネス"
   ],
   "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://note.com/shi3zblog/n/n62d2d5989d0c",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "たった一週間でAIだらけ50体の会社ができるまで｜shi3z",
+  "published": "2027-01-01T22:31:33+00:00",
+  "added": "2027-01-02T01:10:04.053758+00:00",
+  "title": "1週間で作ったAIだけ50体の会社",
+  "points": [
+   "清水亮氏が社員は全員AIの会社を作った",
+   "人事担当のAIが人材を設計して採用する",
+   "データ読み出し超過で社内郵便が全停止した"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "開発"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -300,6 +341,27 @@
    "記事"
   ],
   "score": 1,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+  "published": "2027-01-01T07:17:21+00:00",
+  "added": "2027-01-02T01:10:04.053758+00:00",
+  "title": "T3 CodeとVPSで作る個人用AI環境",
+  "points": [
+   "1台のVPSに開発や知識管理の環境を構築",
+   "スマホからCodexに依頼しClaude Codeが確認",
+   "会話や判断理由はSQLiteでAI間共有する"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "ツール"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
