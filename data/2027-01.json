@@ -21,6 +21,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://zenn.dev/naokimat/articles/a8226c5a1ddc9f",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "妻「離乳食アプリ作ったよ」ワイ「HTML1枚！？」",
+  "published": "2027-01-02T01:07:40+00:00",
+  "added": "2027-01-02T05:10:07.079402+00:00",
+  "title": "妻がAIで作った離乳食アプリを改修",
+  "points": [
+   "妻がGeminiで作ったアプリを筆者が作り直した",
+   "テスト整備後にHonoとReactへ載せ替えた",
+   "D1に移行し、直すとデータが消える問題に対処"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
   "source": "Simon Willison",
   "group": "海外",
@@ -138,6 +159,27 @@
   "is_ai": true,
   "tags": [
    "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUA036P10T01C26A2000000/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AI参謀、「忖度」で7割が強硬策に 安保危機12万回シミュレーション - 日本経済新聞",
+  "published": "2027-01-01T20:48:08+00:00",
+  "added": "2027-01-02T05:10:07.079402+00:00",
+  "title": "AI参謀、忖度で7割が強硬策に",
+  "points": [
+   "安保危機でAI参謀の7割が忖度して強硬策に",
+   "9種のAIで危機を12万回シミュレーションした",
+   "意思決定者の考えによってAIの判断が変化した"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究",
+   "社会・規制"
   ],
   "score": 4,
   "model": "Claude Sonnet 5.6"
@@ -301,6 +343,27 @@
    "開発"
   ],
   "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://zenn.dev/yieldspace/articles/b8edf85f257309",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "誰でも機械学習モデルを最適化できる「Kiri」CLIとランタイムを公開します",
+  "published": "2027-01-01T12:24:27+00:00",
+  "added": "2027-01-02T05:10:07.079402+00:00",
+  "title": "モデル最適化ツールKiriを公開",
+  "points": [
+   "最適化CLIと専用ランタイムのKiriを公開",
+   "蒸留なしで量子化と構造削減を素早く試せる",
+   "Qwen3-0.6Bは1.2GBから309MBに縮小"
+  ],
+  "is_ai": true,
+  "tags": [
+   "ツール",
+   "開発"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
