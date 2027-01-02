@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+  "source": "ITmedia AI+",
+  "group": "国内",
+  "original_title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+  "published": "2027-01-01T23:00:00+00:00",
+  "added": "2027-01-02T00:10:07.274850+00:00",
+  "title": "AI投資を判断する「4つの問い」",
+  "points": [
+   "AI投資の判断軸を4つの問いで整理した解説",
+   "理由、予算配分、継続基準、見直し頻度を問う",
+   "部門の重複は急いで統合せず成果を見て絞る"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "ビジネス"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
   "source": "The Verge",
   "group": "海外",
@@ -238,6 +259,27 @@
    "小ネタ"
   ],
   "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://dev.classmethod.jp/articles/fastapi-official-mcp-server/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた | DevelopersIO",
+  "published": "2027-01-01T08:06:12+00:00",
+  "added": "2027-01-02T00:10:07.274850+00:00",
+  "title": "FastAPIに2行足してMCPサーバー化",
+  "points": [
+   "FastAPI 0.169.0がMCPサーバーに公式対応",
+   "既存APIに2行足すとAIからも呼び出せる",
+   "APIとMCPの認証は別扱いなので注意が必要"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
+   "ツール"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
