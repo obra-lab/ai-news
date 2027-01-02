@@ -82,6 +82,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://japan.cnet.com/article/35257203/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信",
+  "published": "2027-01-01T22:19:07+00:00",
+  "added": "2027-01-02T03:10:01.897754+00:00",
+  "title": "Anthropic、チャット名を外部へ誤送信",
+  "points": [
+   "Claudeのチャット名などが委託先Siftに渡った",
+   "ウェブとDesktop版で約2年半、全プランが対象",
+   "会話全文は共有されず、該当データは削除を進める"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
   "source": "The Verge",
   "group": "海外",

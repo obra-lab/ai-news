@@ -21,6 +21,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://internet.watch.impress.co.jp/docs/news/2168816.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される",
+  "published": "2026-12-31T21:51:08+00:00",
+  "added": "2027-01-02T03:10:01.897754+00:00",
+  "title": "Gemini 4の2モデルのコードが窃取される",
+  "points": [
+   "GoogleのGeminiテスト環境が不正アクセスされた",
+   "HydrogenとCarbonのコードの複製が流出",
+   "顧客データや学習データへの侵入の兆候はない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 5,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
   "source": "はてブ IT",
   "group": "国内",
