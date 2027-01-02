@@ -82,6 +82,27 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://japan.cnet.com/article/35257206/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "ChatGPTの「Codex」、学習利用を無効にしても端末内のコードを送信 研究者が報告",
+  "published": "2027-01-01T23:02:58+00:00",
+  "added": "2027-01-02T07:09:50.765702+00:00",
+  "title": "Codex、無効設定でもコードを送信する不具合",
+  "points": [
+   "学習利用を無効でもコードの変更内容を送信していた",
+   "1回のやり取りで最大約1MBを送る仕組みだった",
+   "OpenAIは機能を停止し、受信データの削除を進める"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ",
+   "ツール"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
   "source": "ITmedia AI+",
   "group": "国内",
@@ -182,6 +203,26 @@
    "社会・規制"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://note.com/japanmarketing/n/n4a3963338e44",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "2027年のAI活用は、細かい指示ではなく、依頼の抽象化で認知コストを減らすことにある｜遠藤巧巳 - JapanMarketing合同会社 AIネイティブな会社の作り方",
+  "published": "2027-01-01T20:18:05+00:00",
+  "added": "2027-01-02T07:09:50.765702+00:00",
+  "title": "依頼の抽象化で認知コストを減らすAI活用",
+  "points": [
+   "AIに仕事をまとめて任せる道具の活用を勧める記事",
+   "Claude Projectsは作業スレッドを自動で分ける",
+   "弱点は利用上限に達すると作業が止まること"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 2,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -364,6 +405,26 @@
    "開発"
   ],
   "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://www.techno-edge.net/article/2027/01/01/6205.html",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AIボイスレコーダーPlaudに不正アクセス、音声・文字起こし・要約が第三者に漏洩 | テクノエッジ TechnoEdge",
+  "published": "2027-01-01T12:20:18+00:00",
+  "added": "2027-01-02T07:09:50.765702+00:00",
+  "title": "AIレコーダーPlaudに不正アクセス、録音が漏洩",
+  "points": [
+   "録音や文字起こし、AI要約に第三者がアクセス",
+   "漏洩の規模や侵入経路は明らかにしていない",
+   "対象の個人には有料プラン90日分を無償で提供する"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
   "model": "Claude Sonnet 5.6"
  },
  {
