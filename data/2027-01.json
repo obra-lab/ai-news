@@ -1,5 +1,34 @@
 [
  {
+  "url": "https://x.com/LR7sXMnvnG67726/status/2139354307665494145",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "対象サイトではAIを使い、ヤング・ギター、ギター・マガジンなどの音楽専門誌が制作・公開している記事、画像、有料コンテンツ等を無断で複製・転載していると思われるページが多数確認されます。@LR7sXMnvnG67726 のポスト on X（2027-01-02 22:33） / X",
+  "published": "2027-01-02T13:34:21+00:00",
+  "excerpt": "対象サイトではAIを使い、ヤング・ギター、ギター・マガジンなどの音楽専門誌が制作・公開している記事、画像、有料コンテンツ等を無断で複製・転載していると思われるページが多数確認されます。@LR7sXMnvnG67726 のポスト on X（2027-01-02 22:33） / X",
+  "added": "2027-01-02T14:10:04.231927+00:00"
+ },
+ {
+  "url": "https://www.gizmodo.jp/article/ac-outdoor-unit-gaming-pc-diy/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "エアコンの室外機にゲーミングPCをぶち込んだ猛者、現る。GPU温度が30℃も低下しました | ギズモード・ジャパン",
+  "published": "2027-01-02T11:46:39+00:00",
+  "added": "2027-01-02T14:10:04.231927+00:00",
+  "title": "エアコン室外機をゲーミングPCに改造",
+  "points": [
+   "豪YouTuberが室外機をPCに改造した",
+   "GPU温度は平均で約30℃下がった",
+   "熱交換器を水冷ラジエーターに再利用"
+  ],
+  "is_ai": false,
+  "tags": [
+   "小ネタ"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20270102-anthropic-data-erroneously-shared/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -37,6 +66,26 @@
    "小ネタ"
   ],
   "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://fuyu.hatenablog.com/entry/2027/01/01/003549",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AIによる人間同士の価値観の断絶、その先にあるもの - 丁寧な暮らしをしたいブログ",
+  "published": "2027-01-02T09:21:07+00:00",
+  "added": "2027-01-02T14:10:04.231927+00:00",
+  "title": "AIが生む価値観の断絶とその先",
+  "points": [
+   "AIで開発の喜びを失った技術者の手記",
+   "価値観を共有する仲間の喪失が最も辛い",
+   "大切なものを自分で信じることが出発点"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
@@ -95,6 +144,27 @@
   "is_ai": true,
   "tags": [
    "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://jp.ubergizmo.com/2027/01/02/27640/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Microsoftの新しい無料AI、オフラインでAndroidを操作 | Ubergizmo JAPAN",
+  "published": "2027-01-02T06:53:13+00:00",
+  "added": "2027-01-02T14:10:04.231927+00:00",
+  "title": "MSの無料AI、圏外でAndroid操作",
+  "points": [
+   "MicrosoftがSico-GUIを公開した",
+   "端末内で画面を解析してアプリを操作",
+   "最大モデルでも成功率61.5%で実験段階"
+  ],
+  "is_ai": true,
+  "tags": [
+   "最新LLM",
+   "ツール"
   ],
   "score": 4,
   "model": "Claude Sonnet 5.6"
@@ -179,6 +249,26 @@
    "記事"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://kaz-ataka.hatenablog.com/entry/2027/01/02/004426",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "AIがあれば、PhDは要らなくなるのか？ - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing",
+  "published": "2027-01-01T23:30:14+00:00",
+  "added": "2027-01-02T14:10:04.231927+00:00",
+  "title": "AIがあれば、PhDは要らなくなる？",
+  "points": [
+   "AI時代こそ本物のPhDが必要だと論じる",
+   "答えを出すだけの博士は不要になる",
+   "問いを立て真偽を見抜く力が求められる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
