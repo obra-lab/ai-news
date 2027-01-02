@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "source": "Simon Willison",
+  "group": "海外",
+  "original_title": "2026 in LLMs: The year of tools in a loop",
+  "published": "2027-01-01T23:58:18+00:00",
+  "added": "2027-01-02T02:10:12.839202+00:00",
+  "title": "2026年のLLM総括:ループで動くツールの年",
+  "points": [
+   "Simon Willison氏が2026年のLLM動向を総括",
+   "想像できるソフトは作れる新世代モデルが登場と指摘",
+   "コーディングがAI企業の収益源となりソフト開発が一変"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
   "source": "はてブ IT",
   "group": "国内",
@@ -139,6 +159,26 @@
    "セキュリティ"
   ],
   "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+  "published": "2027-01-01T15:47:20+00:00",
+  "added": "2027-01-02T02:10:12.839202+00:00",
+  "title": "AI駆動開発に関数型ドメインモデリング",
+  "points": [
+   "業務を型と純粋関数で表す設計がAI開発に有効と提案",
+   "不正な状態を型で排除し、AIの誤りをコンパイルで検出",
+   "型定義が仕様書代わりになり、防御テストも減らせる"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発"
+  ],
+  "score": 3,
   "model": "Claude Sonnet 5.6"
  },
  {
