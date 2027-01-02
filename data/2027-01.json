@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://gigazine.net/news/20270102-anthropic-data-erroneously-shared/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "Claudeのチャットタイトルや位置情報が外部企業に2年以上にわたって誤送信されていたことが判明",
+  "published": "2027-01-02T10:07:00+00:00",
+  "added": "2027-01-02T10:10:00.032324+00:00",
+  "title": "Claudeの題名や位置情報を誤送信",
+  "points": [
+   "AnthropicがClaudeの情報の誤送信を公表",
+   "チャット題名や位置情報が不正対策企業Siftに渡った",
+   "Web版とDesktopは2024年6月から影響"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://gigazine.net/news/20270102-opensource-ai-hacker/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "あなたの子どもはオープンソースAIのハッカーですか？",
+  "published": "2027-01-02T10:00:00+00:00",
+  "added": "2027-01-02T10:10:00.032324+00:00",
+  "title": "あなたの子はオープンソースAIハッカー？",
+  "points": [
+   "AI時代を風刺するパロディサイトが話題に",
+   "2001年の子のハッカー化を見分ける記事が元ネタ",
+   "ローカルAIに熱中する兆候を10項目で列挙"
+  ],
+  "is_ai": true,
+  "tags": [
+   "小ネタ"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20270102-nvidia-3d-sceneanything/",
   "source": "GIGAZINE",
   "group": "国内",
@@ -15,6 +55,26 @@
   "is_ai": true,
   "tags": [
    "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://blog.inorinrinrin.com/entry/5abbf9d4-2717-a784-6c6e-2613f5ce6e10",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "Cloudflare Email RoutingとWorkers AIを使って問合せを自動triageしてissueに起票する - プププなテクブ",
+  "published": "2027-01-02T09:01:05+00:00",
+  "added": "2027-01-02T10:10:00.032324+00:00",
+  "title": "問い合わせメールをAIで仕分けて自動起票",
+  "points": [
+   "届いたメールをAIで判定しGitHubに起票",
+   "Cloudflareのメール転送とWorkers AIを利用",
+   "判定や起票の失敗時は原文をそのまま転送"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発"
   ],
   "score": 3,
   "model": "Claude Sonnet 5.6"
@@ -380,6 +440,27 @@
   ],
   "is_ai": true,
   "tags": [
+   "記事"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://attynoda.com/posts/ai/%E5%B8%B8%E6%99%82%E9%8C%B2%E9%9F%B3%E3%81%AEai%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%E3%81%AF%E9%AB%98%E3%81%84%E3%81%AE%E3%81%A7diy%E3%81%97%E3%81%9F/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "常時録音のAIレコーダーは高いので、DIYした",
+  "published": "2027-01-01T13:48:59+00:00",
+  "added": "2027-01-02T10:10:00.032324+00:00",
+  "title": "常時録音のAIレコーダーを自作した話",
+  "points": [
+   "小型録音機とPCで常時録音の記録を自動化",
+   "USB接続でコピーから要約まで進む仕組みを作る",
+   "作成はChatGPTやClaudeに指示文で依頼"
+  ],
+  "is_ai": true,
+  "tags": [
+   "開発",
    "記事"
   ],
   "score": 3,
