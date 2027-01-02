@@ -426,6 +426,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://forbesjapan.com/articles/detail/110281",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "アンソロピック、チャット題名などを不正検知業者に「意図せず送信」──Claudeめぐる騒動が拡大 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+  "published": "2027-01-01T13:58:57+00:00",
+  "added": "2027-01-02T11:09:53.684750+00:00",
+  "title": "Anthropic、チャット題名を外部に誤送信",
+  "points": [
+   "Anthropicが不正検知業者Siftへの意図しない送信を通知",
+   "題名やURLにプロンプトの一部が含まれた可能性がある",
+   "Web版とデスクトップ版の全プランが影響を受けた"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/",
   "source": "はてブ IT",
   "group": "国内",
