@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://gigazine.net/news/20270102-plaud-hacker-accessed-private-recordings-conversations/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "AIボイスレコーダーのPlaudに不正アクセス、録音データ・文字起こし・AI要約が流出か",
+  "published": "2027-01-02T07:12:00+00:00",
+  "added": "2027-01-02T08:09:53.126388+00:00",
+  "title": "Plaudに不正アクセス、録音や要約が流出か",
+  "points": [
+   "AIレコーダーのPlaudが不正アクセスを公表",
+   "一部顧客の録音や文字起こし、AI要約が対象",
+   "影響人数は非公表で、対象者には直接連絡する"
+  ],
+  "is_ai": true,
+  "tags": [
+   "セキュリティ"
+  ],
+  "score": 4,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://tamuramble.theletter.jp/posts/6a6da03a-9d86-4fb7-852d-1736c5b1e59b",
   "source": "はてブ IT",
   "group": "国内",
