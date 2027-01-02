@@ -1,5 +1,25 @@
 [
  {
+  "url": "https://gigazine.net/news/20270102-nvidia-3d-sceneanything/",
+  "source": "GIGAZINE",
+  "group": "国内",
+  "original_title": "動画を入力するだけで3Dモデルを作れるAIシステム「SceneAnything」をNVIDIAが発表、Blenderで編集可能で人間や景色や動くものにも対応",
+  "published": "2027-01-02T09:08:00+00:00",
+  "added": "2027-01-02T09:09:53.991176+00:00",
+  "title": "動画を3Dシーン化するNVIDIAのAI",
+  "points": [
+   "NVIDIAが動画を3Dシーン化するAIを発表",
+   "物体ごとのメッシュに分けBlenderで編集できる",
+   "現時点ではモデルもコードも公開されていない"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://gigazine.net/news/20270102-plaud-hacker-accessed-private-recordings-conversations/",
   "source": "GIGAZINE",
   "group": "国内",
