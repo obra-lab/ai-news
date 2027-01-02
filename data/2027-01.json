@@ -100,6 +100,26 @@
   "model": "Claude Sonnet 5.6"
  },
  {
+  "url": "https://maguro.dev/blog/speed-up-vitest-config/",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "うわっ…私のVitest、遅すぎ…？高速化のためにチェックすべき8個のこと | maguro​.dev",
+  "published": "2027-01-02T06:05:41+00:00",
+  "added": "2027-01-02T13:10:02.450392+00:00",
+  "title": "Vitestを高速化する8つの確認項目",
+  "points": [
+   "Vitestの実行を速くする8項目を解説した",
+   "既定はファイルごとに子プロセスを作り直す",
+   "Valibotはisolate無効化で実行時間が88%減"
+  ],
+  "is_ai": false,
+  "tags": [
+   "開発"
+  ],
+  "score": 2,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://tamuramble.theletter.jp/posts/6a6da03a-9d86-4fb7-852d-1736c5b1e59b",
   "source": "はてブ IT",
   "group": "国内",
