@@ -1,5 +1,26 @@
 [
  {
+  "url": "https://tamuramble.theletter.jp/posts/6a6da03a-9d86-4fb7-852d-1736c5b1e59b",
+  "source": "はてブ IT",
+  "group": "国内",
+  "original_title": "知性がオワコン化した2026年",
+  "published": "2027-01-02T01:10:45+00:00",
+  "added": "2027-01-02T04:10:04.221387+00:00",
+  "title": "知性がオワコン化した2026年",
+  "points": [
+   "LLMで知性の単価が激減したと論じる年末総括",
+   "開発コストがほぼゼロになりSaaSは衰退と分析",
+   "人間の主観的な体験を軸にする事業に活路を見る"
+  ],
+  "is_ai": true,
+  "tags": [
+   "記事",
+   "ビジネス"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
+ },
+ {
   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
   "source": "Simon Willison",
   "group": "海外",
