@@ -914,5 +914,25 @@
   ],
   "score": 2,
   "model": "Claude Sonnet 5.6"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.39189",
+  "source": "arXiv 話題の論文",
+  "group": "海外",
+  "original_title": "MetaEnv: Learning to Build an Agent-Native World",
+  "published": "2027-01-01T00:00:00+00:00",
+  "added": "2027-01-02T12:10:01.743405+00:00",
+  "title": "環境をAIエージェント向けに変えるMetaEnv",
+  "points": [
+   "環境側をAIエージェントに合わせて変える手法を提案",
+   "一般原則と類似環境の経験から環境ごとの変換器を構築",
+   "多様なベンチマークで比較手法を上回る性能を達成"
+  ],
+  "is_ai": true,
+  "tags": [
+   "研究"
+  ],
+  "score": 3,
+  "model": "Claude Sonnet 5.6"
  }
 ]
